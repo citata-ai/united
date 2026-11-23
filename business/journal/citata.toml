@@ -414,6 +414,14 @@ ref = "business/marketing/ai-visibility/2026-11-17-landlord/report.md"
 result = "Baseline ChatGPT + Claude, 20 answers: citata.ai cited 0 of 20. run.py now reports cites per group and which citata.ai URLs AI cites; base-run bug (grok folder) fixed."
 
 [[entry]]
+date = "2026-11-23"
+side = "internal"
+kind = "measure"
+title = "Weekly AI visibility run (ChatGPT and Claude only: Gemini 403 on CLIProxy)"
+ref = "business/marketing/ai-visibility/2026-11-23/report.md"
+result = "Non-brand: ChatGPT 5 of 33 (was 3 of 36), Claude 0 of 36. Claude brand answers right: 0 of 4. 801 AI bot fetches and 1 AI referral in 7 days."
+
+[[entry]]
 date = "2026-11-27"
 side = "internal"
 kind = "content"
