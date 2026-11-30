@@ -430,3 +430,12 @@ title = "Refresh: Section 8 payment standard cuts tracker adds 3 housing authori
 url = "https://citata.ai/guides/section-8-rent-limits/payment-standard-cuts-2026"
 ref = "B035, H01-E1"
 result = "22 → 25 housing authorities (Chattanooga, Decatur, East Greenwich). New section: stopgap P.L. 119-103 ends 2026-12-11, Senate THUD draft 2026-11-16 with no vote."
+
+[[entry]]
+date = "2026-11-30"
+side = "internal"
+kind = "content"
+title = "Refresh: How to track AI traffic adds our first 30 days of data and ChatGPT Business Hub insights"
+url = "https://citata.ai/guides/track-ai-traffic-property-management"
+ref = "B006, H07-E1"
+result = "4,076 AI bot fetches and 4 ChatGPT visits in 30 days to 2026-11-30. New step 6 on Business Hub. Dead OpenAI publishers FAQ source removed."
