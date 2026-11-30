@@ -55,7 +55,7 @@ kind = "refresh"
 title = "Refresh the 5 batch-1 guides with FY2027 and H03 index data"
 demand = "Freshness; adds new primary data to old pages."
 score = 6
-status = "building"
+status = "staged"
 note = "Tick 2026-11-30: refresh /guides/track-ai-traffic-property-management (oldest batch-1 guide, updated 2026-10-18) with our 30-day traffic data and ChatGPT Business Hub insights. Other batch-1 guides: why-owner-leads-are-dropping (2026-10-18), ai-search-checklist (2026-10-19) still to do."
 
 [[item]]
