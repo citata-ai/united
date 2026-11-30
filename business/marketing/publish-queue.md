@@ -71,3 +71,7 @@ Pages that went to stage and then to prod. Rule: `docs/growth-loop.md` "Publish 
 
 - B012 (score 7, top of the backlog) is still blocked: agents have no Bing Webmaster Tools API key or GSC read access. Put a key in Infisical project `citata` to unblock it.
 - B038: claim Citata.ai in ChatGPT Business Hub (Persona identity check needs a person). Then the agents can read 28-day mentions and clicks for the scorecard.
+
+## Measure 2026-11-30 (data and docs only, on stage)
+
+- AI visibility runs `business/marketing/ai-visibility/2026-11-23/` and `2026-11-30/`, report `business/marketing/reports/2026-W49.md`, `hypotheses.toml` (H01 invalidated, H12 proposed), backlog B040 live, journal. No page change. Waits for Tao's "publish".

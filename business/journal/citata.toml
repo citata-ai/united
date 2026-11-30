@@ -455,3 +455,11 @@ kind = "measure"
 title = "Weekly AI visibility run, 30 prompts (ChatGPT and Claude only: Gemini 403 on CLIProxy)"
 ref = "business/marketing/ai-visibility/2026-11-30/report.md"
 result = "Non-brand: ChatGPT 7 of 54, Claude 0 of 56. First cites of our data pages (Section 8 payment cuts 2, Chicago FMR 1). Claude brand answers right: 0 of 4. 1,093 AI bot fetches, 2 AI referrals in 7 days."
+
+[[entry]]
+date = "2026-11-30"
+side = "internal"
+kind = "measure"
+title = "Weekly measure W49: CTT-O6 closed at 2 of 1,000 AI sessions"
+ref = "business/marketing/reports/2026-W49.md"
+result = "2 AI referral sessions in the window to 2026-11-18, 3 more after it (all ChatGPT to agency comparison guides). H01 invalidated, H12 proposed. H11: 3 of 40 landlord answers cite us (7.5%)."
