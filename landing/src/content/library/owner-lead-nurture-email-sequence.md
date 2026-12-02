@@ -3,10 +3,10 @@ title: "Email Nurture Sequence for Property Management Owner Leads — Citata.ai
 description: "A 7-email nurture sequence over 10 weeks for rental owners who are not ready to sign. Full email text, timing, what moves owners to a call, and when to stop."
 headline: "Email Nurture Sequence for Owner Leads"
 dek: "Seven short emails over 10 weeks. Each one answers one owner question."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-02"
+updated: "2026-12-02"
 answer: "Send about 7 short emails over 10 weeks. The first email, sent within one business day, is personal and answers the owner's question. Later emails answer the next questions owners ask: rent, fees, what is included, how you handle problems, and how to switch. Stop when the owner signs, says no, or does not open 2 emails in a row after week 10, and honor any opt-out within 10 business days."
-visible: false
+visible: true
 cluster: "pm-marketing"
 kind: "template"
 priority: 2

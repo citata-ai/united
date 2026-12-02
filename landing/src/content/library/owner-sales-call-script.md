@@ -3,10 +3,10 @@ title: "Sales Call Script for Property Management Owner Leads — Citata.ai"
 description: "A first sales call script for rental owners: how to open, 10 discovery questions, how to present fees, and how to close for a clear next step. Full text to adapt."
 headline: "Sales Call Script for Owner Leads"
 dek: "Listen for 20 minutes, talk for 10. The owner should leave with a clear next step."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-02"
+updated: "2026-12-02"
 answer: "Open by confirming the time and the goal of the call. Spend most of the call on discovery: the property, the owner's goal, what worked and failed before, and their timeline. Present fees as a full yearly total tied to what the owner told you, then close for one concrete next step, such as a rental analysis, a walk-through or the management agreement for review."
-visible: false
+visible: true
 cluster: "pm-marketing"
 kind: "template"
 priority: 2

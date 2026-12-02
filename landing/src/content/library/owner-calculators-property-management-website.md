@@ -3,10 +3,10 @@ title: "Owner Calculators for a Property Management Website — Citata.ai"
 description: "Three owner calculators fit a property management site: rent-vs-sell, vacancy loss and rental ROI. Inputs, formulas and worked examples for each, plus SEO notes."
 headline: "Owner Calculators for a Property Management Website"
 dek: "Show every input and formula. An owner trusts a number they can check."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-02"
+updated: "2026-12-02"
 answer: "Offer three calculators: rent-vs-sell, vacancy loss and rental ROI. Each one answers a real owner decision and leads to a rental analysis. Show every input, default and formula on the page, keep the main result open without a form, and put a detailed report and a call offer after the result."
-visible: false
+visible: true
 cluster: "pm-marketing"
 kind: "guide"
 priority: 2

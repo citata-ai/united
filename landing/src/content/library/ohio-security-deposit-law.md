@@ -3,10 +3,10 @@ title: "Ohio Security Deposit Law: Limits, 30-Day Return, Interest — Citata.ai
 description: "Ohio sets no deposit cap. Return the deposit with an itemized list within 30 days, pay 5% interest on the excess, or owe double the amount plus attorney fees."
 headline: "Ohio Security Deposit Law for Landlords"
 dek: "The 30-day return rule, the 5% interest rule and the penalty, with each statute section."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-02"
+updated: "2026-12-02"
 answer: "Ohio law sets no maximum security deposit. Within 30 days after the lease ends and the tenant gives back possession, the landlord must return the deposit or send a written, itemized list of deductions with any balance (Ohio Rev. Code 5321.16(B)). If the deposit is more than $50 or one month's rent, whichever is greater, and the tenant stays 6 months or more, the excess earns 5% interest a year. A landlord who breaks the rule owes the money withheld, an equal amount in damages, and reasonable attorney fees."
-visible: false
+visible: true
 cluster: "state-law"
 kind: "data"
 priority: 2

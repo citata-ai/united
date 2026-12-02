@@ -3,10 +3,10 @@ title: "How to Answer Owner Objections on Fees and Control — Citata.ai"
 description: "Answers for property managers when owners say the fee is too high, they can do it themselves, or they had a bad manager. Scripts, proof to show and a fee math table."
 headline: "How to Answer Owner Objections on Fees and Control"
 dek: "Each objection hides a fear. Name the fear, then show proof, not promises."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-02"
+updated: "2026-12-02"
 answer: "Treat each objection as a question. For 'your fee is too high', show the full fee table and the math on vacancy and turnover costs. For 'I can do it myself', agree that many owners can, and show the time and risk they take on. For 'I had a bad manager before', ask what went wrong and show the exact process, reports and cancel terms that prevent it. Always back the answer with a document, a number or a reference."
-visible: false
+visible: true
 cluster: "pm-marketing"
 kind: "guide"
 priority: 2

@@ -3,10 +3,10 @@ title: "Owner Welcome Letter Template for Property Managers — Citata.ai"
 description: "A free owner welcome letter for property managers: contacts, first-30-day timeline, when owners get paid, and the documents the owner still needs to send."
 headline: "Owner Welcome Letter: What to Send a New Owner on Day One"
 dek: "A copy-ready letter with contacts, a payout calendar and a missing-documents list."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-02"
+updated: "2026-12-02"
 answer: "On day one, send a new owner a welcome letter with 4 parts: who to contact for what, a timeline for the first 30 days, a plain explanation of when and how the owner gets paid, and a list of the documents you still need. Give real dates, not ranges. Explain the owner draw with a short example: rent collected, minus expenses, the management fee and the reserve, paid on a fixed day by ACH or check."
-visible: false
+visible: true
 cluster: "glossary-templates"
 kind: "template"
 priority: 2
