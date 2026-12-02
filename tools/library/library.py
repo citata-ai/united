@@ -46,6 +46,9 @@ def per_day(day=None):
 
 
 def this_run(hour):
+    for override in SCHED.get("run_override", []):
+        if override["date"] == str(datetime.date.today()) and override["hour"] == hour:
+            return override["count"]
     d, k = per_day(), SCHED["runs_per_day"]
     slot = min(hour * k // 24, k - 1)
     return d // k + (1 if slot < d % k else 0)
