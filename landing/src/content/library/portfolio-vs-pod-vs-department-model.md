@@ -3,10 +3,10 @@ title: "Portfolio vs Pod vs Department Model for Property Managers — Citata.ai
 description: "Portfolio, pod or department: how each property management team model works, what it costs in people, where it breaks, and the signs that it is time to switch."
 headline: "Portfolio, Pod or Department: Which Team Model Fits"
 dek: "Three team models, one table, and the signs that tell you to switch."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-02"
+updated: "2026-12-02"
 answer: "In the portfolio model, one manager does every task for a set of doors. In the department model, teams split by task: leasing, maintenance, accounting. A pod is a hybrid: Blanket says a typical pod has 3 people, sometimes 4, who share one group of properties. Small companies often start with portfolio; pods and departments fit when you can staff each role and need cover for absences."
-visible: false
+visible: true
 cluster: "pm-business"
 kind: "comparison"
 priority: 2

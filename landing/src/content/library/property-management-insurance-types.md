@@ -3,10 +3,10 @@ title: "Property Management Company Insurance: Which Policies You Need — Citat
 description: "The insurance a property management company needs: general liability, E&O, crime, cyber, workers' comp and auto, with median monthly costs from Insureon."
 headline: "Insurance for Property Management Companies"
 dek: "Seven policies, what each one pays for, and the median monthly price."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-02"
+updated: "2026-12-02"
 answer: "Most property management companies carry general liability and errors and omissions (E&O) insurance, then add workers' comp, cyber, crime or fidelity cover, and commercial auto as the company grows. Insureon's median prices for property managers are $44 a month for general liability and $83 a month for E&O. Some states require E&O for licensees: Colorado does for every active real estate licensee."
-visible: false
+visible: true
 cluster: "pm-business"
 kind: "guide"
 priority: 2

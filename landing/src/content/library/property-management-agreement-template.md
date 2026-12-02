@@ -3,10 +3,10 @@ title: "Property Management Agreement Template (Free, 2026) — Citata.ai"
 description: "A free property management agreement template with fee, term, termination, repair limit, reserve, trust and report clauses, plus a state licensing law check."
 headline: "Property Management Agreement Template With Clause Notes"
 dek: "A 14-clause agreement in plain words, with notes on what to check against state law."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-02"
+updated: "2026-12-02"
 answer: "A property management agreement template needs clauses for the parties and property, the term and renewal, the manager's duties and authority, every fee and its base, a repair spending limit, the reserve, trust account handling, owner reports and payouts, insurance and indemnity, termination, and assignment. Fill it in, then check it against your state's real estate licensing law: Arizona's ARS 32-2173, for example, requires a start and end date, cancellation terms, report frequency, the reserve amount and a no-assignment rule."
-visible: false
+visible: true
 cluster: "glossary-templates"
 kind: "template"
 priority: 2

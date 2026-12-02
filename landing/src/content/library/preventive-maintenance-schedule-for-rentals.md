@@ -3,10 +3,10 @@ title: "Preventive Maintenance Schedule for Rentals: Monthly to Yearly — Citat
 description: "A preventive maintenance schedule for rental property: monthly, spring, fall and yearly tasks, who does each, and what the checks save in water and fire risk."
 headline: "Preventive Maintenance Schedule for Rental Property"
 dek: "A month-by-month checklist, a tenant task list, and the numbers behind each check."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-02"
+updated: "2026-12-02"
 answer: "A rental needs a few monthly checks (air filters, smoke alarm tests, leaks), a spring cooling and a fall heating tune-up, and a yearly list that covers dryer vents, alarm batteries, the roof and the water heater. ENERGY STAR advises a filter check once a month, a cooling check in spring and a heating check in fall. Tenants can do the simple monthly checks if the lease says so, but the owner keeps the safety and system work."
-visible: false
+visible: true
 cluster: "landlord-ops"
 kind: "checklist"
 priority: 2

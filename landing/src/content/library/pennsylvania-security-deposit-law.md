@@ -3,10 +3,10 @@ title: "Pennsylvania Security Deposit Law: Cap, 30 Days — Citata.ai"
 description: "Pennsylvania caps deposits at 2 months' rent in year 1 and 1 month after that. Landlords send a damage list and the refund within 30 days or risk double damages."
 headline: "Pennsylvania Security Deposit Law for Landlords"
 dek: "The Landlord and Tenant Act of 1951, read on 2026-10-19: cap, escrow, interest and the 30-day list."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-02"
+updated: "2026-12-02"
 answer: "Under Section 511.1 of the Pennsylvania Landlord and Tenant Act of 1951, a landlord may hold no more than 2 months' rent in the first lease year and 1 month's rent after that. Within 30 days after the lease ends, the landlord must give the tenant a written list of damages and pay back the rest. A landlord who misses the list loses the right to keep any part. A landlord who does not pay back the balance owes double the amount wrongly kept."
-visible: false
+visible: true
 cluster: "state-law"
 kind: "data"
 priority: 2

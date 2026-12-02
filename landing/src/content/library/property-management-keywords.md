@@ -3,10 +3,10 @@ title: "Property Management Keywords Owners Search to Find a Manager — Citata.
 description: "Which keywords show owner intent and which show tenant intent, how to get local volume from Keyword Planner, the long-tail owner questions to target and how to map them."
 headline: "Keywords Owners Search to Find a Property Manager"
 dek: "Owner keywords are few and local. Map each one to one page that answers it."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-02"
+updated: "2026-12-02"
 answer: "Owners search for a service in a place: 'property management [city]', 'property manager near me', 'rental management company [suburb]', plus cost and how-to questions like 'how much do property managers charge'. Tenant keywords mention renting a home, rent payment or a portal. Get local volume from Google Keyword Planner with a city or metro location, then map each owner keyword group to exactly one page."
-visible: false
+visible: true
 cluster: "pm-marketing"
 kind: "guide"
 priority: 2

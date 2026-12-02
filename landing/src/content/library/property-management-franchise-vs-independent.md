@@ -3,10 +3,10 @@ title: "Property Management Franchise vs Independent: How to Choose — Citata.a
 description: "Buy a property management franchise or start your own? What a franchise gives you, a 5-year cost model, the freedom you give up, and the exit terms."
 headline: "Property Management Franchise or Independent Company"
 dek: "What a franchise sells you, what it costs over 5 years, and how to read the FDD."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-02"
+updated: "2026-12-02"
 answer: "Buy a franchise if you want a ready system, brand and training, and you accept ongoing fees and fixed rules for the length of the contract. Start independent if you can build your own systems and want to keep all revenue and choices. Before you sign, the FTC Franchise Rule gives you the disclosure document at least 14 calendar days ahead: read Items 5, 6, 7, 17, 19 and 20."
-visible: false
+visible: true
 cluster: "pm-business"
 kind: "comparison"
 priority: 2
