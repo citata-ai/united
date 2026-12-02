@@ -3,10 +3,10 @@ title: "How to Write a Pet Policy for a Rental: Rules and Fees — Citata.ai"
 description: "A rental pet policy names allowed pets, limits, fees, screening and house rules. See state fee caps, the assistance animal rule and a checklist you can copy."
 headline: "How to Write a Pet Policy for a Rental"
 dek: "Six parts, two state fee caps, and the federal rule on assistance animals."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-02"
+updated: "2026-12-02"
 answer: "A rental pet policy should say which pets you allow and how many, any size or breed limits, the money terms (deposit, pet rent or fee), the screening steps, and the house rules for noise, leashes and waste. Check state caps first: Colorado limits a pet deposit to $300 and pet rent to $35 or 1.5% of rent, whichever is greater. Assistance animals are not pets, so the pet policy and pet charges do not apply to them under the Fair Housing Act."
-visible: false
+visible: true
 cluster: "landlord-ops"
 kind: "how-to"
 priority: 2

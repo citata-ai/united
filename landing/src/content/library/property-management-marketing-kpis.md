@@ -3,10 +3,10 @@ title: "Marketing KPIs a Property Management Company Should Track — Citata.ai"
 description: "The monthly marketing numbers for a PM company: owner leads by source, lead-to-signed-door rate, cost per signed door and a one-page report template. Traffic comes last."
 headline: "Marketing KPIs a Property Management Company Should Track"
 dek: "Count owners who sign, not visitors who click. Eight numbers fit on one page."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-02"
+updated: "2026-12-02"
 answer: "Track eight numbers each month: owner leads by source, qualified owner leads, calls or meetings held, signed owners, signed doors, lead-to-signed-door rate, cost per signed door and owner churn. Traffic and rankings are supporting numbers only. There is no reliable public benchmark for lead-to-signed-door rate, so measure your own baseline for 3 months and improve from there."
-visible: false
+visible: true
 cluster: "pm-marketing"
 kind: "checklist"
 priority: 2

@@ -3,10 +3,10 @@ title: "Property Management Marketing Plan for Owner Leads — Citata.ai"
 description: "Build a property management marketing plan from a door goal: what goes in it, which channels a small firm should start with, how to set monthly lead goals, and reviews."
 headline: "A Property Management Marketing Plan for Owner Leads"
 dek: "Start from the doors you want, work back to leads, then pick 3 channels."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-02"
+updated: "2026-12-02"
 answer: "Start with a door goal for the year, subtract the doors you expect to lose, and divide by your doors per owner and your lead-to-signed-owner rate to get monthly owner lead goals. Then pick 3 channels where owners already look, usually Google Business Profile, local SEO and referrals, set a budget per channel and track signed doors by source. Review the numbers monthly and the plan each quarter."
-visible: false
+visible: true
 cluster: "pm-marketing"
 kind: "guide"
 priority: 2

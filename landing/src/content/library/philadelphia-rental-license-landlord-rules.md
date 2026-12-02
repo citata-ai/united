@@ -3,10 +3,10 @@ title: "Philadelphia Rental License 2026: Fees, Lead Rules, Good Cause — Citat
 description: "A Philadelphia rental license costs $69 per unit a year. You also need a Certificate of Rental Suitability, lead certification and a Commercial Activity License."
 headline: "Philadelphia Rental License and Landlord Rules"
 dek: "Four city papers decide if you can collect rent in Philadelphia, and one costs $69 a unit."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-02"
+updated: "2026-12-02"
 answer: "Before you rent in Philadelphia, you need a Rental License from L&I ($69 per unit per year), a Commercial Activity License or Activity License Number, and lead-safe or lead-free certification for a building from before March 1978. At each new lease or renewal, you give the tenant a free Certificate of Rental Suitability, issued no more than 60 days before the lease starts. Without a valid rental license, the Philadelphia Code says you may not collect rent."
-visible: false
+visible: true
 cluster: "local-market"
 kind: "local"
 priority: 2
