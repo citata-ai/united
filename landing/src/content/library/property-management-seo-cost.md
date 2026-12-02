@@ -3,10 +3,10 @@ title: "Property Management SEO Cost: 2026 Agency Prices — Citata.ai"
 description: "PM SEO agencies publish $1,199 to $2,299 a month (ClearLead) and $1,185 to $4,460 (Goodjuju). What each level includes, break-even doors and how to compare quotes."
 headline: "What SEO Costs for a Property Management Company"
 dek: "Published agency prices, read on 2026-10-19, and the doors you need to break even."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-02"
+updated: "2026-12-02"
 answer: "Specialist property management SEO agencies publish prices from about $1,000 to $2,500 a month for one market. ClearLead Digital lists $1,199 to $2,299 a month, and Goodjuju lists standard plans from $1,185 to $4,460, both month to month. Plans under $300 a month rarely cover more than a Google Business Profile setup. Compare quotes by what each one delivers each month and by how it reports signed doors."
-visible: false
+visible: true
 cluster: "pm-marketing"
 kind: "data"
 priority: 2

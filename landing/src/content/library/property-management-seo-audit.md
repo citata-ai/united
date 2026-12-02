@@ -3,10 +3,10 @@ title: "SEO Audit Checklist for a Property Management Website — Citata.ai"
 description: "Audit your property management site in 5 passes: indexing, speed, owner pages, local listings and lead tracking. Free Google tools, pass marks and a fix order."
 headline: "SEO Audit Checklist for a Property Management Website"
 dek: "Five passes, free Google tools, and the order to fix what you find."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-02"
+updated: "2026-12-02"
 answer: "Audit a property management site in 5 passes: indexing, speed and mobile, owner pages, local listings, and lead tracking. Start with Google Search Console, because a page that Google does not index cannot rank. Then check that each owner page targets one search and holds real local facts. Fix broken forms and blocked pages this week, and leave content work for the next quarter."
-visible: false
+visible: true
 cluster: "pm-marketing"
 kind: "checklist"
 priority: 2
