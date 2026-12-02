@@ -3,10 +3,10 @@ title: "Ohio Eviction Process: 3-Day Notice to Set-Out — Citata.ai"
 description: "An Ohio eviction starts with a 3-day notice to leave, then a forcible entry and detainer case. The summons comes 7+ days before trial; lockouts are illegal."
 headline: "Ohio Eviction Process for Landlords"
 dek: "Each step from the 3-day notice to the writ, with the statute and the deadline."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-02"
+updated: "2026-12-02"
 answer: "An Ohio eviction starts with a written notice to leave the premises, served 3 or more days before the landlord files (Ohio Rev. Code 1923.04). The landlord then files a forcible entry and detainer case in municipal, county or common pleas court. The tenant must get the summons at least 7 days before trial (1923.06). After a judgment for restitution, a court officer executes the writ within 10 days of receiving it (1923.14). Lockouts and utility shutoffs are illegal (5321.15)."
-visible: false
+visible: true
 cluster: "state-law"
 kind: "data"
 priority: 2

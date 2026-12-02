@@ -3,10 +3,10 @@ title: "Pay-or-Quit Notice: Contents, Deadlines and Service — Citata.ai"
 description: "A pay-or-quit notice demands overdue rent or the unit back. See what it must include, how many days tenants get in CA, FL and NY, and how to serve it."
 headline: "Pay-or-Quit Notice: How It Works"
 dek: "The notice that starts most nonpayment evictions, and the small errors that void it."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-02"
+updated: "2026-12-02"
 answer: "A pay-or-quit notice is a written demand that tells a tenant to pay overdue rent or move out by a deadline. It is usually the first legal step in an eviction for nonpayment. The number of days, the required words and the service methods come from state law: California gives 3 days without weekends and court holidays, Florida gives 3 days without weekends and legal holidays, and New York gives 14 days."
-visible: false
+visible: true
 cluster: "landlord-ops"
 kind: "guide"
 priority: 2

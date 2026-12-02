@@ -3,10 +3,10 @@ title: "Why Your PM Website Gets Tenants, Not Owners (and the Fix) — Citata.ai
 description: "Most property management site visits are tenants, vendors and job seekers. How to measure your owner share, which pages pull tenants, and how to build owner pages."
 headline: "Why Your PM Website Gets Tenants, Not Owners"
 dek: "Tenant visits are not bad. They just hide how few owners find you."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-02"
+updated: "2026-12-02"
 answer: "Tenants visit a property management site far more often than owners, because they pay rent, ask for repairs and search listings there. Measure the owner share by splitting GA4 landing pages and Search Console queries into owner and tenant groups. Then add owner-intent pages: one service page per real city, a full fee page, owner questions and owner tools. Keep tenant pages on the site, but out of your owner lead count."
-visible: false
+visible: true
 cluster: "pm-marketing"
 kind: "guide"
 priority: 2

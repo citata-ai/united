@@ -3,10 +3,10 @@ title: "How to Know Where Your Owner Leads Come From — Citata.ai"
 description: "Tag every owner lead by source in your CRM, ask how they first heard of you, tag your Google profile link, and know where GA4 misses leads. Steps and report template."
 headline: "How to Know Where Your Owner Leads Come From"
 dek: "GA4 sees the last click. Your owners can tell you what came first."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-02"
+updated: "2026-12-02"
 answer: "Use three records side by side: a required 'How did you first hear about us?' field on every owner form, hidden fields that save the page, referrer and UTM codes, and GA4 with a tagged Google Business Profile link. Log the source in one CRM field with fixed options. Each month, report owner leads, signed owners and signed doors by source, and treat GA4's Direct channel as unknown."
-visible: false
+visible: true
 cluster: "pm-marketing"
 kind: "how-to"
 priority: 2

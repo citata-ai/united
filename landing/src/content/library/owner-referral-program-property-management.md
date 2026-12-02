@@ -3,10 +3,10 @@ title: "How to Get More Referrals From Current Property Owners — Citata.ai"
 description: "When to ask owners for referrals, which rewards are safe, how to track referred leads, and what referred owners expect. Scripts and a tracking sheet included."
 headline: "How to Get More Referrals From Current Owners"
 dek: "Ask at the moments owners feel the value, and track every referral by name."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-02"
+updated: "2026-12-02"
 answer: "Ask for referrals right after a moment of clear value: a fast lease-up, a solved repair, a strong year-end statement or a thank-you from the owner. Make the ask specific, give the owner a short message to forward, and track each referral in a CRM field. A thank-you reward can help, but check your state's real estate license rules on referral fees, and never tie any reward to a review."
-visible: false
+visible: true
 cluster: "pm-marketing"
 kind: "how-to"
 priority: 2
