@@ -1,6 +1,6 @@
 // Every guide has a cover image (brand/IMAGES.md, section 7). A new guide without one fails here.
-// Library drafts (visible: false) need no cover yet; a visible library article does.
-import { existsSync, readdirSync, readFileSync } from "node:fs";
+// Library articles may publish without a cover (owner decision, 2026-12-02).
+import { existsSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { guideCovers } from "./src/data/guide-covers.ts";
@@ -11,12 +11,7 @@ const pageSlugs = readdirSync(dir)
   .filter((f) => f.endsWith(".md"))
   .map((f) => f.replace(/\.md$/, ""));
 const libFiles = existsSync(lib) ? readdirSync(lib).filter((f) => f.endsWith(".md")) : [];
-const visibleLib = libFiles
-  .filter((f) =>
-    /^visible:\s*true\s*$/m.test(readFileSync(join(lib, f), "utf8").split(/^---$/m)[1] ?? ""),
-  )
-  .map((f) => f.replace(/\.md$/, ""));
-const slugs = [...pageSlugs, ...visibleLib];
+const slugs = pageSlugs;
 const pub = join(import.meta.dirname, "public");
 
 describe("guide covers", () => {
