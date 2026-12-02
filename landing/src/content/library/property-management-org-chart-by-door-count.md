@@ -3,10 +3,10 @@ title: "Property Management Org Chart at 100, 300 and 500 Doors — Citata.ai"
 description: "How many staff a property management company needs at 100, 300 and 500 doors, which roles to add, and what payroll the 2021 NARPM benchmarks support."
 headline: "Property Management Org Chart at 100, 300 and 500 Doors"
 dek: "Staff counts and payroll budgets built from NARPM benchmarks and 2025 wage data."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-02"
+updated: "2026-12-02"
 answer: "The 2022 NARPM Financial Benchmark Study found 49 doors per owner- or tenant-facing team member on average in 2021, and 59 for the top 25%. That points to about 2 direct staff at 100 doors, 5 to 6 at 300 doors and 8 to 10 at 500 doors. The owner moves from doing the work at 100 doors, to managing a team at 300, to running sales, finance and leaders at 500."
-visible: false
+visible: true
 cluster: "pm-business"
 kind: "data"
 priority: 2

@@ -3,10 +3,10 @@ title: "Property Management Proposal Template for New Owners — Citata.ai"
 description: "A free property management proposal template: a clear fee table, proof that holds up, an honest answer to cheaper managers, and one clear next step."
 headline: "Property Management Proposal Template That Owners Can Check"
 dek: "Seven sections, one fee table with a yearly total, and proof an owner can verify."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-02"
+updated: "2026-12-02"
 answer: "A property management proposal should show the owner 7 things: their property and goals in their own words, what you will do, every fee in one table with a yearly total, proof they can check (reviews, numbers, a short case), an honest answer to \"why not a cheaper manager\", the first 30 days, and one next step with a date. Use real numbers. Do not use fake or paid-for reviews: the FTC rule bans them."
-visible: false
+visible: true
 cluster: "glossary-templates"
 kind: "template"
 priority: 2
