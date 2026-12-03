@@ -3,10 +3,10 @@ title: "Property Management Website Checklist for Owner Leads — Citata.ai"
 description: "A property management website needs owner pages, a fee table, proof, a short form and a fast mobile load. Use this 25-point checklist to find the gaps."
 headline: "Property Management Website Checklist for Owner Leads"
 dek: "A 25-point check of the pages, trust signals and forms that turn owner visits into leads."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-03"
+updated: "2026-12-03"
 answer: "A property management website that wins owner leads needs five things: owner pages for each service and city, a public fee table, proof (reviews, license, door count), a short form with a phone number on every page, and a fast mobile load. In the Goodjuju 2026 study, the average site turned 0.9% of fall visitors into leads, so small gaps cost real leads."
-visible: false
+visible: true
 cluster: "pm-marketing"
 kind: "checklist"
 priority: 2

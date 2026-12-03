@@ -3,10 +3,10 @@ title: "Property Manager Red Flags: A Checklist for Owners — Citata.ai"
 description: "Signs of a bad property manager: review patterns, contract traps, missing reports, no license and mixed trust funds. A checklist with state law examples."
 headline: "Property Manager Red Flags Owners Should Not Ignore"
 dek: "Most bad managers show the same signs early: in reviews, in the contract, and in the reports."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-03"
+updated: "2026-12-03"
 answer: "A bad property manager usually shows warning signs in four places: reviews that repeat the same complaint, a contract with hidden fees or a hard exit, reports that come late or lack detail, and money handling that mixes your funds with theirs. In many states a manager who collects rent for others needs a real estate license. Check the license, read the contract line by line, and ask for a sample owner statement before you sign."
-visible: false
+visible: true
 cluster: "owner-education"
 kind: "checklist"
 priority: 2
