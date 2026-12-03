@@ -3,10 +3,10 @@ title: "Property Management Website Conversion Rate Benchmarks — Citata.ai"
 description: "The middle PM website turns 8.9 of every 1,000 visitors into owner leads (Goodjuju, fall 2026). Rates by traffic source, top and bottom quartiles, and how to measure yours."
 headline: "Property Management Website Conversion Rate Benchmarks"
 dek: "About 9 owner leads per 1,000 visitors is the middle. The top quarter gets 16."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-03"
+updated: "2026-12-03"
 answer: "A typical property management website turns about 0.9% of visitors into owner leads. Goodjuju's fall 2026 benchmark of 35 companies puts the middle company at 8.9 owner leads per 1,000 visitors, the top 25% at 16.1 or more, and the bottom 25% at 5.0 or less. Rates differ a lot by source: Google Search converted at 1.2% and AI tools at 3.9%, while paid search and social converted at 0.2%."
-visible: false
+visible: true
 cluster: "pm-marketing"
 kind: "data"
 priority: 2
