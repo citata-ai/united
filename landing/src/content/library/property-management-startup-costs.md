@@ -3,10 +3,10 @@ title: "Property Management Startup Costs: A Line-by-Line Budget — Citata.ai"
 description: "A home-based property management company can run on about $270 a month in software and insurance. See one-time costs, monthly costs and when it pays off."
 headline: "What It Costs to Start a Property Management Company"
 dek: "A line-by-line budget from vendor price pages, Insureon averages and NARPM benchmarks."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-03"
+updated: "2026-12-03"
 answer: "A home-based property management company can cover software and the core insurance policies for about $268 a month, at Buildium's entry price and Insureon's average premiums. Add your state license, company filing and website, which vary by state. The larger cost is time: in the 2022 NARPM benchmark study, companies with 100 or fewer units averaged a -1% margin after a market salary for the owner, so most owners earn a wage, not a profit, until they pass 100 doors."
-visible: false
+visible: true
 cluster: "pm-business"
 kind: "data"
 priority: 2

@@ -3,10 +3,10 @@ title: "Property Software Demo Questions: A Buyer Checklist — Citata.ai"
 description: "Ask software vendors to show accounting, fees, support and data exports live. Use this demo checklist to turn broad claims into clear tests before you buy."
 headline: "Questions to Ask in Property Software Demos"
 dek: "Bring difficult cases and ask the vendor to complete the work rather than describe it."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-03"
+updated: "2026-12-03"
 answer: "A useful property software demo proves accounting, daily work, fees, support and export access. Bring sample cases and ask the vendor to complete them live in the offered plan. Record the result, missing steps and full cost before signing."
-visible: false
+visible: true
 cluster: "software"
 kind: "checklist"
 priority: 2

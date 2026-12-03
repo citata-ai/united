@@ -3,10 +3,10 @@ title: "A Property Management Tech Stack for 100 Doors — Citata.ai"
 description: "Plan a 100-door tech stack around accounting, payments and shared records. Add tools for tested gaps, then calculate the full monthly software cost per door."
 headline: "A Property Management Tech Stack for 100 Doors"
 dek: "Start with the core system and add a tool only when its work has an owner."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-03"
+updated: "2026-12-03"
 answer: "A 100-door company should start with a property system for accounting, leases, payments, maintenance and owner records. Add showing, maintenance or sales tools only for a documented gap. Calculate the complete recurring bill per door, then show setup and transition costs separately."
-visible: false
+visible: true
 cluster: "software"
 kind: "guide"
 priority: 2

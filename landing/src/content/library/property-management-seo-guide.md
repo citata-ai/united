@@ -3,10 +3,10 @@ title: "SEO for Property Management Companies: The Full Guide — Citata.ai"
 description: "How SEO wins owner leads for a property manager: which pages rank, local vs organic SEO, how much content you need, and how to measure SEO in signed doors."
 headline: "SEO for Property Management Companies: The Full Guide"
 dek: "Google still sends half of all owner leads. Here is how to earn your share."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-03"
+updated: "2026-12-03"
 answer: "SEO wins owner leads when a few strong pages rank for the searches owners type: property management in each city you serve, your services and fees, and a rental analysis. Local SEO puts your Google Business Profile in the map pack. Organic SEO ranks your website pages. In Goodjuju's fall 2026 study of 35 companies, Google Search and the Map Pack brought 50.6% of owner leads, so both deserve work. Measure SEO by leads and signed doors, not by traffic."
-visible: false
+visible: true
 cluster: "pm-marketing"
 kind: "guide"
 priority: 2
