@@ -3,10 +3,10 @@ title: "How to Rank in More Than One City as a Property Manager — Citata.ai"
 description: "One property management office can rank in nearby cities with real city pages, a set service area and local proof. Learn the Google rules and when to open a second office."
 headline: "How to Rank in More Than One City"
 dek: "City pages, service areas and second offices, checked against Google's own rules."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-03"
+updated: "2026-12-03"
 answer: "One office can rank in organic search for several cities if each city gets its own page with facts true only for that city. The map pack is harder: Google ranks local results by relevance, distance and prominence, so a city far from your office rarely shows your profile. Open a second staffed office only when you already manage doors there and can staff it during business hours."
-visible: false
+visible: true
 cluster: "pm-marketing"
 kind: "how-to"
 priority: 2

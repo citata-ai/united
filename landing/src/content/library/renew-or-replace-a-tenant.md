@@ -3,10 +3,10 @@ title: "Renew or Replace a Tenant? A Turnover Cost Comparison — Citata.ai"
 description: "Compare a small renewal raise with a new tenant at market rent. A worked table shows turnover cost and how many months of higher rent it takes to pay it back."
 headline: "Renew or Replace a Tenant: The Real Cost"
 dek: "A worked example shows a $96 rent gap needs 43 months to repay one turnover."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-03"
+updated: "2026-12-03"
 answer: "In most cases, renewing a good tenant at a modest raise earns more than replacing them at market rent. A turnover costs a vacant month plus cleaning, repairs and leasing costs, and a small monthly rent gain takes years to pay that back. Non-renewal makes sense when the tenant breaks the lease, pays late often, or the rent sits far below market, but check just-cause and notice laws first."
-visible: false
+visible: true
 cluster: "landlord-ops"
 kind: "comparison"
 priority: 2
