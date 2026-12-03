@@ -3,10 +3,10 @@ title: "Can a Property Manager Pay Referral Fees? State Rules — Citata.ai"
 description: "Many states bar a licensed broker from paying unlicensed people for referrals. See the California, Texas and Florida rules, the exceptions, and a safe referral plan."
 headline: "Can a Property Manager Pay Referral Fees?"
 dek: "California, Texas and Florida rules on paying owners, tenants and agents, read from the statute text."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-03"
+updated: "2026-12-03"
 answer: "In many states, a licensed broker may pay a referral fee only to another licensee, not to an unlicensed owner, tenant or friend. California, Texas and Florida all have this rule, with an exception for brokers licensed in other states. Florida also lets a property manager pay a tenant in its apartment complex up to $50 per referral. Check your own state's license law before you start a referral program."
-visible: false
+visible: true
 cluster: "pm-marketing"
 kind: "guide"
 priority: 2
