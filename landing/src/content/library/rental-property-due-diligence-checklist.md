@@ -3,10 +3,10 @@ title: "Rental Property Due Diligence Checklist Before Closing — Citata.ai"
 description: "What to check before you close on a rental: inspections, lead paint rules, leases and rent roll, permits and zoning, flood zone, taxes, insurance and HOA costs."
 headline: "Rental Property Due Diligence Checklist Before You Close"
 dek: "Your contract gives you a short window to find problems. Use it on these 5 areas."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-04"
+updated: "2026-12-04"
 answer: "Before you close on a rental, check 5 areas: the building (general, sewer and specialty inspections, plus lead paint rules for pre-1978 homes), the tenants (leases, rent roll, deposits and tenant estoppel letters), the paperwork (permits, zoning, rental license, flood zone), and the costs (taxes at the new value, a landlord insurance quote, HOA dues, reserves and assessments). Do it inside your contract's inspection period, so you can still ask for a credit or walk away."
-visible: false
+visible: true
 cluster: "owner-education"
 kind: "checklist"
 priority: 2
