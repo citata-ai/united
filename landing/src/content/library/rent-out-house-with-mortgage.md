@@ -3,10 +3,10 @@ title: "Can You Rent Out a House That Has a Mortgage? The Rules — Citata.ai"
 description: "Yes, in most cases, after you meet the loan's occupancy clause. See the 60-day and 1-year rule, FHA and VA rules, the due-on-sale law and when to refinance."
 headline: "Can You Rent Out a House That Has a Mortgage?"
 dek: "The answer sits in one clause of your mortgage: the occupancy promise you signed at closing."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-04"
+updated: "2026-12-04"
 answer: "Yes, in most cases you can rent out a house that has a mortgage. The standard Fannie Mae and Freddie Mac security instrument asks you to move in within 60 days of closing and live there for at least 1 year, unless the lender agrees otherwise or circumstances beyond your control apply. After that year, the loan does not bar a rental. Tell your insurer, check your loan papers, and plan for higher rates if you refinance as an investment property."
-visible: false
+visible: true
 cluster: "owner-education"
 kind: "guide"
 priority: 2

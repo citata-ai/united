@@ -3,10 +3,10 @@ title: "Rental Analysis Report Template for Property Managers — Citata.ai"
 description: "A free rental analysis report should show 3 to 6 comps, a rent range, a vacancy and cost estimate, and one next step. Full template and a worked example inside."
 headline: "What a Free Rental Analysis Report Should Include"
 dek: "Comps, a rent range, a cost estimate and one clear next step, in one short report."
-published: "2026-10-20"
-updated: "2026-10-20"
+published: "2026-12-04"
+updated: "2026-12-04"
 answer: "A rental analysis report for an owner should show 3 to 6 nearby comps with sources, a rent range with a low, likely and high number, and a short vacancy and cost estimate that ends in a net monthly figure. Add a public benchmark such as the HUD Fair Market Rent and the Census rental vacancy rate. End with one next step, such as a 15-minute call to review the numbers."
-visible: false
+visible: true
 cluster: "pm-marketing"
 kind: "template"
 priority: 2

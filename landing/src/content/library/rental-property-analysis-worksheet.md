@@ -3,10 +3,10 @@ title: "Rental Property Analysis Worksheet: Copy, Fill In, Decide — Citata.ai"
 description: "A one-page rental analysis worksheet: every input, the formulas for cash flow, cap rate and cash-on-cash return, a stress test and a filled-in example."
 headline: "Rental Property Analysis Worksheet (Copy and Use)"
 dek: "One page, 20 inputs, 5 outputs: enough to say yes, no or ask for a lower price."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-04"
+updated: "2026-12-04"
 answer: "A one-page rental analysis needs the price, your cash in, the loan terms, the market rent, a vacancy rate and each operating cost. From those it shows net operating income, monthly cash flow, cap rate, cash-on-cash return and the debt coverage ratio. Then you stress-test it: lower rent, more vacancy, a higher rate and higher taxes. If the deal still breaks even in the bad case, it is worth a closer look."
-visible: false
+visible: true
 cluster: "owner-education"
 kind: "template"
 priority: 2
