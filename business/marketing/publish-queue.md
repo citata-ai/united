@@ -75,3 +75,13 @@ Pages that went to stage and then to prod. Rule: `docs/growth-loop.md` "Publish 
 ## Measure 2026-11-30 (data and docs only, on stage)
 
 - AI visibility runs `business/marketing/ai-visibility/2026-11-23/` and `2026-11-30/`, report `business/marketing/reports/2026-W49.md`, `hypotheses.toml` (H01 invalidated, H12 proposed), backlog B040 live, journal. No page change. Waits for Tao's "publish".
+
+## Tick 2026-12-04 (outreach template, on stage)
+
+- H10-E1, B008: `business/marketing/outreach/h10-pitch-template.md` (Pitch A webtonic.io, Pitch B llmpulse.ai, Pitch C for other lists), llmpulse.ai row in `h10-targets.csv`. No page change: nothing to publish for users.
+
+## Asks for Tao (tick 2026-12-04)
+
+- Read `business/marketing/outreach/h10-pitch-template.md`. Approve it (or edit), then send Pitch A at https://www.webtonic.io/contact and Pitch B at https://llmpulse.ai/contact from grow@citata.ai. Before B, copy 2 numbers from the live index page into it.
+- webtonic.io checks Clutch, G2 and Trustpilot reviews. We have none. One real review on a Clutch or G2 profile (H09) makes Pitch A stronger.
+- Still open: B012 (Bing/GSC key), B038 (ChatGPT Business Hub claim).
