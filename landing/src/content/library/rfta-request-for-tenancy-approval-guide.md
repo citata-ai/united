@@ -3,10 +3,10 @@ title: "RFTA Guide: Fill Out a Request for Tenancy Approval — Citata.ai"
 description: "How to fill out the Section 8 Request for Tenancy Approval (HUD-52517): the packet, approval times, common mistakes, W-9 and ownership proof, rent rejections."
 headline: "Request for Tenancy Approval: Fill It Out Without Delays"
 dek: "One incomplete page can add weeks. A field-by-field checklist from a real packet."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-04"
+updated: "2026-12-04"
 answer: "The Request for Tenancy Approval (RFTA, form HUD-52517) tells the housing authority about your unit, rent and utilities so it can approve the tenancy. Fill out every page, sign it, and attach the W-9, proof of ownership, direct deposit form and a blank copy of your lease. The Maricopa County housing authority approves or denies a complete packet within 14 days and warns that incomplete packets only delay the process. If the PHA says the rent is too high, you can lower it, send comparable rents, or decline."
-visible: false
+visible: true
 cluster: "section-8"
 kind: "how-to"
 priority: 2

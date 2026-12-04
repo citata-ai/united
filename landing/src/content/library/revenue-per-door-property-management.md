@@ -3,10 +3,10 @@ title: "Revenue Per Door in Property Management: Formula and Benchmarks — Cita
 description: "Revenue per door is total PM revenue divided by doors, per month. The 2021 average was $222 and the top 25% reached $317. See the formula, mix and levers."
 headline: "Revenue Per Door: How to Calculate It and Raise It"
 dek: "The average company earned $222 a door each month in 2021. The top quarter earned $317."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-04"
+updated: "2026-12-04"
 answer: "Revenue per door is your total property management revenue for a month divided by the doors you manage. The 2022 NARPM Financial Benchmark Study found an average of $222 per occupied door per month in 2021, about $2,665 a year, and $317 for the top 25%. Higher revenue per door came mostly from fees beyond the base management fee: leasing, renewal and tenant-paid fees."
-visible: false
+visible: true
 cluster: "pm-business"
 kind: "data"
 priority: 2

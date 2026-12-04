@@ -3,10 +3,10 @@ title: "How Reviews Shape AI Recommendations for Property Managers — Citata.ai
 description: "In our 150-answer test, half of AI answers cited a review site. Which review sites AI reads, why count and recency matter, and how to ask within the rules."
 headline: "How Reviews Shape AI Picks for Property Managers"
 dek: "76 of 150 AI answers in our city test cited a review site. Here is what that means."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-04"
+updated: "2026-12-04"
 answer: "Reviews change AI recommendations in two ways. AI engines cite review sites as sources: in our test of 150 answers about the best property manager in 50 US cities, 76 cited at least one review site such as Yelp, Birdeye or the BBB. And Google says review count and rating feed local prominence, which its AI features build on. Collect honest reviews all year on the sites each engine reads, and reply to all of them."
-visible: false
+visible: true
 cluster: "ai-search"
 kind: "guide"
 priority: 2

@@ -3,10 +3,10 @@ title: "Review Request Templates for Property Managers (Email + Text) — Citata
 description: "Copy-ready review request emails and texts for owners and tenants, a reminder schedule, and the words that break Google and FTC review rules. Ask everyone, offer nothing."
 headline: "Review Request Templates for Property Managers"
 dek: "Email and text scripts for owners and tenants that stay inside Google and FTC rules."
-published: "2026-10-20"
-updated: "2026-10-20"
+published: "2026-12-04"
+updated: "2026-12-04"
 answer: "Ask for a review right after a real event, such as a finished repair, a lease signing or the first owner statement, with one short message and one link. Ask every customer the same way, offer no reward, and do not ask for a star count or for specific words. Send at most one reminder. Google bans incentives and selective requests to happy customers only, and the FTC rule bans paying for reviews of a set sentiment."
-visible: false
+visible: true
 cluster: "pm-marketing"
 kind: "template"
 priority: 2
