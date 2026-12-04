@@ -3,10 +3,10 @@ title: "Rental Turnover Checklist: Keys Back to New Lease, in Order — Citata.a
 description: "A rental turnover checklist in order: inspect on day 1, send the deposit statement on time, schedule trades, re-list, and track each day the unit sits vacant."
 headline: "Rental Turnover Checklist: From Keys Back to New Lease"
 dek: "Deposit deadlines run from 14 to 30 days, so the turn starts the day keys come back."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-04"
+updated: "2026-12-04"
 answer: "A rental turnover runs in this order: get the keys back and inspect on day 1, start the security deposit clock, fix and clean in trade order (demo and repairs, then paint, then floors, then the final clean), re-list as soon as you know the ready date, and track every task until the new lease starts. State law sets the deposit deadline, for example 14 days in New York and 30 days in Texas. Pre-1978 homes need lead-safe work practices for any paint work."
-visible: false
+visible: true
 cluster: "landlord-ops"
 kind: "checklist"
 priority: 2

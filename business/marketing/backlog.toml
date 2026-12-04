@@ -74,7 +74,8 @@ kind = "outreach"
 title = "Ask webtonic.io and llmpulse.ai lists to review citata.ai (template for Tao)"
 demand = "Both cited in our baseline for agency prompts."
 score = 6
-status = "idea"
+status = "staged"
+note = "2026-12-04: pitches A (webtonic.io, list review) and B (llmpulse.ai, data source: it has no agency list) in business/marketing/outreach/h10-pitch-template.md. Not sent: Tao approves the template and sends."
 
 [[item]]
 id = "B009"
