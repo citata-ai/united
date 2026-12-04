@@ -3,10 +3,10 @@ title: "What Records Should a Landlord Keep for the IRS, and How Long — Citata
 description: "Which rental receipts the IRS expects, how long to keep them (3, 6 or 7 years, or until you sell), separate bank accounts, and a simple filing system."
 headline: "What Records Should a Landlord Keep for the IRS?"
 dek: "Most records need 3 years. Property records need to last until 3 years after you sell."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-04"
+updated: "2026-12-04"
 answer: "Keep every record that supports income, expenses and the cost of the property: leases, rent deposits, receipts, invoices, mortgage and tax statements, the closing statement and improvement receipts. The IRS says to keep most records for 3 years after you file, longer in some cases. Keep records about the property itself until the period of limitations ends for the year you sell it. A separate bank account for the rental makes all of this much easier."
-visible: false
+visible: true
 cluster: "owner-education"
 kind: "checklist"
 priority: 2
