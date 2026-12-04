@@ -463,3 +463,11 @@ kind = "measure"
 title = "Weekly measure W49: CTT-O6 closed at 2 of 1,000 AI sessions"
 ref = "business/marketing/reports/2026-W49.md"
 result = "2 AI referral sessions in the window to 2026-11-18, 3 more after it (all ChatGPT to agency comparison guides). H01 invalidated, H12 proposed. H11: 3 of 40 landlord answers cite us (7.5%)."
+
+[[entry]]
+date = "2026-12-04"
+side = "internal"
+kind = "content"
+title = "H10 pitch template for list reviews (webtonic.io, llmpulse.ai)"
+ref = "business/marketing/outreach/h10-pitch-template.md"
+result = "Draft only, 0 pitches sent. Waits for Tao to approve and send."

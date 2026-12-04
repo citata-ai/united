@@ -297,3 +297,13 @@ urls = ["https://citata.ai/guides/section-8-rent-limits/chicago-fair-market-rent
 result = 0
 learned = "Point A: 0 of 20 answers cite citata.ai. Kill check after 2 weekly runs: under 5% cited. The 2026-11-23 Monday run used the 20 old prompts only, so it does not count. Run 1 (2026-11-30, ChatGPT + Claude, 2 runs, 40 answers): citata.ai cited in 3 of 40 (7.5%), all ChatGPT: ll-s8-payment-cuts 2 of 4 (payment-standard-cuts-2026), ll-s8-chicago-2br 1 of 4 (chicago-fair-market-rent-2027). 7 of 10 prompts with a page of ours: 0 cites (ll-pm-fees-state cites ipropertymanagement.com; ll-pm-cost-2000 homeguide.com, awning.com; ll-appfolio-buildium the vendor sites). Above kill line (5%), under target (20%). Run 2 on 2026-12-07 decides kill_if."
 status = "running"
+
+[[experiment]]
+id = "H10-E1"
+hypothesis = "H10"
+start = "2026-12-04"
+actions = ["B008 (2026-12-04): pitch template business/marketing/outreach/h10-pitch-template.md. Pitch A asks webtonic.io to review citata.ai for its real estate GEO list (updated 2026-11-17, 84-point review: case studies, Clutch/G2/Trustpilot, address, fees). Pitch B offers llmpulse.ai our 50-city AI answer data as a source: llmpulse.ai is a tool vendor with no agency list (sitemap read 2026-12-04). Pitch C reuses A for the other rows of h10-targets.csv. Nothing sent: Tao sends."]
+urls = ["https://www.webtonic.io/blog/best-geo-gen-engine-opt-agencies-for-real-estate", "https://llmpulse.ai/blog/geo-agency-guide/"]
+result = 0
+learned = "Point A: 0 lists name citata.ai, 0 pitches sent. webtonic.io weighs third-party reviews; we have none, so an H09 Clutch or G2 profile with real reviews raises our odds. The B008 idea that llmpulse.ai runs a list was wrong."
+status = "running"
