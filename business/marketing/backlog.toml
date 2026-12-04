@@ -74,7 +74,7 @@ kind = "outreach"
 title = "Ask webtonic.io and llmpulse.ai lists to review citata.ai (template for Tao)"
 demand = "Both cited in our baseline for agency prompts."
 score = 6
-status = "idea"
+status = "building"
 
 [[item]]
 id = "B009"
