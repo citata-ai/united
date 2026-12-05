@@ -3,10 +3,10 @@ title: "Self-Showings vs Agent Showings: Cost, Fraud Risk, Setup — Citata.ai"
 description: "Lockbox self-showings cost a few dollars a month per device; agent showings cost staff time. Compare cost per lease, fraud risk and ID checks for rentals."
 headline: "Self-Showings vs Agent Showings for Rentals"
 dek: "A smart lockbox costs about $64 up front; one agent hour costs about $34 in wages."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-05"
+updated: "2026-12-05"
 answer: "Self-showings use a smart lockbox or smart lock that gives an ID-verified renter a one-time code to tour the vacant unit alone. They cost less per showing and let renters tour at any hour, but they add risk of rental scams and squatters if ID checks are weak. Agent showings cost staff time but let a person verify the renter and guard the unit. A practical mix: self-showings for vacant, lower-risk units and agent showings for occupied or high-value homes."
-visible: false
+visible: true
 cluster: "landlord-ops"
 kind: "comparison"
 priority: 2

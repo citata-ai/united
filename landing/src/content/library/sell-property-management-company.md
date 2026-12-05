@@ -3,10 +3,10 @@ title: "How to Sell Your Property Management Company: A Prep Plan — Citata.ai"
 description: "How to sell a property management company: start 1 to 3 years early, clean the books and trust account, pick broker or direct sale, plan earnouts, staff and taxes."
 headline: "How to Sell Your Property Management Company"
 dek: "A 3-year prep plan, the documents buyers ask for, and how earnouts and taxes work."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-05"
+updated: "2026-12-05"
 answer: "Start preparing 1 to 3 years before you sell. Clean your books, reconcile every trust account, document each process, and build a team that runs the company without you. Then choose a business broker or a direct sale to a local buyer. Expect buyers to pay part of the price later, tied to how many doors stay, and plan the tax side early: the IRS treats an asset sale as a sale of each asset, and both sides file Form 8594."
-visible: false
+visible: true
 cluster: "pm-business"
 kind: "how-to"
 priority: 2
