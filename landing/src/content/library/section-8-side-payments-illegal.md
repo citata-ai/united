@@ -3,10 +3,10 @@ title: "Section 8 Side Payments: Why Extra Rent Is Illegal — Citata.ai"
 description: "A Section 8 landlord may not demand or accept rent above the approved tenant share. Any extra payment must go back to the tenant, and it can cost you the HAP contract."
 headline: "Side Payments on a Section 8 Lease Are Illegal"
 dek: "The federal rule is one sentence long, and the penalty can be your whole voucher business."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-05"
+updated: "2026-12-05"
 answer: "No. Under 24 CFR 982.451(b)(4), the tenant's part of the rent may not be more than the rent to owner minus the PHA's housing assistance payment. The owner may not demand or accept any rent above that maximum and must return any excess to the tenant at once. The only legal way for a tenant to pay more is a higher contract rent that the PHA approves in the lease."
-visible: false
+visible: true
 cluster: "section-8"
 kind: "guide"
 priority: 2

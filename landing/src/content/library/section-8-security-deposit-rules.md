@@ -3,10 +3,10 @@ title: "Section 8 Security Deposit Rules: Amount, Who Pays, Limits — Citata.ai
 description: "A Section 8 landlord may collect a security deposit from the tenant. The PHA can cap it at what you charge other tenants, and state law sets the outer limit."
 headline: "Section 8 Security Deposits: How Much and Who Pays"
 dek: "The federal rule is five short paragraphs. State law and the PHA fill in the rest."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-05"
+updated: "2026-12-05"
 answer: "A Section 8 landlord may collect a security deposit from the voucher tenant (24 CFR 982.313). The housing authority (PHA) may forbid a deposit that is higher than market practice or higher than what you charge unassisted tenants. The tenant pays the deposit, not the PHA, and state or local law sets the maximum amount and the return deadline."
-visible: false
+visible: true
 cluster: "section-8"
 kind: "guide"
 priority: 2

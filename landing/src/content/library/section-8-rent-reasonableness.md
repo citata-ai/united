@@ -3,10 +3,10 @@ title: "Section 8 Rent Reasonableness: How the PHA Tests Rent — Citata.ai"
 description: "The housing authority compares your rent with similar unassisted units by location, quality, size, type, age and amenities. How to pass, send comps and appeal."
 headline: "Rent Reasonableness: How the PHA Judges Your Rent"
 dek: "Under the payment standard is not enough. Your rent must match similar unassisted units."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-05"
+updated: "2026-12-05"
 answer: "Rent reasonableness is the housing authority's test that your rent is not more than the rent for comparable unassisted units nearby. Under 24 CFR 982.507, the PHA must weigh the unit's location, quality, size, type and age, plus the amenities, services, maintenance and utilities you provide. The PHA runs the test before it approves a lease and again before any rent increase. A rent can be under the payment standard and still fail."
-visible: false
+visible: true
 cluster: "section-8"
 kind: "guide"
 priority: 2
