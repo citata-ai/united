@@ -382,7 +382,7 @@ kind = "guide"
 title = "llms.txt for a property management website: template, what it does and does not do (2026 data)"
 demand = "AI visibility 2026-11-02: pm-llms-txt 0 of 6 for us, no page of ours. Goodjuju study 2026-10-31 says llms.txt and schema matter less than lists for 'best property managers' prompts; an honest page can say both."
 score = 5
-status = "idea"
+status = "building"
 note = "Publish and refresh the draft llms-txt-template-property-management (visible = false). Cite our B024 readiness data (share of named managers with llms.txt)."
 
 [[item]]
