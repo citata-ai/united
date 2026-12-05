@@ -3,10 +3,10 @@ title: "The Section 8 Lease and HUD Tenancy Addendum — Citata.ai"
 description: "Use your own standard lease plus the HUD tenancy addendum, word for word. Required terms, banned clauses, the one-year first term, and which text wins."
 headline: "The Section 8 Lease and the HUD Tenancy Addendum"
 dek: "Your lease, plus HUD's addendum word for word. When they conflict, HUD's text wins."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-05"
+updated: "2026-12-05"
 answer: "For a voucher tenant you use the same standard lease you use for other tenants, plus the HUD tenancy addendum added word for word (24 CFR 982.308). The lease must name the parties, the unit, the term, the rent and who pays each utility. The first term must be at least one year unless the PHA approves a shorter one. If any lease clause conflicts with the addendum, the addendum controls, and the tenant can enforce it against you."
-visible: false
+visible: true
 cluster: "section-8"
 kind: "guide"
 priority: 2

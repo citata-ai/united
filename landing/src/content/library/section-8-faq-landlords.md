@@ -3,10 +3,10 @@ title: "Section 8 for Landlords: 25 Common Questions Answered — Citata.ai"
 description: "Deposits, screening, first payment, rent increases, inspections, leaving the program: 25 Section 8 landlord questions answered from HUD rules and PHA FAQs."
 headline: "Section 8 for Landlords: 25 Questions Answered"
 dek: "Short answers from the federal rules and three housing authority FAQs."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-05"
+updated: "2026-12-05"
 answer: "Section 8 landlords most often ask about deposits, screening, payment timing, rent increases and how to leave. In short: you may charge a deposit, you screen the tenant yourself, the first payment can take up to 60 days, you can raise the rent only after the first lease term with 60 days' notice to the PHA, and you can leave the program at the end of a lease term under state law. Your local housing authority's rules fill in the details."
-visible: false
+visible: true
 cluster: "section-8"
 kind: "guide"
 priority: 2

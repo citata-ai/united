@@ -3,10 +3,10 @@ title: "The Section 8 40% Rule: Max Rent at Move-In — Citata.ai"
 description: "At move-in, a voucher family cannot pay over 40% of monthly adjusted income for rent and utilities. The formula, a 2-bedroom worked example and the max rent."
 headline: "The Section 8 40% Rule, With a Worked Example"
 dek: "One formula tells you the highest rent a voucher family can take at move-in."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-05"
+updated: "2026-12-05"
 answer: "At first move-in, if the gross rent (rent plus the utility allowance) is above the payment standard, the family share cannot be more than 40% of the family's monthly adjusted income (24 CFR 982.508). The highest gross rent that passes is the payment standard plus 40% of monthly adjusted income minus the total tenant payment. Subtract the utility allowance to get the highest rent to owner. The limit does not apply at renewal."
-visible: false
+visible: true
 cluster: "section-8"
 kind: "data"
 priority: 2
