@@ -75,6 +75,7 @@ Each weekly run also appends one `measure` entry to `business/journal/citata.tom
 | 2026-11-28 | Refresh /guides/section-8-rent-limits/payment-standard-cuts-2026 (H01-E1, B035): 22 → 25 housing authorities (Chattanooga, Decatur, East Greenwich; local news read 2026-11-28), new section "Will Section 8 pay in January 2027?" (stopgap ends 2026-12-11) | 2026-11-28 |
 | 2026-11-30 | Refresh /guides/track-ai-traffic-property-management (H07-E1, B006): our 30-day AI traffic table (4,076 bot fetches, 4 ChatGPT visits), step 6 ChatGPT Business Hub insights, utm step on our own data (OpenAI publishers FAQ URL gone), 2 FAQ, change note | 2026-11-30 |
 | 2026-12-04 | Outreach template H10-E1 (B008): Pitch A webtonic.io list review, Pitch B llmpulse.ai data source (no agency list there), Pitch C for other h10-targets.csv rows; llmpulse.ai row added to h10-targets.csv; nothing sent | data only, no page |
+| 2026-12-05 | Guide /guides/llms-txt-template-property-management (B039, H07-E6): draft refreshed with our data (57 of 144 AI-cited manager sites have llms.txt; our /llms.txt got 7 crawler fetches in 48 days, robots.txt 1,405) and published | page |
 
 Technical score after the deploy: 58 → 72/100. Open items from the audit: page dates and author in markup, About page, WebSite schema, Wikidata / LinkedIn / Crunchbase in `sameAs`.
 
