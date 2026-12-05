@@ -471,3 +471,11 @@ kind = "content"
 title = "H10 pitch template for list reviews (webtonic.io, llmpulse.ai)"
 ref = "business/marketing/outreach/h10-pitch-template.md"
 result = "Draft only, 0 pitches sent. Waits for Tao to approve and send."
+
+[[entry]]
+date = "2026-12-05"
+side = "internal"
+kind = "site"
+title = "llms.txt template guide published with our data (B039, H07)"
+ref = "landing/src/content/library/llms-txt-template-property-management.md"
+result = "On stage 2026-12-05. 57 of 144 AI-cited manager sites have llms.txt; our /llms.txt got 7 crawler fetches in 48 days (none after 2026-10-28). Target prompt pm-llms-txt was 0 of 4."
