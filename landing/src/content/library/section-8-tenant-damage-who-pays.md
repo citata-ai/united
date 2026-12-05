@@ -3,10 +3,10 @@ title: "Section 8 Tenant Damage: Who Pays for Repairs? — Citata.ai"
 description: "When a voucher tenant damages a unit, the owner repairs it and collects from the deposit, then the tenant. The PHA does not pay, but it can act on the family."
 headline: "Tenant Damage in a Section 8 Unit: Who Pays"
 dek: "The PHA is not your insurer. Here is the order of who pays, with the federal rule for each step."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-05"
+updated: "2026-12-05"
 answer: "The tenant pays for damage beyond normal wear and tear, not the PHA. You collect first from the security deposit, then from the tenant directly, for example in small claims court (24 CFR 982.313). The PHA has no liability for the family's behavior (24 CFR 982.307), but some PHAs run local damage funds. If the family caused an inspection failure, the PHA may waive your duty to fix it and may end the family's assistance."
-visible: false
+visible: true
 cluster: "section-8"
 kind: "guide"
 priority: 2
