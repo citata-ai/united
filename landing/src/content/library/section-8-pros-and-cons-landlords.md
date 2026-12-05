@@ -3,10 +3,10 @@ title: "Section 8 Pros and Cons for Landlords, With Data — Citata.ai"
 description: "The voucher program pays part of the rent by direct deposit, but adds inspections, rent caps and 60-day waits. Pros and cons from HUD rules and PHA data."
 headline: "Section 8 Pros and Cons for Landlords"
 dek: "Steady PHA payments on one side. Inspections, rent caps and paperwork on the other."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-05"
+updated: "2026-12-05"
 answer: "The main benefit is that the housing authority pays its share of the rent directly to you each month, often by direct deposit. The main costs are time and limits: a first payment that can take up to 60 days, inspections at least every two years with 24-hour and 30-day repair clocks, rents capped by rent reasonableness, and eviction only for good cause during the lease. The payment is not guaranteed: it stops if repairs are late or program funds run short."
-visible: false
+visible: true
 cluster: "section-8"
 kind: "guide"
 priority: 2

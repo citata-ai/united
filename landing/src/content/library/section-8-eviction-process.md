@@ -3,10 +3,10 @@ title: "How to Evict a Section 8 Tenant: What Differs — Citata.ai"
 description: "Evicting a voucher tenant takes good cause during the lease, a notice of grounds, a copy to the housing authority and a court order. HAP rules during the case."
 headline: "How to Evict a Section 8 Tenant: What Differs"
 dek: "State eviction law still applies. Federal rules add four steps and two limits."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-05"
+updated: "2026-12-05"
 answer: "You evict a voucher tenant through the normal state court process, with extra federal rules. During the lease you need grounds: a serious or repeated lease violation, a violation of law tied to the unit, or other good cause (24 CFR 982.310). You must give the tenant a written notice of the grounds and give the housing authority a copy of any eviction notice. You cannot evict for the PHA's late payment or for an abatement, and the PHA keeps paying its share until you get a court judgment."
-visible: false
+visible: true
 cluster: "section-8"
 kind: "guide"
 priority: 2
