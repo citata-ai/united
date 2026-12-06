@@ -3,10 +3,10 @@ title: "Three-Way Reconciliation for Property Managers: Monthly Steps — Citata
 description: "Three-way reconciliation matches the bank statement, your trust account book balance and the total of owner and tenant ledgers. Steps, a worked example and fixes."
 headline: "Three-Way Reconciliation: How to Do It Each Month"
 dek: "Bank, book and ledgers must agree to the cent. Here is the monthly routine."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-06"
+updated: "2026-12-06"
 answer: "A three-way reconciliation checks that three numbers agree for your trust account: the adjusted bank balance, the book (cash journal) balance, and the sum of every owner, tenant and vendor ledger. Do it once a month for each trust account. If the three numbers do not match, find the cause, fix it, and write down what you did. California and Florida both require a monthly reconciliation of trust accounts."
-visible: false
+visible: true
 cluster: "pm-business"
 kind: "how-to"
 priority: 2
