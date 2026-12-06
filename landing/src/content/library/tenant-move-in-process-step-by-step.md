@@ -3,10 +3,10 @@ title: "Tenant Move-In Process: A Step-by-Step Landlord Checklist — Citata.ai"
 description: "The steps before and on a tenant's move-in day: funds to collect before keys, documents to sign, the condition checklist, key handover, and the welcome packet."
 headline: "Tenant Move-In Process: Step by Step"
 dek: "A 14-step checklist from signed lease to keys, with the state rules on condition reports."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-06"
+updated: "2026-12-06"
 answer: "Before move-in, collect cleared funds, a signed lease with all addenda, and any federal or state disclosures, such as the lead paint disclosure for homes built before 1978. On move-in day, walk the unit with the tenant, sign a condition checklist, record meter readings, and hand over keys against a signed receipt. Some states, such as Washington, Georgia and Michigan, set rules for the condition checklist itself."
-visible: false
+visible: true
 cluster: "landlord-ops"
 kind: "how-to"
 priority: 2

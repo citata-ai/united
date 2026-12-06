@@ -3,10 +3,10 @@ title: "Do Bad Tenant Reviews Cost Property Managers Owner Leads? — Citata.ai"
 description: "Owners read tenant reviews as a preview of how you will treat their renters. How owners read complaints, which ones you can prevent, and how to balance your review mix."
 headline: "How Tenant Reviews Affect Owner Leads"
 dek: "Owners read tenant complaints as a preview of how you will run their home."
-published: "2026-10-20"
-updated: "2026-10-20"
+published: "2026-12-06"
+updated: "2026-12-06"
 answer: "Bad tenant reviews can cost owner leads, because owners read them to guess how you will treat their renters and their property. One harsh review does little; a pattern of the same complaint, such as slow repairs or no reply, does real harm. BrightLocal's 2026 survey found 77% of consumers say negative reviews make them less likely to use a business. Fix the repeat causes, reply to every review, and ask owners for reviews as often as tenants."
-visible: false
+visible: true
 cluster: "pm-marketing"
 kind: "guide"
 priority: 2

@@ -3,10 +3,10 @@ title: "How to Write a Property Management City Page AI Cites — Citata.ai"
 description: "A city page gets cited when it holds facts no other page has: doors you manage there, local rules, rents, fees. Copy-paste pages risk Google's doorway policy."
 headline: "How to Write a Service-City Page That AI Cites"
 dek: "Swap the city name out: if the page still makes sense, AI has no reason to cite it."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-06"
+updated: "2026-12-06"
 answer: "Write one city page only where you have real work and real facts: doors you manage there, property types, local rules you handle, local rent data, your fees and a local review. A page with the city name swapped into a template gives an AI engine nothing new to cite, and Google's spam policy calls pages built that way doorway abuse. Start with your 3 to 5 biggest markets, link each page to your fee table and reviews, and add more cities only when you have facts for them."
-visible: false
+visible: true
 cluster: "ai-search"
 kind: "how-to"
 priority: 2
