@@ -3,10 +3,10 @@ title: "Trust Account Rules for Property Managers: CA, TX, FL Compared — Citat
 description: "Trust account rules for property managers: what money goes in, how fast, who may sign, how much of your own money is allowed, and what audits check. CA, TX, FL cited."
 headline: "Trust Account Rules for Property Management Companies"
 dek: "Deposit deadlines, signers, commingling limits and records, from 3 state rule books."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-06"
+updated: "2026-12-06"
 answer: "A property management company must hold owner rents, tenant security deposits and other client money in a trust account in its name as trustee, separate from its own money. Each state sets the details. California wants deposits within 3 business days, Texas by close of business on the second working day, and Florida limits broker money in a property management escrow account to $5,000. Every state expects records that show what you owe each owner and tenant."
-visible: false
+visible: true
 cluster: "pm-business"
 kind: "guide"
 priority: 2
