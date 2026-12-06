@@ -3,10 +3,10 @@ title: "Washington Eviction Process: 14-Day Notice, Court, Timeline — Citata.a
 description: "A Washington eviction for unpaid rent starts with a 14-day pay-or-vacate notice. You need a just cause, a superior court case ($45 fee) and a sheriff."
 headline: "Washington Eviction Process for Landlords"
 dek: "Just cause, a 14-day notice, a $45 court fee and a sheriff's writ."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-06"
+updated: "2026-12-06"
 answer: "In Washington, a landlord may end most tenancies only for a cause listed in RCW 59.18.650. For unpaid rent, the landlord serves a 14-day notice to pay or vacate in the form set by RCW 59.18.057. If the tenant does not pay, the landlord files an unlawful detainer case in superior court, where the filing fee is $45 (RCW 36.18.020). The show cause hearing falls 7 to 30 days after service (RCW 59.18.370), and only the sheriff may remove the tenant under a writ of restitution."
-visible: false
+visible: true
 cluster: "state-law"
 kind: "data"
 priority: 2

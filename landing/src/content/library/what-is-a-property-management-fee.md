@@ -3,10 +3,10 @@ title: "What Is a Property Management Fee? Rates and Extras — Citata.ai"
 description: "A property management fee is what an owner pays a manager to run a rental, often 8% to 12% of rent or a flat fee per door. What it covers and what costs extra."
 headline: "What Is a Property Management Fee?"
 dek: "The monthly fee, the base it is charged on, flat-fee models and the extras on top."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-06"
+updated: "2026-12-06"
 answer: "A property management fee is the recurring charge an owner pays a manager to run a rental day to day: collect rent, handle repairs, deal with tenants and send reports. Most US managers charge 8% to 12% of monthly rent (All Property Management); in a 722-branch sample the average was 8.49%, and flat-fee managers averaged $101.04 per unit per month (iPropertyManagement, updated 2026-09-23). Leasing, renewal, setup, inspection and eviction work usually cost extra."
-visible: false
+visible: true
 cluster: "glossary-templates"
 kind: "glossary"
 priority: 2
