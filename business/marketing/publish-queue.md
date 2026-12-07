@@ -32,7 +32,7 @@ Pages that went to stage and then to prod. Rule: `docs/growth-loop.md` "Publish 
 | 2026-11-28 | /guides/section-8-rent-limits/payment-standard-cuts-2026 | H01 | Refresh: 22 → 25 housing authorities (Chattanooga TN payment standard cut from 2026-12-01, Decatur AL 120% → 110% from 2027-01-01, East Greenwich RI stopped new vouchers), new section on January 2027 HAP and the 2026-12-11 stopgap end; sources read 2026-11-28 | 2026-11-28 |
 | 2026-11-30 | /guides/track-ai-traffic-property-management | H07 | Refresh: first 30 days of our AI traffic (4,076 bot fetches, 4 ChatGPT visits to 2026-11-30; 4 of 5 visits since 2026-10-18 by utm tag; clicks moved from brand pages to guides), new step 6 on ChatGPT Business Hub insights (help page read 2026-11-30), utm step rewritten (old OpenAI publishers FAQ URL now opens ChatGPT Atlas page), 2 new FAQ | 2026-11-30 |
 | 2026-12-05 | /guides/llms-txt-template-property-management | H07 | llms.txt template for PM sites, with our data: 57 of 144 AI-cited manager sites have the file; our /llms.txt got 7 crawler fetches in 48 days | 2026-12-05 |
-| 2026-12-07 | /guides/property-management-website-vendors-compared | H12 | PMW vs Fourandhalf vs Goodjuju vs ClearLead: prices, terms, ownership re-read 2026-12-07 (no list price changed since 2026-10-19), plus how often AI names each (ClearLead 7 of 42 answers) | |
+| 2026-12-07 | /guides/property-management-website-vendors-compared | H12 | PMW vs Fourandhalf vs Goodjuju vs ClearLead: prices, terms, ownership re-read 2026-12-07 (no list price changed since 2026-10-19), plus how often AI names each (ClearLead 7 of 42 answers) | 2026-12-07 |
 
 ## Asks for Tao (tick 2026-11-12)
 
