@@ -486,4 +486,20 @@ side = "internal"
 kind = "site"
 title = "Website vendor comparison published with re-read prices and AI mention counts (B041, H12)"
 ref = "landing/src/content/library/property-management-website-vendors-compared.md"
-result = "Staged 2026-12-07. 9 vendor pages re-read: no list price changed since 2026-10-19. AI run 2026-11-30: ClearLead named in 7 of 42 PM marketing answers, Goodjuju 5, PMW 4, Fourandhalf 4."
+result = "Live on citata.ai 2026-12-07 (smoke check 200). 9 vendor pages re-read: no list price changed since 2026-10-19. AI run 2026-11-30: ClearLead named in 7 of 42 PM marketing answers, Goodjuju 5, PMW 4, Fourandhalf 4."
+
+[[entry]]
+date = "2026-12-07"
+side = "internal"
+kind = "measure"
+title = "Weekly AI visibility run, 30 prompts (ChatGPT and Claude only: Gemini 403 on CLIProxy)"
+ref = "business/marketing/ai-visibility/2026-12-07/report.md"
+result = "Claude brand answers right: 4 of 4 (was 0 of 4); Anthropic bots 717 fetches (was 0). Non-brand: ChatGPT 3 of 55 (was 7 of 54), Claude 0 of 56. Landlord data 0 of 40. 2,048 AI bot fetches, 2 AI referrals in 7 days."
+
+[[entry]]
+date = "2026-12-07"
+side = "internal"
+kind = "measure"
+title = "Weekly measure W50: H11 invalidated, H13 proposed"
+ref = "business/marketing/reports/2026-W50.md"
+result = "CTT-O6 stays at 2 of 1,000 (closed 2026-11-18); 5 AI sessions in the 30 days to 2026-12-07, all ChatGPT. 2,046 AI bot fetches in 7 days. H11 kill line met (3 of 80 landlord answers cite us, 3.75%)."
