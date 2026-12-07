@@ -3,10 +3,10 @@ title: "1099 Forms for Property Managers: Owners, Vendors, Deadlines — Citata.
 description: "Property managers file 1099-MISC box 1 for rent paid to owners and 1099-NEC for vendor services. From 2026 payments, the threshold is $2,000. Deadlines inside."
 headline: "1099 Forms for Property Managers: Owners and Vendors"
 dek: "Which form goes to whom, the new $2,000 threshold, and the January 31 deadline."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-07"
+updated: "2026-12-07"
 answer: "A property management company files Form 1099-MISC, box 1, for the rent it pays over to each owner, and Form 1099-NEC, box 1a, for service vendors it pays who are not corporations. For payments made in 2026, the IRS threshold for both is $2,000 a year. File 1099-NEC with the IRS by January 31. File 1099-MISC by February 28 on paper or March 31 electronically, and give owners their copy by January 31."
-visible: false
+visible: true
 cluster: "pm-business"
 kind: "how-to"
 priority: 3

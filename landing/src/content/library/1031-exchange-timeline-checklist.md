@@ -3,10 +3,10 @@ title: "1031 Exchange Timeline: Day-by-Day Checklist for Owners — Citata.ai"
 description: "What must happen, and by which day, in a 1031 exchange: steps before you list, day 0 at closing, the day-45 identification rules, and the day-180 close."
 headline: "1031 Exchange Timeline: A Day-by-Day Checklist"
 dek: "Two clocks start the day your sale closes. Most of the work must happen before that day."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-07"
+updated: "2026-12-07"
 answer: "A delayed 1031 exchange runs on 2 deadlines that start when you transfer the property you sell. By day 45 you must identify the replacement property in a signed written document. By day 180, or your tax return due date with extensions if that is earlier, you must receive it. Before you list, pick a qualified intermediary and sign the exchange agreement, so you never receive the sale money. The deadlines do not move for weekends or slow lenders."
-visible: false
+visible: true
 cluster: "owner-education"
 kind: "checklist"
 priority: 3
