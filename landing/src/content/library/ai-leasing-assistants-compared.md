@@ -3,10 +3,10 @@ title: "AI Leasing Assistants: Features, Risk and Cost — Citata.ai"
 description: "Compare EliseAI, AppFolio and showing-platform AI by lead replies, tour booking, human handoff and cost. Test current listings and access rules before launch."
 headline: "AI Leasing Assistants: What to Compare"
 dek: "Buy accurate answers and clear handoffs, then test the assistant against your live leasing process."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-07"
+updated: "2026-12-07"
 answer: "Choose an AI leasing assistant that uses current listing data, books valid tours and hands exceptions to staff. EliseAI offers dedicated leasing tools; AppFolio embeds AI in its property platform. Showing platforms offer other options, but module scope and full pricing need a written quote."
-visible: false
+visible: true
 cluster: "software"
 kind: "comparison"
 priority: 3

@@ -3,10 +3,10 @@ title: "Can Property Managers Use AI to Write Blog Posts? — Citata.ai"
 description: "Yes, if a person adds real experience and checks every fact. Google allows AI content but treats mass-made pages for rankings as scaled content abuse."
 headline: "Can a Property Manager Use AI to Write Blog Posts?"
 dek: "What Google allows, what it calls spam, and the 8 things a person must add before you publish."
-published: "2026-10-19"
+published: "2026-12-07"
 updated: "2026-12-07"
 answer: "Yes. Google says appropriate use of AI is not against its guidelines, and it rewards quality however content is made. The risk is scale without value: Google calls many pages made mainly to manipulate rankings \"scaled content abuse\". A person must check every fact, add local experience and real numbers, and stand behind the post with a name."
-visible: false
+visible: true
 cluster: "ai-search"
 kind: "guide"
 priority: 3

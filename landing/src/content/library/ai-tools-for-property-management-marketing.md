@@ -3,10 +3,10 @@ title: "AI Tools for Property Management Marketing: Prices and Uses — Citata.a
 description: "Which AI tools help a property management company write content, design ads, build reports and answer owner leads, what each costs, and what a person must check."
 headline: "AI Tools for Property Management Marketing"
 dek: "Six tools, their list prices on 2026-10-19, and the checks a person must still do."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-07"
+updated: "2026-12-07"
 answer: "A general assistant such as ChatGPT Plus ($20 a month), Claude Pro ($20 a month, or $17 a month billed yearly) or Google AI Pro ($19.99 a month) covers most writing, editing and report work. Canva Pro ($144 a year) covers ad and social graphics. A chat tool such as Tidio (from $24.17 a month) can answer website visitors. A person must still check every fact, every number, every fee and every ad for Fair Housing risk before it goes out."
-visible: false
+visible: true
 cluster: "pm-marketing"
 kind: "comparison"
 priority: 3
