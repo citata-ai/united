@@ -3,10 +3,10 @@ title: "Passive Loss Rules and the $25,000 Allowance — Citata.ai"
 description: "A rental loss is passive, but owners who actively participate can deduct up to $25,000 against wages. The allowance phases out from $100,000 to $150,000."
 headline: "Can You Deduct a Rental Loss Against Your Salary?"
 dek: "The $25,000 allowance, the income phaseout, and what happens to the losses you can't use."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-02"
+updated: "2026-12-02"
 answer: "Sometimes. IRS Publication 925 treats most rental activity as passive, so a rental loss usually offsets only passive income. If you actively participate, you can deduct up to $25,000 of rental loss against wages. The allowance drops by 50% of your modified adjusted gross income above $100,000 and is gone at $150,000. Losses you can't use carry forward on Form 8582."
-visible: false
+visible: true
 cluster: "owner-education"
 kind: "guide"
 priority: 2

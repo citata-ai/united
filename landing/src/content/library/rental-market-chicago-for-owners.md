@@ -3,10 +3,10 @@ title: "Chicago Rental Market 2026 for Owners: Rents, FMR, Rules — Citata.ai"
 description: "Chicago rents are up 4.4% in a year, and HUD's FY2027 fair market rent for a 2-bedroom rose 12.9% to $2,011. What the numbers and local rules mean for owners."
 headline: "The Chicago Rental Market for Owners, Fall 2026"
 dek: "Rents up 4.4% in a year, a 12.9% FMR jump, and the city rules that cut into returns."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-04"
+updated: "2026-12-04"
 answer: "Chicago is one of the stronger US rental markets in fall 2026. Apartment List puts the city median rent at $1,882 in its October 2026 report, up 4.4% in a year, while US rents fell 0.4%. HUD raised the FY2027 fair market rent for a Chicago-area 2-bedroom by 12.9%, to $2,011. Rents dip each fall, and the city's RLTO adds deposit and notice rules that cost money when you get them wrong."
-visible: false
+visible: true
 cluster: "local-market"
 kind: "local"
 priority: 2

@@ -3,10 +3,10 @@ title: "Why ChatGPT Recommends Your Competitor and Not You — Citata.ai"
 description: "ChatGPT names the property managers it finds on the pages its search returns. Compare your sources, reviews and city pages with theirs, then fix the gaps."
 headline: "Why ChatGPT Recommends Your Competitor Instead of You"
 dek: "The answer is usually in the sources ChatGPT links, not in your website design."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-07"
+updated: "2026-12-07"
 answer: "ChatGPT names a competitor because its web search found that competitor on the pages it trusts for your city, and did not find you there. In our 50-city test, ChatGPT used a directory or review site in 48 of 50 answers and a manager's own site in 15. Open the sources ChatGPT links, check which ones list your competitor and not you, and fix those gaps first. Then check that your own site names the city, the services and the fees in plain words."
-visible: false
+visible: true
 cluster: "ai-search"
 kind: "guide"
 priority: 2

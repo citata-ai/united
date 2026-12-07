@@ -3,10 +3,10 @@ title: "AI Prompts a Property Manager Should Track Each Month — Citata.ai"
 description: "A ready list of 30 owner prompts to run in ChatGPT, Gemini and Claude each month: discovery, fees, property types, comparisons and brand checks, with your city."
 headline: "The AI Prompts a Property Manager Should Track"
 dek: "30 owner questions, 5 groups, one city slot: a list you can copy and run monthly."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-02"
+updated: "2026-12-02"
 answer: "Track 20 to 30 prompts that owners ask before they hire a manager, each with your city in it. Cover 5 groups: who to hire, fees, property types, comparisons and your brand. Run each prompt in ChatGPT, Gemini and Claude at least 2 times a month and log who is named and which sources are linked. Keep the words the same every month, so you compare like with like."
-visible: false
+visible: true
 cluster: "ai-search"
 kind: "template"
 priority: 2

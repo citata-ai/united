@@ -3,10 +3,10 @@ title: "Property Management Leasing Fee: How Much to Charge in 2026 — Citata.a
 description: "How much to charge for a leasing or tenant placement fee: published ranges of 50% to 100% of first month's rent, flat fees, what it covers, and a cost check."
 headline: "How Much to Charge for a Leasing Fee"
 dek: "Published ranges, a cost check per lease, and rules for turnover and days on market."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-02"
+updated: "2026-12-02"
 answer: "Most published leasing fees fall between 50% and 100% of the first month's rent. Rentec Direct puts the usual range at 75% to 100%, and Home365's 2026 guide at 50% to 100%, with some managers at a flat $300 to $600. Set your fee from your own cost per lease, not only from the market range, and write down how it works on turnover and long vacancies."
-visible: false
+visible: true
 cluster: "pm-business"
 kind: "guide"
 priority: 2

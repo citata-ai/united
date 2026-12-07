@@ -3,10 +3,10 @@ title: "Texas Late Fee Law: 12% and 10% Caps, Grace Period — Citata.ai"
 description: "Texas Property Code 92.019 lets you charge a late rent fee only if the lease names it and rent is unpaid 2 full days. Safe caps: 12% (1–4 units) or 10% (5+)."
 headline: "Texas Late Fee Law: Caps, Grace Period and Lease Terms"
 dek: "One statute, Property Code 92.019, sets the cap, the wait and the penalty."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-06"
+updated: "2026-12-06"
 answer: "A Texas landlord may charge a late rent fee only if the written lease gives notice of it, the fee is reasonable, and rent stays unpaid for 2 full days after the due date (Property Code 92.019). A fee is presumed reasonable up to 12% of monthly rent in a building with 4 or fewer units, or 10% in a building with more than 4. A daily fee is allowed, but the initial and daily fees count as one late fee. A landlord who breaks the rule owes the tenant $100, 3 times the illegal fee, and attorney's fees."
-visible: false
+visible: true
 cluster: "state-law"
 kind: "data"
 priority: 2

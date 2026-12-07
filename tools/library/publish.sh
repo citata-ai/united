@@ -7,11 +7,11 @@ JOB=publish
 source "$(dirname "$0")/common.sh"
 lock
 sync_stage
-n=$(python3 tools/library/library.py run-count)
+n=${CITATA_PUBLISH_COUNT:-$(python3 tools/library/library.py run-count)}
 [ "$n" -gt 0 ] || { log "nothing to publish in this slot"; exit 0; }
-out=$(cd landing && node scripts/publish-library.mjs "$n")
+out=$(cd landing && node scripts/publish-library.mjs "$n" --no-cover)
 slugs=$(echo "$out" | sed -n 's#^published /guides/##p')
-[ -n "$slugs" ] || { log "no draft with a cover; $out"; git push -q origin stage; exit 0; }
+[ -n "$slugs" ] || { log "no draft to publish; $out"; git push -q origin stage; exit 0; }
 k=$(echo "$slugs" | wc -l | tr -d ' ')
 fail() { log "FAIL: $*"; git checkout -- landing/src/content/library; exit 1; }
 bunx vitest run landing/library.test.ts landing/guide-covers.test.ts >/dev/null 2>&1 || fail "tests"

@@ -3,10 +3,10 @@ title: "How Much Notice for a Rent Increase? Rules by Lease Type — Citata.ai"
 description: "Rent increase notice is often 30 to 90 days, set by state law. See the rules for fixed leases and month-to-month, with California, Oregon and New York examples."
 headline: "How Much Notice Do You Need for a Rent Increase?"
 dek: "State law sets the clock, and the number of days often grows with the size of the increase."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-03"
+updated: "2026-12-03"
 answer: "State law sets rent increase notice, so no single national number exists. Many states use 30 days for a month-to-month tenancy, but some use more: California requires 90 days for an increase over 10%, Oregon requires 90 days, and New York requires 30, 60 or 90 days based on how long the tenant has lived there. During a fixed-term lease, the rent usually stays the same until the lease ends, unless the lease itself allows a raise."
-visible: false
+visible: true
 cluster: "landlord-ops"
 kind: "guide"
 priority: 2

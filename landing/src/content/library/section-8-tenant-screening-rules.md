@@ -3,10 +3,10 @@ title: "How to Screen a Section 8 Applicant Fairly and Legally — Citata.ai"
 description: "The landlord, not the PHA, screens a voucher applicant. Use the same written criteria for all, and where source-of-income law applies, test only the tenant share."
 headline: "How to Screen a Section 8 Applicant Fairly"
 dek: "The PHA checks eligibility. You check tenancy. One written policy keeps both clean."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-05"
+updated: "2026-12-05"
 answer: "Yes, a landlord screens a voucher holder, because the PHA does not do it for you (24 CFR 982.307). You may look at rent and utility payment history, care of past units, respect for neighbors, and criminal activity that threatens others. Use the same written criteria for every applicant. Where a source-of-income law applies, run any income test on the tenant's share of the rent, not the full rent."
-visible: false
+visible: true
 cluster: "section-8"
 kind: "how-to"
 priority: 2

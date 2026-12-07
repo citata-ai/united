@@ -3,10 +3,10 @@ title: "How to Calculate Owner Lifetime Value for a PM Company — Citata.ai"
 description: "Owner lifetime value equals yearly gross margin per owner times average tenure, plus value from extra doors. Formula, worked example and how to set ad spend from it."
 headline: "How to Calculate Owner Client Lifetime Value"
 dek: "One owner can be worth years of fees. Use your own records, not industry guesses."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-02"
+updated: "2026-12-02"
 answer: "Owner lifetime value is the gross margin one owner brings each year times the number of years the average owner stays, plus the value of extra doors they add. Add management fees, leasing fees, renewal fees and other recurring owner fees per door, subtract the direct cost to serve, and multiply by doors per owner. Then set a maximum cost per signed owner well below that number, such as one third."
-visible: false
+visible: true
 cluster: "pm-marketing"
 kind: "how-to"
 priority: 2

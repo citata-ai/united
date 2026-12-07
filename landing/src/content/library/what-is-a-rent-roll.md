@@ -3,10 +3,10 @@ title: "What Is a Rent Roll? Columns, Example and Uses — Citata.ai"
 description: "A rent roll is a snapshot of every unit: tenant, lease dates, rent, deposit and balance. Columns, a sample, why lenders ask for it, and rent roll vs ledger."
 headline: "What Is a Rent Roll, and What Should It Show?"
 dek: "A snapshot of every unit on one date, with a sample table and 5 checks buyers run."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-06"
+updated: "2026-12-06"
 answer: "A rent roll is a report that lists every unit in a property on one date, with the tenant, lease start and end dates, monthly rent, deposit held, amount paid and balance owed. It shows what a property earns now and what is at risk. Buyers, appraisers and lenders ask for it to check income before a sale or a loan. A rent roll is a snapshot of all units; a rent ledger is the payment history of one tenant."
-visible: false
+visible: true
 cluster: "glossary-templates"
 kind: "glossary"
 priority: 2

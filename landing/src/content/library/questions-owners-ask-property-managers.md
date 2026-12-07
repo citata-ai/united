@@ -3,10 +3,10 @@ title: "Questions Owners Ask Property Managers, With Good Answers — Citata.ai"
 description: "Owners ask about fees, screening, late rent and cancel terms before they sign. Here are the 12 common questions, how to answer each, and what to put online."
 headline: "Questions Owners Ask Property Managers Before They Sign"
 dek: "Twelve owner questions, a plain answer pattern for each, and which answers belong on your site."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-03"
+updated: "2026-12-03"
 answer: "Owners ask first what you charge, then how you pick tenants, what happens when rent is late, and how they can leave. Answer each with a number, a written process and a document you can show. Put the same answers on your website, so owners and AI answers find them before the call."
-visible: false
+visible: true
 cluster: "pm-marketing"
 kind: "guide"
 priority: 2

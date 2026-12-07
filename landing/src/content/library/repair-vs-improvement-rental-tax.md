@@ -3,10 +3,10 @@ title: "Repair or Improvement? How the IRS Sees Rental Property Work — Citata.
 description: "Is rental work a deductible repair or an improvement to depreciate? The IRS betterment, restoration and adaptation test, 3 safe harbors and examples."
 headline: "Repair or Improvement? How the IRS Sees Rental Work"
 dek: "One test with 3 questions decides if you deduct the bill now or over 27.5 years."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-04"
+updated: "2026-12-04"
 answer: "Rental work is an improvement if it betters the property, restores it, or adapts it to a new use. The IRS calls this the betterment, restoration and adaptation test. Improvements are depreciated, often over 27.5 years for a residential building. Other work is a repair you can usually deduct in the year you pay it. Three safe harbors can turn some capital costs into current deductions: the de minimis safe harbor ($2,500 per item or invoice for most owners), the routine maintenance safe harbor, and the safe harbor for small taxpayers."
-visible: false
+visible: true
 cluster: "owner-education"
 kind: "comparison"
 priority: 2

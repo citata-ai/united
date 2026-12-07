@@ -3,10 +3,10 @@ title: "Owner Onboarding Checklist: The First 90 Days for a PM Company — Citat
 description: "An owner onboarding checklist for property managers: week 1 tasks, the first owner call, the welcome packet, and how to set repair and statement rules."
 headline: "Owner Onboarding: A 90-Day Checklist"
 dek: "Week 1 tasks, three owner calls and one packet that set the rules early."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-02"
+updated: "2026-12-02"
 answer: "In a new owner's first 90 days, collect every document in week 1, call the owner by day 3, and send a welcome packet that states fees, repair limits and the statement date. Then call again after the first statement and at day 90. Rent Manager cites consultant Michael Watkins: the first quarter forms the client's first impression, and owners with a bad first impression are more likely to leave."
-visible: false
+visible: true
 cluster: "pm-business"
 kind: "checklist"
 priority: 2

@@ -3,10 +3,10 @@ title: "How the Section 8 Tenant Share of Rent Is Calculated — Citata.ai"
 description: "The voucher family pays its Total Tenant Payment, usually 30% of adjusted income, plus any rent above the payment standard. The PHA pays the rest as HAP."
 headline: "How the Tenant's Share of Section 8 Rent Works"
 dek: "Four numbers decide the split: income, payment standard, rent and utility allowance."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-05"
+updated: "2026-12-05"
 answer: "The family pays its Total Tenant Payment (TTP), which is the highest of 30% of monthly adjusted income, 10% of monthly income, a welfare rent where it applies, or the PHA's minimum rent of up to $50 (24 CFR 5.628, 5.630). The PHA pays the housing assistance payment (HAP): the lower of the payment standard or the gross rent, minus the TTP (24 CFR 982.505). If the gross rent is above the payment standard, the family pays the difference too, but at move-in its share may not exceed 40% of adjusted monthly income."
-visible: false
+visible: true
 cluster: "section-8"
 kind: "data"
 priority: 2

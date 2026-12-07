@@ -3,10 +3,10 @@ title: "Property Management Agreement Owner Checklist — Citata.ai"
 description: "Before you sign a property management agreement, check the term and exit fee, the repair limit, who keeps the tenant after you cancel, and trust funds."
 headline: "What to Check in a Property Management Agreement"
 dek: "A clause-by-clause checklist for owners, with fair terms and red flags."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-02"
+updated: "2026-12-02"
 answer: "Check four areas before you sign. The term and cancellation clause: how long it runs, the notice to end it, and any fee. The repair limit: how much the manager can spend without your approval. The tenant clause: what happens to current leases and fees after you cancel. And the money clause: where rent, deposits and reserves sit. State law can set deposit rules, such as separate accounts in Florida and trust accounts in Washington."
-visible: false
+visible: true
 cluster: "owner-education"
 kind: "checklist"
 priority: 2

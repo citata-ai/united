@@ -29,6 +29,10 @@ Pages that went to stage and then to prod. Rule: `docs/growth-loop.md` "Publish 
 | 2026-11-14 | /guides/ai-visibility-audit-property-management | H07 | How to check if AI recommends your PM company: 5 owner prompts, free tools (Ahrefs checker, HubSpot grader, ChatGPT Business Hub; pages read 2026-11-14), our 2026-11-13 data (Ahrefs named 6/6, us 0/6), 100-point score | 2026-11-14 |
 | 2026-11-16 | /research/ai-property-manager-index-2026 (update 2, + /data/ai-property-manager-index-2026-11-16.csv) | H03 | Sources over 3 dates: ChatGPT Expertise.com 30 -> 20 -> 8 of 50, Birdeye 17 -> 23, ThePropertyManagementDirectory.com 0 -> 19; Claude Yelp 50/50; 15 of 50 cities share a source; Goodjuju 2026-10-30 study compared (read 2026-11-16); Gemini not run (403) | 2026-11-16 |
 | 2026-11-27 | /guides/landlord-laws-2027 | H07 | Refresh: California SB 1296 (written pet policy with every application, fee refund, from 2027-04-01) and SB 1365 (10% emergency rent limit for any lease term, from 2027-01-01), HUD NSPIRE for vouchers by 2027-02-01; chaptered texts and FR 2025-19070 read 2026-11-27; WA flood disclosure dropped (no primary loaded) | 2026-11-27 |
+| 2026-11-28 | /guides/section-8-rent-limits/payment-standard-cuts-2026 | H01 | Refresh: 22 → 25 housing authorities (Chattanooga TN payment standard cut from 2026-12-01, Decatur AL 120% → 110% from 2027-01-01, East Greenwich RI stopped new vouchers), new section on January 2027 HAP and the 2026-12-11 stopgap end; sources read 2026-11-28 | 2026-11-28 |
+| 2026-11-30 | /guides/track-ai-traffic-property-management | H07 | Refresh: first 30 days of our AI traffic (4,076 bot fetches, 4 ChatGPT visits to 2026-11-30; 4 of 5 visits since 2026-10-18 by utm tag; clicks moved from brand pages to guides), new step 6 on ChatGPT Business Hub insights (help page read 2026-11-30), utm step rewritten (old OpenAI publishers FAQ URL now opens ChatGPT Atlas page), 2 new FAQ | 2026-11-30 |
+| 2026-12-05 | /guides/llms-txt-template-property-management | H07 | llms.txt template for PM sites, with our data: 57 of 144 AI-cited manager sites have the file; our /llms.txt got 7 crawler fetches in 48 days | 2026-12-05 |
+| 2026-12-07 | /guides/property-management-website-vendors-compared | H12 | PMW vs Fourandhalf vs Goodjuju vs ClearLead: prices, terms, ownership re-read 2026-12-07 (no list price changed since 2026-10-19), plus how often AI names each (ClearLead 7 of 42 answers) | 2026-12-07 |
 
 ## Asks for Tao (tick 2026-11-12)
 
@@ -64,3 +68,26 @@ Pages that went to stage and then to prod. Rule: `docs/growth-loop.md` "Publish 
 
 - Gemini is still out of the visibility run (403/503 on CLIProxy since 2026-11-16). H11 baseline has ChatGPT and Claude only.
 - Say "publish" if you want this data and tool change on `main` too. Prod pages do not change.
+
+## Asks for Tao (tick 2026-11-30)
+
+- B012 (score 7, top of the backlog) is still blocked: agents have no Bing Webmaster Tools API key or GSC read access. Put a key in Infisical project `citata` to unblock it.
+- B038: claim Citata.ai in ChatGPT Business Hub (Persona identity check needs a person). Then the agents can read 28-day mentions and clicks for the scorecard.
+
+## Measure 2026-11-30 (data and docs only, on stage)
+
+- AI visibility runs `business/marketing/ai-visibility/2026-11-23/` and `2026-11-30/`, report `business/marketing/reports/2026-W49.md`, `hypotheses.toml` (H01 invalidated, H12 proposed), backlog B040 live, journal. No page change. Waits for Tao's "publish".
+
+## Tick 2026-12-04 (outreach template, on stage)
+
+- H10-E1, B008: `business/marketing/outreach/h10-pitch-template.md` (Pitch A webtonic.io, Pitch B llmpulse.ai, Pitch C for other lists), llmpulse.ai row in `h10-targets.csv`. No page change: nothing to publish for users.
+
+## Asks for Tao (tick 2026-12-04)
+
+- Read `business/marketing/outreach/h10-pitch-template.md`. Approve it (or edit), then send Pitch A at https://www.webtonic.io/contact and Pitch B at https://llmpulse.ai/contact from grow@citata.ai. Before B, copy 2 numbers from the live index page into it.
+- webtonic.io checks Clutch, G2 and Trustpilot reviews. We have none. One real review on a Clutch or G2 profile (H09) makes Pitch A stronger.
+- Still open: B012 (Bing/GSC key), B038 (ChatGPT Business Hub claim).
+
+## Measure 2026-12-07 (data and docs only, on stage)
+
+- AI visibility run `business/marketing/ai-visibility/2026-12-07/`, report `business/marketing/reports/2026-W50.md`, `hypotheses.toml` (H11 invalidated, H13 proposed, H07 and H09 re-scored), journal. No page change. Waits for Tao's "publish".

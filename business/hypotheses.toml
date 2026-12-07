@@ -17,6 +17,15 @@
 # (chatgpt -> /about 2026-10-26, chatgpt -> / 2026-11-04), 1,043 AI bot fetches in 7 days. H02 and H06 invalidated
 # (kill_if: fewer than 15 AI sessions 21 days after publish; both 0). H01 confidence 3 to 2: 0 sessions, kill_if
 # not met only through its bot-fetch part. Report: business/marketing/reports/2026-W47.md.
+# Measure 2026-11-30 (W49, 12 days after the CTT-O6 window; no W48 measure run): CTT-O6 closed at 2 of 1,000 AI referral
+# sessions (2026-10-19 to 2026-11-18). 3 more ChatGPT sessions came after the window (2026-11-22, 11-23, 11-26), all to
+# H07 agency guides. H01 invalidated (0 of 400 at due). H11: first cites of our data pages, 3 of 40 landlord answers
+# (7.5%), 1 of 2 runs done. H12 proposed. Report: business/marketing/reports/2026-W49.md.
+# Measure 2026-12-07 (W50): 7 AI referral sessions since 2026-10-18, all ChatGPT; 2 in the 7 days to 2026-12-07
+# (payment-standard-cuts-2026 on 2026-12-02, property-management-marketing-agencies on 2026-12-03); 5 in the 30 days to
+# 2026-12-07. 2,046 AI bot fetches in 7 days (Anthropic 718, was 0). H11 invalidated: run 2 cites us in 0 of 40
+# landlord answers, 3 of 80 (3.75%) over 2 runs, under the 5% kill line. H09: Claude brand right 4 of 4, run 1 of 2.
+# H07 confidence 6 to 5 (non-brand share 2.7%, was 6.4%). H13 proposed. Report: business/marketing/reports/2026-W50.md.
 
 [[hypothesis]]
 id = "H01"
@@ -29,8 +38,8 @@ baseline = 0
 target = 400
 due = "2026-11-18"
 kill_if = "Fewer than 20 AI sessions and fewer than 3 AI bot fetches per page 21 days after publish."
-ice = { impact = 9, confidence = 2, ease = 7 }
-status = "running"
+ice = { impact = 9, confidence = 1, ease = 7 }
+status = "invalidated"
 
 [[hypothesis]]
 id = "H02"
@@ -139,7 +148,7 @@ metric = "ai_mention_share"
 target = 100
 due = "2026-11-18"
 kill_if = "Never: entity hygiene. Park when 2 runs in a row are correct."
-ice = { impact = 4, confidence = 7, ease = 7 }
+ice = { impact = 4, confidence = 8, ease = 7 }
 status = "running"
 
 [[hypothesis]]
@@ -167,8 +176,36 @@ baseline = 0
 target = 20
 due = "2026-12-14"
 kill_if = "Cited in fewer than 5% of the 10 new prompts' answers after 2 weekly runs: then stop new data pages for clicks and move the effort to H10 and H05."
-ice = { impact = 7, confidence = 4, ease = 9 }
+ice = { impact = 7, confidence = 5, ease = 9 }
+status = "invalidated"
+
+[[hypothesis]]
+id = "H12"
+objective = "CTT-O6"
+lever = "comparison"
+statement = "If we publish one honest comparison page for each 'which agency or vendor' prompt that property managers ask AI (marketing agency, GEO agency, website vendor, AI visibility tool), with prices, terms and our own AI answer data, then ChatGPT sends 10 AI referral sessions to these pages in the 30 days to 2026-12-30."
+because = "Measure 2026-11-30: all 3 AI sessions since 2026-11-18 came from ChatGPT to 2 agency comparison guides (/guides/property-management-marketing-agencies 2, /guides/geo-agencies-for-property-management 1). In 6 weeks, 0 AI sessions came to data pages, tools or software comparisons. On pm-geo prompts ChatGPT cites us in 4 of 23 answers."
+metric = "ai_referral_sessions"
+baseline = 3
+target = 10
+due = "2026-12-30"
+kill_if = "Fewer than 3 AI sessions to the comparison pages in the 30 days to 2026-12-30."
+ice = { impact = 4, confidence = 5, ease = 8 }
 status = "running"
+
+[[hypothesis]]
+id = "H13"
+objective = "CTT-O3"
+lever = "entity"
+statement = "If the Clutch, The Manifest and G2 profiles show our real prices (Starter $750/mo, Growth $2,000/mo) and the free audit, then Claude's brand review answers state our prices right in 4 of 4 answers by 2026-12-28."
+because = "AI visibility run 2026-12-07: both Claude brand-reviews answers say Citata.ai publishes no prices and quote the Clutch rate '$50-$99 an hourly rate'. The site, its schema and llms.txt show the prices, so Claude trusts the third-party profile over our site."
+metric = "ai_mention_share"
+baseline = 0
+target = 100
+due = "2026-12-28"
+kill_if = "Profiles updated and Claude still gives the wrong price in 2 weekly runs in a row: then the fact comes from elsewhere; look for the source."
+ice = { impact = 3, confidence = 6, ease = 6 }
+status = "proposed"
 
 # --- Experiments: one row per run. The routine appends rows and fills result and learned. ---
 
@@ -185,11 +222,11 @@ status = "running"
 id = "H01-E1"
 hypothesis = "H01"
 start = "2026-10-19"
-actions = ["Pull HUD FY2027 FMR data for the top 50 FMR areas (HUD 2024 population rank)", "Build one page per metro plus a hub page (staged 2026-10-19, 51 pages; 30 values cross-checked vs HUD rows)", "Ship to stage; publish after owner check", "B019 (2026-10-22): payment standard cuts tracker, 22 housing authorities, one source per row, HUD 2026 Budget Management Letter; linked from the hub, /guides and matching metro pages", "B020 (2026-10-28): Section 8 funding in 2027 page: stopgap law P.L. 119-103 to 2026-12-11, CRS R49341 voucher funding table, shortfall rules from PIH 2026-12, 24 CFR 982.454, EHV to TPV by 2026-12-31 (PIH 2026-25); linked from the hub, /guides and llms.txt. Refresh when full-year FY2027 funding passes.", "B021 (2026-10-29): EHV end page /guides/emergency-housing-vouchers-landlords: PIH 2026-25 TPV rule (NAHRO, SHRA, Legal Aid Society of San Diego), dated table of 6 PHA notices, owner changes (payment standard, no reissue); linked from section-8-funding-2027 and /guides", "B005 (2026-10-30): /guides/property-management-fees-by-state: 16-state table from iPropertyManagement (updated 2026-09-23) for monthly, flat, leasing, renewal, setup and inspection fees, plus our first-year cost on $2,000 rent; no state guessed; linked from the fee calculator and how-much-does-a-property-manager-cost-owner"]
+actions = ["Pull HUD FY2027 FMR data for the top 50 FMR areas (HUD 2024 population rank)", "Build one page per metro plus a hub page (staged 2026-10-19, 51 pages; 30 values cross-checked vs HUD rows)", "Ship to stage; publish after owner check", "B019 (2026-10-22): payment standard cuts tracker, 22 housing authorities, one source per row, HUD 2026 Budget Management Letter; linked from the hub, /guides and matching metro pages", "B020 (2026-10-28): Section 8 funding in 2027 page: stopgap law P.L. 119-103 to 2026-12-11, CRS R49341 voucher funding table, shortfall rules from PIH 2026-12, 24 CFR 982.454, EHV to TPV by 2026-12-31 (PIH 2026-25); linked from the hub, /guides and llms.txt. Refresh when full-year FY2027 funding passes.", "B021 (2026-10-29): EHV end page /guides/emergency-housing-vouchers-landlords: PIH 2026-25 TPV rule (NAHRO, SHRA, Legal Aid Society of San Diego), dated table of 6 PHA notices, owner changes (payment standard, no reissue); linked from section-8-funding-2027 and /guides", "B005 (2026-10-30): /guides/property-management-fees-by-state: 16-state table from iPropertyManagement (updated 2026-09-23) for monthly, flat, leasing, renewal, setup and inspection fees, plus our first-year cost on $2,000 rent; no state guessed; linked from the fee calculator and how-much-does-a-property-manager-cost-owner", "B035 (2026-11-28): payment standard cuts tracker refresh: 22 → 25 housing authorities (Chattanooga TN cut from 2026-12-01, Decatur AL 120% → 110% from 2027-01-01, East Greenwich RI new vouchers stopped), plus a January 2027 section: stopgap P.L. 119-103 ends 2026-12-11, Senate THUD draft 2026-11-16 with no vote (Government Shutdown Tracker, checked 2026-11-25). Done as a refresh, not a new page: the tracker already held HOC and NYCHA."]
 urls = ["https://citata.ai/guides/section-8-rent-limits", "https://citata.ai/guides/section-8-rent-limits/payment-standard-cuts-2026", "https://citata.ai/guides/section-8-rent-limits/section-8-funding-2027", "https://citata.ai/guides/section-8-rent-limits/chicago-fair-market-rent-2027", "https://citata.ai/guides/section-8-rent-limits/houston-fair-market-rent-2027", "https://citata.ai/guides/emergency-housing-vouchers-landlords", "https://citata.ai/guides/property-management-fees-by-state"]
 result = 0
-learned = "Measure 2026-11-02 (14 days live): 0 AI referral sessions to H01 pages. AI bots fetched all 50 metro pages, 919 times since 2026-10-19 (18.4 a page), plus 477 fetches of the hub and sub-pages. The bot part of kill_if passes; the session part is open until 2026-11-09. Bots read the pages, but no AI answer has sent a click we can see. Measure 2026-11-16 (28 days live): still 0 AI referral sessions to H01 pages. 189 AI bot fetches of the 50 metro pages since 2026-11-02 (3.8 a page, all 50 fetched), down from the first 14 days. kill_if not met: it needs both parts, and the fetch part passes. Target 400 by 2026-11-18 will be missed."
-status = "running"
+learned = "Measure 2026-11-02 (14 days live): 0 AI referral sessions to H01 pages. AI bots fetched all 50 metro pages, 919 times since 2026-10-19 (18.4 a page), plus 477 fetches of the hub and sub-pages. The bot part of kill_if passes; the session part is open until 2026-11-09. Bots read the pages, but no AI answer has sent a click we can see. Measure 2026-11-16 (28 days live): still 0 AI referral sessions to H01 pages. 189 AI bot fetches of the 50 metro pages since 2026-11-02 (3.8 a page, all 50 fetched), down from the first 14 days. kill_if not met: it needs both parts, and the fetch part passes. Target 400 by 2026-11-18 will be missed. Measure 2026-11-30: CTT-O6 window closed with 0 AI referral sessions to H01 pages (0 of 400). 0 also from 2026-11-18 to 2026-11-30. Bots still read them: 208 AI bot fetches of the 50 metro pages in the 14 days to 2026-11-30 (4.2 a page, all 50 fetched). First AI cites (run 2026-11-30, H11): ChatGPT cites payment-standard-cuts-2026 in 2 answers and chicago-fair-market-rent-2027 in 1. Status invalidated: the bet was 400 sessions by the due date, and the data shows 0. The pages stay live; H11 tracks if AI cites them."
+status = "done"
 
 [[experiment]]
 id = "H02-E1"
@@ -216,7 +253,7 @@ hypothesis = "H09"
 start = "2026-10-19"
 actions = ["Add live X, Trustpilot, Clutch, G2, Medium, Substack profiles to Organization sameAs", "Create Wikidata item (needs a person: account)", "Finish LinkedIn and Crunchbase (blocked on Tao)"]
 urls = []
-learned = "AI visibility run 2026-11-02, read by hand: brand answers right in 5 of 12 (ChatGPT 4 of 4, Gemini 1 of 4, Claude 0 of 4). Claude still names Citate.ai or Citant.ai. Anthropic bots fetched 1 page in the 7 days to 2026-11-02 (0 from 2026-10-21 to 2026-11-02 except 1 on 2026-10-29); robots.txt allows ClaudeBot and a ClaudeBot user agent gets 200. Wikidata, LinkedIn, Crunchbase still open."
+learned = "AI visibility run 2026-11-02, read by hand: brand answers right in 5 of 12 (ChatGPT 4 of 4, Gemini 1 of 4, Claude 0 of 4). Claude still names Citate.ai or Citant.ai. Anthropic bots fetched 1 page in the 7 days to 2026-11-02 (0 from 2026-10-21 to 2026-11-02 except 1 on 2026-10-29); robots.txt allows ClaudeBot and a ClaudeBot user agent gets 200. Wikidata, LinkedIn, Crunchbase still open. Run 2026-12-07, read by hand: brand right in ChatGPT 4 of 4 and Claude 4 of 4 (Claude was 0 of 4 on 2026-11-30); Anthropic bots fetched 718 pages in 7 days (was 0). Wikidata still has no item. Correct run 1 of 2: park H09 if 2026-12-14 is correct too. New wrong fact: Claude says we publish no prices (see H13)."
 status = "running"
 
 [[experiment]]
@@ -233,8 +270,9 @@ status = "done"
 id = "H07-E1"
 hypothesis = "H07"
 start = "2026-10-31"
-actions = ["B027 (2026-10-31): refreshed /guides/how-owners-choose-a-property-manager-with-ai with PM Trends 2026 Q375 (Harris Poll, n=500, 1-10 units, 54% used AI, 75% plan to, MoE 6.1, PDF read) and Buildium 2026 Rental Owners' Survey (n=300, 23% excellent value, hiring and switch reasons); removed the false claim 'no public survey measures landlords alone'; new FAQ, updated date, change note. Corrected 2 library pages: the study is PM Trends, Rentvine is a sponsor.", "B025 (2026-11-03): refreshed /guides/geo-agencies-for-property-management with our AI answer data: 4 agency prompts x 3 engines x 2 runs on 2026-10-19 and 2026-11-02 (24 answers each; Goodjuju 6->11, First Page Sage 8->11, ClearLead 6->9, Citata 0->3, all ChatGPT citing this guide; 95 distinct companies named). Re-read 7 price pages: Goodjuju 15 days notice, FirstIndex moved to firstindex.com, 3 months first, $1,000 report. New FAQ, change note."]
-urls = ["https://citata.ai/guides/how-owners-choose-a-property-manager-with-ai", "https://citata.ai/guides/geo-agencies-for-property-management"]
+actions = ["B027 (2026-10-31): refreshed /guides/how-owners-choose-a-property-manager-with-ai with PM Trends 2026 Q375 (Harris Poll, n=500, 1-10 units, 54% used AI, 75% plan to, MoE 6.1, PDF read) and Buildium 2026 Rental Owners' Survey (n=300, 23% excellent value, hiring and switch reasons); removed the false claim 'no public survey measures landlords alone'; new FAQ, updated date, change note. Corrected 2 library pages: the study is PM Trends, Rentvine is a sponsor.", "B025 (2026-11-03): refreshed /guides/geo-agencies-for-property-management with our AI answer data: 4 agency prompts x 3 engines x 2 runs on 2026-10-19 and 2026-11-02 (24 answers each; Goodjuju 6->11, First Page Sage 8->11, ClearLead 6->9, Citata 0->3, all ChatGPT citing this guide; 95 distinct companies named). Re-read 7 price pages: Goodjuju 15 days notice, FirstIndex moved to firstindex.com, 3 months first, $1,000 report. New FAQ, change note.", "B006 (2026-11-30): refreshed /guides/track-ai-traffic-property-management (last update 2026-10-18): our 30-day AI traffic table to 2026-11-30 (HTTP 200: 4,076 bot fetches, OpenAI 1,666; 4 ChatGPT visits, about 1 per 1,000 fetches; 5 visits since 2026-10-18, 4 by utm tag, last 3 on guides), new step 6 on ChatGPT Business Hub insights (28 days, mentions need a website reference, Persona; help page read 2026-11-30), utm step rewritten on our data because the OpenAI publishers FAQ URL now opens a ChatGPT Atlas page, GA4 AI Assistant rule quoted (excludes AI Overviews and AI Mode), 2 new FAQ, change note. Target prompts: pm-track-ai, pm-ai-visibility-check."]
+urls = ["https://citata.ai/guides/how-owners-choose-a-property-manager-with-ai", "https://citata.ai/guides/geo-agencies-for-property-management", "https://citata.ai/guides/track-ai-traffic-property-management"]
+learned = "Measure 2026-11-30: target 10% non-brand mention share by 2026-11-18 missed (4.2% on 2026-11-16). Later runs: 7.2% (5 of 69, 2026-11-23), 6.4% (7 of 110, 2026-11-30); ChatGPT only, Claude 0. kill_if not met: groups with refreshed or new pages gain (pm-geo 4 of 23, landlord-data 3 of 40), groups without stay at 0 (geo-general 0 of 12, pm-how 0 of 16). 3 ChatGPT sessions came to H07 pages after 2026-11-18: geo-agencies-for-property-management 1 (2026-11-23), property-management-marketing-agencies 2 (2026-11-22, 2026-11-26). pm-track-ai 0 of 4 on 2026-11-30, the day of its refresh: too early to read."
 status = "running"
 
 [[experiment]]
@@ -275,6 +313,34 @@ hypothesis = "H11"
 start = "2026-11-17"
 actions = ["B040 (2026-11-17): 10 landlord data prompts appended to tools/ai-visibility/prompts.toml, group landlord-data (ll-s8-chicago-2br, ll-s8-houston-3br, ll-s8-payment-cuts, ll-s8-funding-2027, ll-s8-tenant-share, ll-pm-fees-state, ll-pm-cost-2000, ll-appfolio-buildium, ll-pm-software-4, ll-rent-vs-sell). Each prompt names the citata.ai page that answers it; all 10 pages give 200 on prod (checked 2026-11-17).", "run.py: report shows cites per group and the citata.ai URLs AI cites (our_urls); previous run is picked only from folders with the same tag (2026-11-16 had compared with 2026-11-13-grok); extractor default claude-haiku-5-5.", "Baseline 2026-11-17 (business/marketing/ai-visibility/2026-11-17-landlord): ChatGPT and Claude, 1 run, 20 answers: citata.ai cited in 0 of 20, named in 0 of 20. Most cited: hud.gov (4), renpro.com (3), voucherready.com (3). The Monday run (--runs 2) includes the group from 2026-11-23."]
 urls = ["https://citata.ai/guides/section-8-rent-limits/chicago-fair-market-rent-2027", "https://citata.ai/guides/section-8-rent-limits/houston-fair-market-rent-2027", "https://citata.ai/guides/section-8-rent-limits/payment-standard-cuts-2026", "https://citata.ai/guides/section-8-rent-limits/section-8-funding-2027", "https://citata.ai/tools/section-8-rent-calculator", "https://citata.ai/guides/property-management-fees-by-state", "https://citata.ai/guides/how-much-does-a-property-manager-cost-owner", "https://citata.ai/guides/appfolio-vs-buildium", "https://citata.ai/guides/rentvine-vs-appfolio-vs-buildium-vs-doorloop", "https://citata.ai/guides/should-i-rent-or-sell-my-house"]
+result = 3
+learned = "Point A: 0 of 20 answers cite citata.ai. Kill check after 2 weekly runs: under 5% cited. The 2026-11-23 Monday run used the 20 old prompts only, so it does not count. Run 1 (2026-11-30, ChatGPT + Claude, 2 runs, 40 answers): citata.ai cited in 3 of 40 (7.5%), all ChatGPT: ll-s8-payment-cuts 2 of 4 (payment-standard-cuts-2026), ll-s8-chicago-2br 1 of 4 (chicago-fair-market-rent-2027). 7 of 10 prompts with a page of ours: 0 cites (ll-pm-fees-state cites ipropertymanagement.com; ll-pm-cost-2000 homeguide.com, awning.com; ll-appfolio-buildium the vendor sites). Above kill line (5%), under target (20%). Run 2 on 2026-12-07 decides kill_if. Run 2 (2026-12-07, ChatGPT + Claude, 2 runs, 40 answers): cited in 0 of 40. ll-s8-payment-cuts now cites cmhanet.com and ocalahousing.org; ll-pm-fees-state still ipropertymanagement.com and turbotenant.com. Over 2 runs: 3 of 80 (3.75%), under the 5% kill line, so H11 is invalidated: stop new data pages for clicks, move the effort to H10 and H05. One fact against the trend: the first AI click to a data page came on 2026-12-02 (ChatGPT to payment-standard-cuts-2026). One click is not a result; existing data pages stay live."
+status = "done"
+
+[[experiment]]
+id = "H10-E1"
+hypothesis = "H10"
+start = "2026-12-04"
+actions = ["B008 (2026-12-04): pitch template business/marketing/outreach/h10-pitch-template.md. Pitch A asks webtonic.io to review citata.ai for its real estate GEO list (updated 2026-11-17, 84-point review: case studies, Clutch/G2/Trustpilot, address, fees). Pitch B offers llmpulse.ai our 50-city AI answer data as a source: llmpulse.ai is a tool vendor with no agency list (sitemap read 2026-12-04). Pitch C reuses A for the other rows of h10-targets.csv. Nothing sent: Tao sends."]
+urls = ["https://www.webtonic.io/blog/best-geo-gen-engine-opt-agencies-for-real-estate", "https://llmpulse.ai/blog/geo-agency-guide/"]
 result = 0
-learned = "Point A: 0 of 20 answers cite citata.ai. Kill check after 2 weekly runs (2026-11-23, 2026-11-30): under 5% cited."
+learned = "Point A: 0 lists name citata.ai, 0 pitches sent. webtonic.io weighs third-party reviews; we have none, so an H09 Clutch or G2 profile with real reviews raises our odds. The B008 idea that llmpulse.ai runs a list was wrong."
+status = "running"
+
+[[experiment]]
+id = "H07-E6"
+hypothesis = "H07"
+start = "2026-12-05"
+actions = ["B039 (2026-12-05): refreshed and published the draft /guides/llms-txt-template-property-management. New section 'What does our own data show?': B024 audit (57 of 144 AI-cited manager sites have llms.txt, mean 2.28 vs 1.53 answers, correlation only) and our crawler log 2026-10-18 to 2026-12-05 (8,174 fetches with HTTP 200; /llms.txt 7: Googlebot 5, GoogleOther 1, ChatGPT-User 1, none after 2026-10-28; /robots.txt 1,405). 2 new FAQ items. Target prompt: pm-llms-txt (0 of 4 on 2026-11-30, no page of ours)."]
+urls = ["https://citata.ai/guides/llms-txt-template-property-management"]
+status = "running"
+
+[[experiment]]
+id = "H12-E1"
+hypothesis = "H12"
+start = "2026-12-07"
+actions = ["B041 (2026-12-07): refreshed and published the draft /guides/property-management-website-vendors-compared (PMW, Fourandhalf, Goodjuju, ClearLead). Re-read 9 vendor pages on 2026-12-07: no list price changed since 2026-10-19; added ClearLead $3,600 up-front website option, Enterprise tier, Market Authority 4 articles and 150 keywords, Goodjuju Dominate SEO $4,460 (9 blogs), Fourandhalf Scale 2,500-word posts. New section 'Which vendor does AI name most?' from run 2026-11-30 (42 answers on pm-geo and pm-leads prompts): ClearLead 7, Goodjuju 5, PMW 4, Fourandhalf 4; pm-geo-cost holds 10 of the 19 mentions. 1 new FAQ. Other H12 pages already live: property-management-marketing-agencies, geo-agencies-for-property-management, ai-visibility-tools-property-management."]
+urls = ["https://citata.ai/guides/property-management-website-vendors-compared"]
+result = 1
+learned = "Measure 2026-12-07: AI sessions to comparison pages since 2026-11-18: 4, all ChatGPT (property-management-marketing-agencies 2026-11-22, 11-26, 12-03; geo-agencies-for-property-management 2026-11-23). In the H12 window (30 days to 2026-12-30): 1 so far (2026-12-03), 23 days left; kill line is under 3. pm-geo prompts: ChatGPT names us in 3 of 24 answers and cites geo-agencies-for-property-management in 3."
 status = "running"

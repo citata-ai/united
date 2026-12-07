@@ -3,10 +3,10 @@ title: "Rental Property Expenses: The Full List With Typical Costs — Citata.ai
 description: "Every cost of owning a rental: fixed and variable expenses, repairs vs capital items, how much to set aside for upkeep, and the one-time costs at the start."
 headline: "Rental Property Expenses: The Full List"
 dek: "The mortgage is the cost owners remember. The other 15 lines decide if the rental pays."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-04"
+updated: "2026-12-04"
 answer: "The costs of a rental fall into 4 groups: fixed costs (mortgage, property tax, insurance, HOA dues), variable costs (repairs, utilities, vacancy, management and leasing fees), capital expenses (roof, HVAC, water heater, flooring) and one-time start costs (closing costs, make-ready repairs, setup fees). Baselane, citing Census survey data, reports that maintenance equaled 8.0% of rent at the median rental in 2023. Budget each line in dollars, and keep a separate reserve for the large capital items."
-visible: false
+visible: true
 cluster: "owner-education"
 kind: "checklist"
 priority: 2

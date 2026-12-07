@@ -17,3 +17,9 @@ per_day = 16 # until the drafts run out
 [covers]
 per_run = 4      # covers.sh runs every 2 hours
 buffer_days = 3  # stop when this many days of publishing already have covers
+
+# Tao requested 16 now and 16 at 14:00 on 2026-12-02. Other slots keep the usual count.
+[[run_override]]
+date = "2026-12-02"
+hour = 14
+count = 16

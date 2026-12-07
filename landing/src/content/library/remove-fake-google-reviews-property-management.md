@@ -3,10 +3,10 @@ title: "How to Remove Fake Google Reviews for Property Managers — Citata.ai"
 description: "Google removes a review only if it breaks a content policy, not because it is negative. Which reviews qualify, how to flag them, how to appeal, and legal options."
 headline: "How to Remove Fake or Unfair Google Reviews"
 dek: "Google removes reviews that break its policy, not reviews that are only harsh or wrong."
-published: "2026-10-20"
-updated: "2026-10-20"
+published: "2026-12-03"
+updated: "2026-12-03"
 answer: "Google removes a review only when it breaks a Google Maps content policy, such as fake engagement, a conflict of interest, off-topic content, harassment or personal information. A review that is only negative or that you dispute stays up. Flag the review in your Business Profile or in the Reviews Management Tool, check the status there, and use the one-time appeal if Google finds no violation. For a false statement of fact that harms you, ask a local attorney about your options."
-visible: false
+visible: true
 cluster: "pm-marketing"
 kind: "how-to"
 priority: 2

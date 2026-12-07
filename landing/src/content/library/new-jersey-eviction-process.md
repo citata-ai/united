@@ -3,10 +3,10 @@ title: "New Jersey Eviction Process: Notices, Court, Timeline — Citata.ai"
 description: "New Jersey needs good cause to evict. Nonpayment needs no notice to quit, other causes need 3 days to 3 years. Steps, court, warrant and lockout rules."
 headline: "New Jersey Eviction Process for Landlords"
 dek: "Good cause, the right notice, a Special Civil Part case, and a court officer at the door."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-02"
+updated: "2026-12-02"
 answer: "In New Jersey, a landlord needs one of the good causes in the Anti-Eviction Act (N.J.S.A. 2A:18-61.1) to evict most residential tenants. For nonpayment of rent, the statute needs no notice to quit before you file. Other causes need a written notice of 3 days to 3 years (N.J.S.A. 2A:18-61.2). You file in the Special Civil Part in the county of the unit. After a judgment, only a court officer may remove the tenant, and a lockout is illegal."
-visible: false
+visible: true
 cluster: "state-law"
 kind: "data"
 priority: 2

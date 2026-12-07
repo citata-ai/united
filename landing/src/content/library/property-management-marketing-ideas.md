@@ -3,10 +3,10 @@ title: "Property Management Marketing Ideas That Bring Owner Clients — Citata.
 description: "Practical marketing ideas for owner leads: low-cost moves for small firms, referral ideas, the online channels that work fastest, and how to pick ideas for your market."
 headline: "Property Management Marketing Ideas That Bring Owners"
 dek: "Start where owners already look: Google, reviews, listings and people they trust."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-02"
+updated: "2026-12-02"
 answer: "Start with the channels where owners already look. Complete your Google Business Profile, ask every owner for an honest review, fix your directory listings, publish a full fee page and one owner page per real city, and ask happy owners and local agents for referrals. Add paid ads or new channels only after you can track owner leads and signed doors by source."
-visible: false
+visible: true
 cluster: "pm-marketing"
 kind: "guide"
 priority: 2

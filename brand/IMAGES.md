@@ -232,6 +232,8 @@ Small brass accents (letterbox, plumb line, scale) come through in color. We kee
 
 ## 7. Cover for every new page (rule since 2026-10-19)
 
+Exception (Tao, 2026-12-02): library articles in `landing/src/content/library/` may publish without covers. The scheduled publisher uses `--no-cover`. Other guide pages still need covers.
+
 Owner rule (Tao, 2026-10-19): every new guide gets a cover picture. New research pages get one too. Section 8 metro sub-pages and calculators do not need one. `landing/guide-covers.test.ts` fails `mise run check` when a guide in `landing/src/pages/guides/*.md` has no cover or misses a file.
 
 Style: always **N** (section 2b-N). Not T, E, S or P.

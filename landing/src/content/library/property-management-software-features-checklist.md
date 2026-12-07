@@ -3,10 +3,10 @@ title: "Property Software Features: A Practical Checklist — Citata.ai"
 description: "Use this property management software checklist to test accounting, owner portals, maintenance, leasing and AI. Separate required work from optional paid tools."
 headline: "Property Management Software Features You Actually Need"
 dek: "Define a finished task for each feature before you pay for a longer product list."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-03"
+updated: "2026-12-03"
 answer: "Property management software must support clear accounting, controlled payments, owner records, maintenance and leasing work. Optional features depend on your portfolio and staff. Turn each requirement into a test, then mark the plan and full cost needed to pass it."
-visible: false
+visible: true
 cluster: "software"
 kind: "checklist"
 priority: 2

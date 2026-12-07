@@ -3,10 +3,10 @@ title: "Should Landlords Accept Partial Rent? Waiver Rules by State — Citata.a
 description: "Partial rent can waive your right to evict in some states. See the Arizona, Oregon and Florida rules, a written payment plan, and how to apply each dollar."
 headline: "Should Landlords Accept Partial Rent?"
 dek: "One partial payment can reset an eviction notice unless you follow your state's rule."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-06"
+updated: "2026-12-06"
 answer: "You may accept partial rent, but in many states it can waive your right to evict for that month unless you follow a set rule. Arizona and Oregon require a written agreement in some cases, and Florida requires a receipt, a court deposit or a new 3-day notice when you accept partial rent after the notice. In Arizona and Oregon you may also refuse partial rent. Put any partial payment plan in writing with a due date for the balance."
-visible: false
+visible: true
 cluster: "landlord-ops"
 kind: "guide"
 priority: 2

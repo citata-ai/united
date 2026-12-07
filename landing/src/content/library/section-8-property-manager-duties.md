@@ -3,10 +3,10 @@ title: "Managing Section 8 Units: A Property Manager's Job — Citata.ai"
 description: "A Section 8 property manager screens, files the RFTA, runs inspections, tracks HAP and abatement, and sends notices. Duties, owner reports and how to choose."
 headline: "Managing Section 8 Units: The Property Manager's Job"
 dek: "The owner signs the HAP contract or authorizes an agent. The manager runs the deadlines."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-05"
+updated: "2026-12-05"
 answer: "A property manager for voucher units does the normal leasing and maintenance work plus the program tasks: the RFTA packet, inspection scheduling and repairs on HUD's 24-hour and 30-day clocks, HAP tracking, 60-day rent increase notices and copies of eviction notices to the housing authority. The owner stays responsible under the HAP contract, but PHAs let a manager act and receive payments once they have the management agreement or an authorization form."
-visible: false
+visible: true
 cluster: "section-8"
 kind: "guide"
 priority: 2

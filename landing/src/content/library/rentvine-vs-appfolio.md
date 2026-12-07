@@ -3,10 +3,10 @@ title: "Rentvine vs AppFolio: Pricing, Accounting and AI — Citata.ai"
 description: "Compare Rentvine and AppFolio on public pricing, trust accounting, AI, portals and migration. Check the limits behind each plan before you sign a contract."
 headline: "Rentvine vs AppFolio: Price and Fit"
 dek: "Test accounting, AI permissions and the move from your current property system."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-04"
+updated: "2026-12-04"
 answer: "Shortlist Rentvine for its explicit trust-accounting workflow and open integration approach. Shortlist AppFolio when its plan choices match your operating needs. Compare full quotes, run a reconciliation test and confirm which AI and portal features your contract includes."
-visible: false
+visible: true
 cluster: "software"
 kind: "comparison"
 priority: 2

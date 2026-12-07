@@ -3,10 +3,10 @@ title: "Washington Security Deposit Law: 30-Day Return, Checklist — Citata.ai"
 description: "Washington sets no deposit cap, but you need a written lease and a signed move-in checklist. Return the deposit with an itemized statement in 30 days."
 headline: "Washington Security Deposit Law for Landlords"
 dek: "No cap, a required checklist, a trust account and a hard 30-day return deadline."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-06"
+updated: "2026-12-06"
 answer: "Washington law sets no maximum security deposit, but a landlord may collect one only with a written rental agreement and a signed move-in checklist (RCW 59.18.260). The landlord must hold the deposit in a trust account in Washington (RCW 59.18.270). Within 30 days after the tenant moves out, the landlord must send a full and specific statement of deductions, with invoices or estimates, plus any refund (RCW 59.18.280). A late or missing statement makes the landlord liable for the full deposit, and the court may award up to 2 times the deposit for an intentional refusal."
-visible: false
+visible: true
 cluster: "state-law"
 kind: "data"
 priority: 2

@@ -3,10 +3,10 @@ title: "Property Management Fees in Chicago: 10 Price Pages Compared — Citata.
 description: "We read the price pages of 10 Chicago-area managers. The middle monthly fee is 8% of rent, most charge 1 month's rent to place a tenant, and renewals run $175–$299."
 headline: "Chicago Property Management Fees, From 10 Price Pages"
 dek: "Monthly fees, leasing fees and renewals, read on 2026-10-19, with a first-year cost example."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-02"
+updated: "2026-12-02"
 answer: "On the published price pages of 10 Chicago-area property managers, the monthly fee runs from 4% to 10% of collected rent (4% only for large multifamily), and the middle value is 8%. One firm charges a flat $85 to $129 per unit. Most charge one full month's rent to place a new tenant, one charges half a month, and one charges nothing. Flat renewal fees run $175 to $299. On a $2,000 rent, the first-year cost runs from about $2,400 to $4,300, based on the fee mix."
-visible: false
+visible: true
 cluster: "local-market"
 kind: "local"
 priority: 2

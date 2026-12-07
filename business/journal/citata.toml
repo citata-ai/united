@@ -414,6 +414,14 @@ ref = "business/marketing/ai-visibility/2026-11-17-landlord/report.md"
 result = "Baseline ChatGPT + Claude, 20 answers: citata.ai cited 0 of 20. run.py now reports cites per group and which citata.ai URLs AI cites; base-run bug (grok folder) fixed."
 
 [[entry]]
+date = "2026-11-23"
+side = "internal"
+kind = "measure"
+title = "Weekly AI visibility run (ChatGPT and Claude only: Gemini 403 on CLIProxy)"
+ref = "business/marketing/ai-visibility/2026-11-23/report.md"
+result = "Non-brand: ChatGPT 5 of 33 (was 3 of 36), Claude 0 of 36. Claude brand answers right: 0 of 4. 801 AI bot fetches and 1 AI referral in 7 days."
+
+[[entry]]
 date = "2026-11-27"
 side = "internal"
 kind = "content"
@@ -421,3 +429,77 @@ title = "Refresh: new landlord laws in 2027 adds California and HUD NSPIRE"
 url = "https://citata.ai/guides/landlord-laws-2027"
 ref = "B036, H07-E2"
 result = "Two California rows (SB 1296 pet policy, SB 1365 emergency rent limit), one HUD row (NSPIRE for vouchers 2027-02-01). Washington flood row dropped: no primary loaded."
+
+[[entry]]
+date = "2026-11-28"
+side = "internal"
+kind = "content"
+title = "Refresh: Section 8 payment standard cuts tracker adds 3 housing authorities and the January 2027 answer"
+url = "https://citata.ai/guides/section-8-rent-limits/payment-standard-cuts-2026"
+ref = "B035, H01-E1"
+result = "22 → 25 housing authorities (Chattanooga, Decatur, East Greenwich). New section: stopgap P.L. 119-103 ends 2026-12-11, Senate THUD draft 2026-11-16 with no vote."
+
+[[entry]]
+date = "2026-11-30"
+side = "internal"
+kind = "content"
+title = "Refresh: How to track AI traffic adds our first 30 days of data and ChatGPT Business Hub insights"
+url = "https://citata.ai/guides/track-ai-traffic-property-management"
+ref = "B006, H07-E1"
+result = "4,076 AI bot fetches and 4 ChatGPT visits in 30 days to 2026-11-30. New step 6 on Business Hub. Dead OpenAI publishers FAQ source removed."
+
+[[entry]]
+date = "2026-11-30"
+side = "internal"
+kind = "measure"
+title = "Weekly AI visibility run, 30 prompts (ChatGPT and Claude only: Gemini 403 on CLIProxy)"
+ref = "business/marketing/ai-visibility/2026-11-30/report.md"
+result = "Non-brand: ChatGPT 7 of 54, Claude 0 of 56. First cites of our data pages (Section 8 payment cuts 2, Chicago FMR 1). Claude brand answers right: 0 of 4. 1,093 AI bot fetches, 2 AI referrals in 7 days."
+
+[[entry]]
+date = "2026-11-30"
+side = "internal"
+kind = "measure"
+title = "Weekly measure W49: CTT-O6 closed at 2 of 1,000 AI sessions"
+ref = "business/marketing/reports/2026-W49.md"
+result = "2 AI referral sessions in the window to 2026-11-18, 3 more after it (all ChatGPT to agency comparison guides). H01 invalidated, H12 proposed. H11: 3 of 40 landlord answers cite us (7.5%)."
+
+[[entry]]
+date = "2026-12-04"
+side = "internal"
+kind = "content"
+title = "H10 pitch template for list reviews (webtonic.io, llmpulse.ai)"
+ref = "business/marketing/outreach/h10-pitch-template.md"
+result = "Draft only, 0 pitches sent. Waits for Tao to approve and send."
+
+[[entry]]
+date = "2026-12-05"
+side = "internal"
+kind = "site"
+title = "llms.txt template guide published with our data (B039, H07)"
+ref = "landing/src/content/library/llms-txt-template-property-management.md"
+result = "Live on citata.ai 2026-12-05 (smoke check 200). 57 of 144 AI-cited manager sites have llms.txt; our /llms.txt got 7 crawler fetches in 48 days (none after 2026-10-28). Target prompt pm-llms-txt was 0 of 4."
+
+[[entry]]
+date = "2026-12-07"
+side = "internal"
+kind = "site"
+title = "Website vendor comparison published with re-read prices and AI mention counts (B041, H12)"
+ref = "landing/src/content/library/property-management-website-vendors-compared.md"
+result = "Live on citata.ai 2026-12-07 (smoke check 200). 9 vendor pages re-read: no list price changed since 2026-10-19. AI run 2026-11-30: ClearLead named in 7 of 42 PM marketing answers, Goodjuju 5, PMW 4, Fourandhalf 4."
+
+[[entry]]
+date = "2026-12-07"
+side = "internal"
+kind = "measure"
+title = "Weekly AI visibility run, 30 prompts (ChatGPT and Claude only: Gemini 403 on CLIProxy)"
+ref = "business/marketing/ai-visibility/2026-12-07/report.md"
+result = "Claude brand answers right: 4 of 4 (was 0 of 4); Anthropic bots 717 fetches (was 0). Non-brand: ChatGPT 3 of 55 (was 7 of 54), Claude 0 of 56. Landlord data 0 of 40. 2,048 AI bot fetches, 2 AI referrals in 7 days."
+
+[[entry]]
+date = "2026-12-07"
+side = "internal"
+kind = "measure"
+title = "Weekly measure W50: H11 invalidated, H13 proposed"
+ref = "business/marketing/reports/2026-W50.md"
+result = "CTT-O6 stays at 2 of 1,000 (closed 2026-11-18); 5 AI sessions in the 30 days to 2026-12-07, all ChatGPT. 2,046 AI bot fetches in 7 days. H11 kill line met (3 of 80 landlord answers cite us, 3.75%)."

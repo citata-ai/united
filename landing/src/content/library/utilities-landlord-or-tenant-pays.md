@@ -3,10 +3,10 @@ title: "Who Pays Utilities in a Rental: Landlord or Tenant? — Citata.ai"
 description: "Which utilities go in the tenant's name, why water often stays with the owner, when unpaid water becomes a lien, and how to write utilities into a lease."
 headline: "Who Pays Utilities: Landlord or Tenant?"
 dek: "A split-by-utility table, the water lien rules in 3 states, and lease wording to copy."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-06"
+updated: "2026-12-06"
 answer: "In a single-family rental with its own meters, the tenant usually puts electric, gas, internet and often trash in their own name. Water and sewer often stay with the owner, because many cities can make unpaid water charges a lien on the property, even when a tenant ran up the bill. The rules differ by state and city: Iowa lets a landlord avoid the lien with written notice, Ohio limits tax-list liens, and La Crosse, Wisconsin holds the owner responsible."
-visible: false
+visible: true
 cluster: "landlord-ops"
 kind: "comparison"
 priority: 2

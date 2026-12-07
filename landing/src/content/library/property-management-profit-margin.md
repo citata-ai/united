@@ -3,10 +3,10 @@ title: "Property Management Profit Margin: 2021 Benchmarks by Size — Citata.ai
 description: "The average residential property management company kept 11% profit in 2021. The top 25% kept 32%. See margins by door count, revenue and expense line."
 headline: "What Profit Margin Does a Property Management Company Earn?"
 dek: "The NARPM and ProfitCoach study of 153 companies: 11% on average, 32% at the top."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-02"
+updated: "2026-12-02"
 answer: "In the 2022 NARPM Financial Benchmark Study, the average residential property management company earned an 11% net profit margin in 2021. The top 25% earned 32%. These numbers use a market salary for the owner, so they are lower than most companies report on their own books. Labor is the cost that decides the margin: the top group spent 43% of revenue on labor, the bottom group 69%."
-visible: false
+visible: true
 cluster: "pm-business"
 kind: "data"
 priority: 2

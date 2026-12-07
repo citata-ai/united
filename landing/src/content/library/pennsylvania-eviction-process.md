@@ -3,10 +3,10 @@ title: "Pennsylvania Eviction Process: Notices, Court, Timeline — Citata.ai"
 description: "A Pennsylvania eviction for unpaid rent starts with a 10-day notice to quit, then a hearing 7 to 15 days after filing. Most uncontested cases take 6 to 8 weeks."
 headline: "Pennsylvania Eviction Process for Landlords"
 dek: "The 1951 Act and the magisterial district court rules, read on 2026-10-19, step by step."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-02"
+updated: "2026-12-02"
 answer: "A Pennsylvania landlord first serves a written notice to quit: 10 days for unpaid rent, 15 or 30 days for lease end or breach, unless the lease waives it. The landlord then files a complaint with the magisterial district judge, who sets a hearing 7 to 15 days out. After a judgment, the landlord waits more than 10 days to request an order for possession, and a sheriff or constable can remove the tenant on or after the 11th day after service. Without an appeal, the steps take about 6 to 8 weeks."
-visible: false
+visible: true
 cluster: "state-law"
 kind: "data"
 priority: 2

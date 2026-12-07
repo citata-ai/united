@@ -3,10 +3,10 @@ title: "How to Raise Management Fees for Existing Owners — Citata.ai"
 description: "Raise management fees by the rules in each agreement, with 60 to 90 days of notice and a clear letter. See break-even churn math, a letter and a rollout plan."
 headline: "How to Raise Fees for Existing Owners Without Losing Them"
 dek: "A 10% fee raise still breaks even if 1 in 11 doors leave."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-03"
+updated: "2026-12-03"
 answer: "Read each management agreement first: it sets how and when you can change fees. Then give written notice well before the change, often 60 to 90 days, and say what the owner gets for the money. Do the math before you send: a 10% raise still breaks even if you lose 9% of doors. In the 2022 NARPM benchmark study, churn did not rise with more aggressive pricing."
-visible: false
+visible: true
 cluster: "pm-business"
 kind: "how-to"
 priority: 2

@@ -3,10 +3,10 @@ title: "What Is a Cap Rate on a Rental? Formula and Example — Citata.ai"
 description: "Cap rate is NOI divided by price or value. How to calculate it, what a good cap rate is, why it changes by market, and how it differs from cash-on-cash return."
 headline: "What Is a Cap Rate on a Rental Property?"
 dek: "One formula, two worked examples and the 2026 market numbers that move cap rates."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-07"
+updated: "2026-12-07"
 answer: "A cap rate (capitalization rate) is a rental's yearly net operating income (NOI) divided by its price or current value. A property with $40,000 of NOI and a $500,000 value has an 8% cap rate. Cap rate shows the return before any mortgage, so you can compare properties no matter how they are financed. Cash-on-cash return is different: it divides cash flow after the mortgage by the cash you put in."
-visible: false
+visible: true
 cluster: "glossary-templates"
 kind: "glossary"
 priority: 2

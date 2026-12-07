@@ -3,10 +3,10 @@ title: "Property Management Website Cost in 2026: Build and Run — Citata.ai"
 description: "A PM website costs $12 to $36 a month DIY, $1,795 setup plus $195 a month as a template, or $3,895 and up custom. Add-ons, 3-year totals and hidden fees."
 headline: "What a Property Management Website Costs to Build and Run"
 dek: "Published prices from 4 vendors, read on 2026-10-19, with a 3-year total."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-03"
+updated: "2026-12-03"
 answer: "A property management website costs from about $12 a month on a DIY builder to several thousand dollars up front for a custom build. Property Manager Websites lists template sites from $1,795 setup and $195 a month, and custom sites from $3,895 setup and $195 a month. SEO, call tracking and content raise the monthly cost. Compare vendors on the 3-year total, not the setup fee."
-visible: false
+visible: true
 cluster: "pm-marketing"
 kind: "data"
 priority: 2
