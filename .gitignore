@@ -20,3 +20,5 @@ landing/scripts/mechanism/preview.html
 
 # B024 crawl rows name domains; the repo is public. Keep local only.
 business/marketing/ai-visibility/readiness-*/sites.json
+
+.scratch/ask-user/
