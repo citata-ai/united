@@ -3,10 +3,10 @@ title: "What Is GEO (Generative Engine Optimization) for Property Managers? — 
 description: "GEO is the work that gets a property management company named and cited in ChatGPT, Gemini and Google AI answers. What it means, what it covers and who needs it."
 headline: "What Is GEO for Property Management Companies"
 dek: "A plain definition, the engines it covers, and the 6 jobs that make up the work."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-07"
+updated: "2026-12-07"
 answer: "GEO (generative engine optimization) is the work that gets a company named or cited when someone asks an AI assistant a question. For a property manager, it means that ChatGPT, Gemini, Perplexity or Google AI Overviews name your company when a landlord asks for a manager in your city. GEO builds on SEO and adds work on the listing sites AI reads, on answers AI can quote, and on monthly prompt tracking."
-visible: false
+visible: true
 cluster: "ai-search"
 kind: "glossary"
 priority: 2
