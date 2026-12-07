@@ -402,5 +402,5 @@ kind = "comparison"
 title = "Publish and refresh the draft website vendor comparison (PMW, Fourandhalf, Goodjuju, ClearLead): re-read prices, add our AI mention counts"
 demand = "Measure 2026-11-30: all 3 non-brand AI sessions came from ChatGPT to agency comparison guides. On pm-geo-cost, ChatGPT and Claude named these 4 vendors in 10 answers. H12 lists 'website vendor' as a target prompt."
 score = 7
-status = "staged"
+status = "live"
 note = "Tick 2026-12-07. All other idea items are blocked (B012, B038, B013, B007 need Tao) or tied to invalidated H02/H01."
