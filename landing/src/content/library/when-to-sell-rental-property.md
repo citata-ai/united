@@ -3,10 +3,10 @@ title: "When Is It Time to Sell a Rental Property? 5 Tests — Citata.ai"
 description: "When to sell a rental: warning signs, the return on equity test with a worked example, and how capital gains, depreciation recapture and 1031 change timing."
 headline: "When Is It Time to Sell a Rental Property?"
 dek: "A rental can make money and still be a poor use of the equity locked inside it."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-07"
+updated: "2026-12-07"
 answer: "It may be time to sell when the rental no longer earns enough on the equity inside it, when large repairs are due, when your time or health no longer fits landlord work, or when a better use for the money appears. The key check is return on equity: yearly return divided by the cash you would net from a sale. Taxes change the timing. Long-term gains, depreciation recapture at up to 25%, the 3.8% net investment income tax and a possible 1031 exchange all affect what you keep."
-visible: false
+visible: true
 cluster: "owner-education"
 kind: "guide"
 priority: 2

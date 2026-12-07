@@ -186,7 +186,7 @@ target = 10
 due = "2026-12-30"
 kill_if = "Fewer than 3 AI sessions to the comparison pages in the 30 days to 2026-12-30."
 ice = { impact = 4, confidence = 5, ease = 8 }
-status = "proposed"
+status = "running"
 
 # --- Experiments: one row per run. The routine appends rows and fills result and learned. ---
 
@@ -314,4 +314,12 @@ hypothesis = "H07"
 start = "2026-12-05"
 actions = ["B039 (2026-12-05): refreshed and published the draft /guides/llms-txt-template-property-management. New section 'What does our own data show?': B024 audit (57 of 144 AI-cited manager sites have llms.txt, mean 2.28 vs 1.53 answers, correlation only) and our crawler log 2026-10-18 to 2026-12-05 (8,174 fetches with HTTP 200; /llms.txt 7: Googlebot 5, GoogleOther 1, ChatGPT-User 1, none after 2026-10-28; /robots.txt 1,405). 2 new FAQ items. Target prompt: pm-llms-txt (0 of 4 on 2026-11-30, no page of ours)."]
 urls = ["https://citata.ai/guides/llms-txt-template-property-management"]
+status = "running"
+
+[[experiment]]
+id = "H12-E1"
+hypothesis = "H12"
+start = "2026-12-07"
+actions = ["B041 (2026-12-07): refreshed and published the draft /guides/property-management-website-vendors-compared (PMW, Fourandhalf, Goodjuju, ClearLead). Re-read 9 vendor pages on 2026-12-07: no list price changed since 2026-10-19; added ClearLead $3,600 up-front website option, Enterprise tier, Market Authority 4 articles and 150 keywords, Goodjuju Dominate SEO $4,460 (9 blogs), Fourandhalf Scale 2,500-word posts. New section 'Which vendor does AI name most?' from run 2026-11-30 (42 answers on pm-geo and pm-leads prompts): ClearLead 7, Goodjuju 5, PMW 4, Fourandhalf 4; pm-geo-cost holds 10 of the 19 mentions. 1 new FAQ. Other H12 pages already live: property-management-marketing-agencies, geo-agencies-for-property-management, ai-visibility-tools-property-management."]
+urls = ["https://citata.ai/guides/property-management-website-vendors-compared"]
 status = "running"

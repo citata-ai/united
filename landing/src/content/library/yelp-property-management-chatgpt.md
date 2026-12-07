@@ -3,10 +3,10 @@ title: "Yelp for Property Managers: Does It Matter for ChatGPT? — Citata.ai"
 description: "Yelp licensed its reviews and business data to OpenAI in 2026. What that means for property managers, our 150-answer test, and how to claim and fix your Yelp page."
 headline: "Yelp for Property Managers in the ChatGPT Era"
 dek: "Yelp now licenses its reviews to OpenAI, and tenant reviews come with that."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-07"
+updated: "2026-12-07"
 answer: "Yes, a property management company should claim and fix its Yelp page. Yelp signed a data deal with OpenAI, announced on 2026-02-12, and ChatGPT can now show Yelp reviews, ratings, photos and business details in local answers. In our 150-answer API test, Yelp was a source in 50 answers. The page is free, but Yelp forbids asking for reviews, so your work is correct facts, good photos and calm replies."
-visible: false
+visible: true
 cluster: "ai-search"
 kind: "how-to"
 priority: 2

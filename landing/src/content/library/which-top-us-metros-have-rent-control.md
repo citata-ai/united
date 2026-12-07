@@ -3,10 +3,10 @@ title: "Rent Control in the 50 Largest US Metros: Bans, Caps, Cities — Citata.
 description: "Of the 50 largest US rental metros, 21 sit in states we verified ban local rent control. 10 are under a state cap. NYC and DC regulate rents. One table, with statutes."
 headline: "Which of the 50 Largest Metros Allow Rent Control"
 dek: "We read the state statutes for the 50 largest HUD metro areas. Here is where cities can cap rent."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-07"
+updated: "2026-12-07"
 answer: "Of the 50 largest US metro areas, 21 are in states where we read a statute that bans or blocks local rent control, such as Texas, Florida, Arizona, Illinois and Colorado. 10 are in California, Oregon and Washington, which cap yearly increases statewide: 5% plus inflation or 10% in California, 7% plus inflation or 10% in Oregon and Washington. New York City and Washington, DC run their own rent regulation, and Minnesota lets cities cap rent only with voter approval. For 15 metros we could not verify the state rule at an official source."
-visible: false
+visible: true
 cluster: "local-market"
 kind: "local"
 priority: 2
