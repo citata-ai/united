@@ -372,8 +372,8 @@ kind = "listing"
 title = "Claim Citata.ai in ChatGPT Business Hub (fix brand facts, read mention counts)"
 demand = "AI visibility 2026-11-02: brand answers right 5 of 12; ChatGPT 4 of 4 right, but a claimed profile lets us set the description and see mentions. Business Hub launched 2026-11-10."
 score = 6
-status = "idea"
-note = "Needs Tao: verification (phone, email, domain or ID check). Agent drafts the description and category; Tao claims. Then record mention counts weekly in the measure report."
+status = "staged"
+note = "Needs Tao: verification (phone, email, domain or ID check). Agent drafts the description and category; Tao claims. Then record mention counts weekly in the measure report. 2026-12-08: kit in business/marketing/listing-kit.md (section ChatGPT Business Hub); OpenAI opened claims to non-US online service businesses on 2026-11-19. Claim waits on Tao."
 
 [[item]]
 id = "B039"

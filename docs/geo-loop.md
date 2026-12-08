@@ -77,6 +77,7 @@ Each weekly run also appends one `measure` entry to `business/journal/citata.tom
 | 2026-12-04 | Outreach template H10-E1 (B008): Pitch A webtonic.io list review, Pitch B llmpulse.ai data source (no agency list there), Pitch C for other h10-targets.csv rows; llmpulse.ai row added to h10-targets.csv; nothing sent | data only, no page |
 | 2026-12-05 | Guide /guides/llms-txt-template-property-management (B039, H07-E6): draft refreshed with our data (57 of 144 AI-cited manager sites have llms.txt; our /llms.txt got 7 crawler fetches in 48 days, robots.txt 1,405) and published | page |
 | 2026-12-07 | Guide /guides/property-management-website-vendors-compared (B041, H12-E1): draft refreshed (9 vendor pages re-read 2026-12-07, no list price changed since 2026-10-19), AI mention counts from run 2026-11-30 (ClearLead 7, Goodjuju 5, PMW 4, Fourandhalf 4 of 42 answers), 1 FAQ, published | page |
+| 2026-12-08 | ChatGPT Business Hub claim kit (B038, H09-E1, H13) in `business/marketing/listing-kit.md`: steps for Tao, fields, description with prices; guide /guides/claim-property-management-company-in-chatgpt refreshed (OpenAI help page re-read 2026-12-08: non-US online businesses eligible since 2026-11-19, new local listings generally unavailable, 7 or 28-day insights, agent share link 2026-12-07) | page |
 
 Technical score after the deploy: 58 → 72/100. Open items from the audit: page dates and author in markup, About page, WebSite schema, Wikidata / LinkedIn / Crunchbase in `sameAs`.
 
