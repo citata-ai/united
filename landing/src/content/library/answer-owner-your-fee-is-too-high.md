@@ -3,10 +3,10 @@ title: "What to Say When an Owner Says Your Fee Is Too High — Citata.ai"
 description: "Compare total yearly cost, not the headline rate. Show the work behind the fee, offer a lower tier only with less service, and know when to let the owner go."
 headline: "What to Say When an Owner Says Your Fee Is Too High"
 dek: "A 7% manager can cost more than a 10% manager. Show the owner the full-year math."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-08"
+updated: "2026-12-08"
 answer: "Do not defend the rate. Move the talk to total yearly cost and to what the owner gets. Put your fees and the cheaper offer side by side for a full year, with leasing, renewal, markup and vacancy costs, because a low base fee often hides add-on fees. Offer a lower tier only if you remove real work from it. If the owner wants full service at the lowest price in town, let them go politely."
-visible: false
+visible: true
 cluster: "pm-business"
 kind: "how-to"
 priority: 3

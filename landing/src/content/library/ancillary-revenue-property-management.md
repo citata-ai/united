@@ -3,10 +3,10 @@ title: "Ancillary Revenue for Property Managers: A List With Numbers — Citata.
 description: "Add-on services for owners, resident services and in-house maintenance can raise revenue per door. A list, a per-door model, state fee limits and review risks."
 headline: "Ancillary Revenue for Property Managers, With Numbers"
 dek: "36% of fee managers plan to sell owners more services. Here is how to price them per door."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-08"
+updated: "2026-12-08"
 answer: "The main ancillary revenue streams are owner-side services (leasing, renewals, inspections, maintenance coordination), resident-side services (move-in help, utility setup) and in-house maintenance. AppFolio's 2025 benchmark survey found 36% of fee managers planned to offer owners more services and 36% planned to charge owners for maintenance. What each stream earns per door depends on your price, your uptake and your cost, so model it per door before you launch. Tenant-side fees face state limits, and fees that surprise people cost you reviews."
-visible: false
+visible: true
 cluster: "pm-business"
 kind: "guide"
 priority: 3

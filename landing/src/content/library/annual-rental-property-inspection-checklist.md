@@ -3,10 +3,10 @@ title: "Annual Rental Property Inspection Checklist — Citata.ai"
 description: "A room-by-room annual rental inspection checklist: safety tests, systems, damage and lease checks, entry notice rules by state, and a report format for owners."
 headline: "Annual Rental Property Inspection Checklist"
 dek: "A room-by-room list, the safety tests to run, and a one-page report for the owner."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-08"
+updated: "2026-12-08"
 answer: "A routine rental inspection checks 4 things: life-safety devices, building systems, damage beyond normal wear, and lease compliance. Test every smoke and CO alarm, look under sinks and around the water heater for leaks, check the HVAC filter, and photograph each room. Give the tenant the entry notice your state requires, then send the owner a short report with photos, findings and a cost estimate for each repair."
-visible: false
+visible: true
 cluster: "glossary-templates"
 kind: "checklist"
 priority: 3
