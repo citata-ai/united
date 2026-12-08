@@ -3,10 +3,10 @@ title: "Self-Help Eviction: Why Lockouts and Shutoffs Are Illegal — Citata.ai"
 description: "Self-help eviction means a landlord removes a tenant without a court. Lockouts, utility shutoffs and removed belongings bring penalties in FL, TX and NY."
 headline: "Self-Help Eviction: What Landlords Must Never Do"
 dek: "A lockout can cost 3 months' rent in Florida and up to $10,000 per act in New York."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-05"
+updated: "2026-12-05"
 answer: "A self-help eviction is any attempt to force a tenant out without a court order: changing the locks, cutting off utilities, removing doors, or taking the tenant's things. Most states ban it and let the tenant sue for damages and fixed penalties. Florida sets damages of at least 3 months' rent, and New York makes an unlawful eviction a class A misdemeanor with civil penalties of $1,000 to $10,000 per violation. The legal path is a written notice, then a court case, then a sheriff or marshal."
-visible: false
+visible: true
 cluster: "landlord-ops"
 kind: "guide"
 priority: 2

@@ -3,10 +3,10 @@ title: "Before You List on Airbnb: Permit, HOA, Tax and Insurance Rules — Cita
 description: "Check these before you turn a home into a short-term rental: city permits and registration, HOA and lease bans, occupancy taxes, insurance gaps and IRS rules."
 headline: "Before You List on Airbnb: Rules to Check"
 dek: "A listing takes an hour to make. A city fine or a denied claim takes far longer to fix."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-07"
+updated: "2026-12-07"
 answer: "Before you list a home on Airbnb or another platform, check 4 things: whether your city requires a short-term rental permit or registration, whether your HOA rules, condo bylaws or lease allow short stays, which occupancy taxes apply and who collects them, and whether your insurance covers paying guests. Rules differ by city. New York City, for example, requires hosts to register and bars platforms from processing bookings for unregistered rentals. Check federal tax rules too, because short stays change how the IRS treats the income."
-visible: false
+visible: true
 cluster: "owner-education"
 kind: "checklist"
 priority: 3

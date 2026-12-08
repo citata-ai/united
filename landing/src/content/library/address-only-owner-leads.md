@@ -3,10 +3,10 @@ title: "Address-Only Owner Leads: How to Follow Up the Right Way — Citata.ai"
 description: "An owner typed only an address into your rental analysis form. Find the owner in public records, follow do-not-call rules, mail first, and reply within minutes."
 headline: "What to Do With an Address-Only Owner Lead"
 dek: "A street address is a real lead. Here is a legal, five-step way to turn it into a call."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-07"
+updated: "2026-12-07"
 answer: "Treat an address-only lead as a real owner lead. Look up the owner of record in the county assessor or recorder site, send a mailed rental analysis to the property and the owner's mailing address, and keep the lead in its own 60 to 90 day follow-up track. If you buy a phone number from a skip trace vendor, check it against the National Do Not Call Registry and do not text it with an autodialer without written consent."
-visible: false
+visible: true
 cluster: "pm-marketing"
 kind: "how-to"
 priority: 3

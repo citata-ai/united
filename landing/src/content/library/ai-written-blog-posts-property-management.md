@@ -3,10 +3,10 @@ title: "Can Property Managers Use AI to Write Blog Posts? — Citata.ai"
 description: "Yes, if a person adds real experience and checks every fact. Google allows AI content but treats mass-made pages for rankings as scaled content abuse."
 headline: "Can a Property Manager Use AI to Write Blog Posts?"
 dek: "What Google allows, what it calls spam, and the 8 things a person must add before you publish."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-07"
+updated: "2026-12-07"
 answer: "Yes. Google says appropriate use of AI is not against its guidelines, and it rewards quality however content is made. The risk is scale without value: Google calls many pages made mainly to manipulate rankings \"scaled content abuse\". A person must check every fact, add local experience and real numbers, and stand behind the post with a name."
-visible: false
+visible: true
 cluster: "ai-search"
 kind: "guide"
 priority: 3
@@ -88,6 +88,16 @@ Before you publish, run this 8-point checklist:
 7. **The title and meta description** are true. Google says its review advice also applies to metadata.
 8. **The post answers one owner question** in its first 2 sentences.
 
+## How do I give AI the local facts for a post?
+
+Collect a facts note before you ask for a draft. Include your current fees, service areas, local law and one real example you can share.
+
+Use numbers from your own records for days to lease, renewals and doors managed. Use a named source for market data. Link each legal rule to the statute or city code. Leave out tenant names and get consent before you share an owner story.
+
+Try this prompt: "Draft a post for rental owners in [city]. Use only the facts below. Mark each missing fact as [FACT NEEDED]."
+
+Before publication, resolve every marked gap. Check city names, fees and dates. Remove invented quotes, clients and reviews. Give the owner one clear next step. A second draft from the same facts note should serve a distinct question before you add it to the site.
+
 ## How many AI blog posts a week is safe?
 
 Google does not publish a safe number of posts per week. Its policy is about purpose and value, not volume. So the real limit is your review time.
@@ -102,7 +112,7 @@ Disclose AI help where a reader might ask how the post was made. Google says AI 
 
 A short line is enough: "Drafted with AI help. Checked and edited by [name], [role], on [date]." Put a real person's name in the byline.
 
-We work the same way on this library. Agents draft the pages, and a person checks every fact before a page goes live. That is our own rule, not a Google rule.
+Keep a record of who reviewed the post, which sources they checked and when. A byline alone does not show that the facts were checked.
 
 ## Does AI-written content help with ChatGPT and AI answers?
 

@@ -3,10 +3,10 @@ title: "How to Spot Fake Pay Stubs and Bank Statements — Citata.ai"
 description: "Signs of a fake pay stub or bank statement, how to check that an employer is real, what fraud tools do, and what a landlord must do after finding fraud."
 headline: "How to Spot Fake Pay Stubs and Bank Statements"
 dek: "A 12-point check, three ways to verify an employer, and the notice rules after a denial."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-06"
+updated: "2026-12-06"
 answer: "A fake pay stub often fails simple math: gross pay, taxes and net pay do not add up, or year-to-date totals do not match the pay period count. Check the document against an outside source, such as the employer's own HR line, an income verification service, or an IRS transcript the applicant downloads. If you deny the applicant and a screening report played any part, the FTC says you must give an adverse action notice."
-visible: false
+visible: true
 cluster: "landlord-ops"
 kind: "how-to"
 priority: 2

@@ -3,10 +3,10 @@ title: "Virtual Assistants for Property Management: Tasks, Cost, Risks — Citat
 description: "Which property management tasks fit a virtual assistant, what offshore VAs cost ($999 to $1,988 a month on vendor pages), which tasks need a license, and data rules."
 headline: "Virtual Assistants for Property Management: Tasks, Cost, Risks"
 dek: "Vendor prices, a task split by license need, and a data access checklist."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-06"
+updated: "2026-12-06"
 answer: "A virtual assistant (VA) fits back-office property management work: data entry, scheduling, work order intake, listing upkeep and owner statement prep. Full-time offshore VAs start at $999 a month (Wing) to $1,988 a month (MyOutDesk) on vendor pricing pages read 2026-10-19. Tasks that need a real estate license, such as showing a unit or negotiating a lease, stay with licensed staff. Give each VA only the system access the job needs."
-visible: false
+visible: true
 cluster: "pm-business"
 kind: "guide"
 priority: 2

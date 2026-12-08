@@ -3,10 +3,10 @@ title: "Section 8 vs Market-Rate Tenants: A Cash-Flow Comparison — Citata.ai"
 description: "A voucher rent can match market rent but not beat it: rent reasonableness caps it. The cash-flow gap comes from vacancy, inspections and how reliably each tenant pays."
 headline: "Section 8 vs Market Rent: Which Makes More Money?"
 dek: "One 3-bedroom house, two tenants, and the federal rules that set the voucher side of the math."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-05"
+updated: "2026-12-05"
 answer: "A voucher tenancy can pay the same rent as a market tenant, but not more for the same unit: the PHA caps rent at the reasonable rent for comparable unassisted units (24 CFR 982.507). So the money difference comes from the costs around the rent: lease-up time, inspections and repairs, and how reliably rent arrives. In our worked example for a Chicago-area 3-bedroom, the two tenancies come out about even when vacancy is the same, and 2 extra weeks of vacancy decide the result."
-visible: false
+visible: true
 cluster: "section-8"
 kind: "data"
 priority: 2

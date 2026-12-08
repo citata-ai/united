@@ -3,10 +3,10 @@ title: "What to Do With Things a Tenant Leaves Behind After Move-Out — Citata.
 description: "How long to store a former tenant's belongings, what notice to send, when trash can go, and how vehicles differ. With the state rules in CA, FL, OR and WA."
 headline: "What to Do With Things a Tenant Leaves Behind"
 dek: "Notice periods, value limits and a 7-step process, with 4 state examples side by side."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-07"
+updated: "2026-12-07"
 answer: "In the 4 states checked here, a landlord must send written notice, store the items for a set time, and then sell or dispose of them under the state's rules. The notice periods differ: California gives at least 15 days after personal delivery or 18 days after mailing, Florida 10 or 15 days, Oregon 5 or 8 days, and Washington 45 days in most cases. Do not throw away items of value until the notice period ends."
-visible: false
+visible: true
 cluster: "landlord-ops"
 kind: "how-to"
 priority: 3

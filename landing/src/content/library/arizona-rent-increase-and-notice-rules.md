@@ -3,10 +3,10 @@ title: "Arizona Rent Increase Rules: Notice, No Rent Control, 30 Days — Citata
 description: "Arizona bans city rent control and sets no cap on rent increases. A month-to-month tenancy ends with 30 days' written notice. The statutes, notices and limits."
 headline: "Arizona Rent Increase and Notice Rules"
 dek: "No cap, no city rent control, and a 30-day clock for month-to-month tenancies, per the Arizona statutes."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-08"
+updated: "2026-12-08"
 answer: "Arizona has no state cap on rent increases, and A.R.S. 33-1329 bars cities and towns from rent control on private housing. The landlord-tenant act names no separate notice period for a rent increase. A month-to-month tenancy ends with written notice at least 30 days before the rental date, and a week-to-week tenancy with 10 days (A.R.S. 33-1375). Many landlords use the same 30 days for an increase, and a fixed-term lease sets the rent for its term."
-visible: false
+visible: true
 cluster: "state-law"
 kind: "data"
 priority: 3

@@ -394,3 +394,13 @@ demand = "Measure 2026-11-16: 0 AI clicks to H01, H02 and H06 pages in 28 days, 
 score = 8
 status = "live"
 note = "Append the prompts at the end of tools/ai-visibility/prompts.toml in a new group (never edit old prompts). Count answers that cite a citata.ai URL. Also fix run.py: it picked the 2026-11-13-grok folder as the previous run."
+
+[[item]]
+id = "B041"
+hypothesis = "H12"
+kind = "comparison"
+title = "Publish and refresh the draft website vendor comparison (PMW, Fourandhalf, Goodjuju, ClearLead): re-read prices, add our AI mention counts"
+demand = "Measure 2026-11-30: all 3 non-brand AI sessions came from ChatGPT to agency comparison guides. On pm-geo-cost, ChatGPT and Claude named these 4 vendors in 10 answers. H12 lists 'website vendor' as a target prompt."
+score = 7
+status = "live"
+note = "Tick 2026-12-07. All other idea items are blocked (B012, B038, B013, B007 need Tao) or tied to invalidated H02/H01."

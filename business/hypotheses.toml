@@ -21,6 +21,11 @@
 # sessions (2026-10-19 to 2026-11-18). 3 more ChatGPT sessions came after the window (2026-11-22, 11-23, 11-26), all to
 # H07 agency guides. H01 invalidated (0 of 400 at due). H11: first cites of our data pages, 3 of 40 landlord answers
 # (7.5%), 1 of 2 runs done. H12 proposed. Report: business/marketing/reports/2026-W49.md.
+# Measure 2026-12-07 (W50): 7 AI referral sessions since 2026-10-18, all ChatGPT; 2 in the 7 days to 2026-12-07
+# (payment-standard-cuts-2026 on 2026-12-02, property-management-marketing-agencies on 2026-12-03); 5 in the 30 days to
+# 2026-12-07. 2,046 AI bot fetches in 7 days (Anthropic 718, was 0). H11 invalidated: run 2 cites us in 0 of 40
+# landlord answers, 3 of 80 (3.75%) over 2 runs, under the 5% kill line. H09: Claude brand right 4 of 4, run 1 of 2.
+# H07 confidence 6 to 5 (non-brand share 2.7%, was 6.4%). H13 proposed. Report: business/marketing/reports/2026-W50.md.
 
 [[hypothesis]]
 id = "H01"
@@ -116,7 +121,7 @@ baseline = 0
 target = 10
 due = "2026-11-18"
 kill_if = "Refreshed pages show no gain over not-yet-refreshed pages after 2 weekly runs."
-ice = { impact = 5, confidence = 6, ease = 9 }
+ice = { impact = 5, confidence = 5, ease = 9 }
 status = "running"
 
 [[hypothesis]]
@@ -143,7 +148,7 @@ metric = "ai_mention_share"
 target = 100
 due = "2026-11-18"
 kill_if = "Never: entity hygiene. Park when 2 runs in a row are correct."
-ice = { impact = 4, confidence = 7, ease = 7 }
+ice = { impact = 4, confidence = 8, ease = 7 }
 status = "running"
 
 [[hypothesis]]
@@ -172,7 +177,7 @@ target = 20
 due = "2026-12-14"
 kill_if = "Cited in fewer than 5% of the 10 new prompts' answers after 2 weekly runs: then stop new data pages for clicks and move the effort to H10 and H05."
 ice = { impact = 7, confidence = 5, ease = 9 }
-status = "running"
+status = "invalidated"
 
 [[hypothesis]]
 id = "H12"
@@ -186,6 +191,20 @@ target = 10
 due = "2026-12-30"
 kill_if = "Fewer than 3 AI sessions to the comparison pages in the 30 days to 2026-12-30."
 ice = { impact = 4, confidence = 5, ease = 8 }
+status = "running"
+
+[[hypothesis]]
+id = "H13"
+objective = "CTT-O3"
+lever = "entity"
+statement = "If the Clutch, The Manifest and G2 profiles show our real prices (Starter $750/mo, Growth $2,000/mo) and the free audit, then Claude's brand review answers state our prices right in 4 of 4 answers by 2026-12-28."
+because = "AI visibility run 2026-12-07: both Claude brand-reviews answers say Citata.ai publishes no prices and quote the Clutch rate '$50-$99 an hourly rate'. The site, its schema and llms.txt show the prices, so Claude trusts the third-party profile over our site."
+metric = "ai_mention_share"
+baseline = 0
+target = 100
+due = "2026-12-28"
+kill_if = "Profiles updated and Claude still gives the wrong price in 2 weekly runs in a row: then the fact comes from elsewhere; look for the source."
+ice = { impact = 3, confidence = 6, ease = 6 }
 status = "proposed"
 
 # --- Experiments: one row per run. The routine appends rows and fills result and learned. ---
@@ -234,7 +253,7 @@ hypothesis = "H09"
 start = "2026-10-19"
 actions = ["Add live X, Trustpilot, Clutch, G2, Medium, Substack profiles to Organization sameAs", "Create Wikidata item (needs a person: account)", "Finish LinkedIn and Crunchbase (blocked on Tao)"]
 urls = []
-learned = "AI visibility run 2026-11-02, read by hand: brand answers right in 5 of 12 (ChatGPT 4 of 4, Gemini 1 of 4, Claude 0 of 4). Claude still names Citate.ai or Citant.ai. Anthropic bots fetched 1 page in the 7 days to 2026-11-02 (0 from 2026-10-21 to 2026-11-02 except 1 on 2026-10-29); robots.txt allows ClaudeBot and a ClaudeBot user agent gets 200. Wikidata, LinkedIn, Crunchbase still open."
+learned = "AI visibility run 2026-11-02, read by hand: brand answers right in 5 of 12 (ChatGPT 4 of 4, Gemini 1 of 4, Claude 0 of 4). Claude still names Citate.ai or Citant.ai. Anthropic bots fetched 1 page in the 7 days to 2026-11-02 (0 from 2026-10-21 to 2026-11-02 except 1 on 2026-10-29); robots.txt allows ClaudeBot and a ClaudeBot user agent gets 200. Wikidata, LinkedIn, Crunchbase still open. Run 2026-12-07, read by hand: brand right in ChatGPT 4 of 4 and Claude 4 of 4 (Claude was 0 of 4 on 2026-11-30); Anthropic bots fetched 718 pages in 7 days (was 0). Wikidata still has no item. Correct run 1 of 2: park H09 if 2026-12-14 is correct too. New wrong fact: Claude says we publish no prices (see H13)."
 status = "running"
 
 [[experiment]]
@@ -294,9 +313,9 @@ hypothesis = "H11"
 start = "2026-11-17"
 actions = ["B040 (2026-11-17): 10 landlord data prompts appended to tools/ai-visibility/prompts.toml, group landlord-data (ll-s8-chicago-2br, ll-s8-houston-3br, ll-s8-payment-cuts, ll-s8-funding-2027, ll-s8-tenant-share, ll-pm-fees-state, ll-pm-cost-2000, ll-appfolio-buildium, ll-pm-software-4, ll-rent-vs-sell). Each prompt names the citata.ai page that answers it; all 10 pages give 200 on prod (checked 2026-11-17).", "run.py: report shows cites per group and the citata.ai URLs AI cites (our_urls); previous run is picked only from folders with the same tag (2026-11-16 had compared with 2026-11-13-grok); extractor default claude-haiku-5-5.", "Baseline 2026-11-17 (business/marketing/ai-visibility/2026-11-17-landlord): ChatGPT and Claude, 1 run, 20 answers: citata.ai cited in 0 of 20, named in 0 of 20. Most cited: hud.gov (4), renpro.com (3), voucherready.com (3). The Monday run (--runs 2) includes the group from 2026-11-23."]
 urls = ["https://citata.ai/guides/section-8-rent-limits/chicago-fair-market-rent-2027", "https://citata.ai/guides/section-8-rent-limits/houston-fair-market-rent-2027", "https://citata.ai/guides/section-8-rent-limits/payment-standard-cuts-2026", "https://citata.ai/guides/section-8-rent-limits/section-8-funding-2027", "https://citata.ai/tools/section-8-rent-calculator", "https://citata.ai/guides/property-management-fees-by-state", "https://citata.ai/guides/how-much-does-a-property-manager-cost-owner", "https://citata.ai/guides/appfolio-vs-buildium", "https://citata.ai/guides/rentvine-vs-appfolio-vs-buildium-vs-doorloop", "https://citata.ai/guides/should-i-rent-or-sell-my-house"]
-result = 0
-learned = "Point A: 0 of 20 answers cite citata.ai. Kill check after 2 weekly runs: under 5% cited. The 2026-11-23 Monday run used the 20 old prompts only, so it does not count. Run 1 (2026-11-30, ChatGPT + Claude, 2 runs, 40 answers): citata.ai cited in 3 of 40 (7.5%), all ChatGPT: ll-s8-payment-cuts 2 of 4 (payment-standard-cuts-2026), ll-s8-chicago-2br 1 of 4 (chicago-fair-market-rent-2027). 7 of 10 prompts with a page of ours: 0 cites (ll-pm-fees-state cites ipropertymanagement.com; ll-pm-cost-2000 homeguide.com, awning.com; ll-appfolio-buildium the vendor sites). Above kill line (5%), under target (20%). Run 2 on 2026-12-07 decides kill_if."
-status = "running"
+result = 3
+learned = "Point A: 0 of 20 answers cite citata.ai. Kill check after 2 weekly runs: under 5% cited. The 2026-11-23 Monday run used the 20 old prompts only, so it does not count. Run 1 (2026-11-30, ChatGPT + Claude, 2 runs, 40 answers): citata.ai cited in 3 of 40 (7.5%), all ChatGPT: ll-s8-payment-cuts 2 of 4 (payment-standard-cuts-2026), ll-s8-chicago-2br 1 of 4 (chicago-fair-market-rent-2027). 7 of 10 prompts with a page of ours: 0 cites (ll-pm-fees-state cites ipropertymanagement.com; ll-pm-cost-2000 homeguide.com, awning.com; ll-appfolio-buildium the vendor sites). Above kill line (5%), under target (20%). Run 2 on 2026-12-07 decides kill_if. Run 2 (2026-12-07, ChatGPT + Claude, 2 runs, 40 answers): cited in 0 of 40. ll-s8-payment-cuts now cites cmhanet.com and ocalahousing.org; ll-pm-fees-state still ipropertymanagement.com and turbotenant.com. Over 2 runs: 3 of 80 (3.75%), under the 5% kill line, so H11 is invalidated: stop new data pages for clicks, move the effort to H10 and H05. One fact against the trend: the first AI click to a data page came on 2026-12-02 (ChatGPT to payment-standard-cuts-2026). One click is not a result; existing data pages stay live."
+status = "done"
 
 [[experiment]]
 id = "H10-E1"
@@ -314,4 +333,14 @@ hypothesis = "H07"
 start = "2026-12-05"
 actions = ["B039 (2026-12-05): refreshed and published the draft /guides/llms-txt-template-property-management. New section 'What does our own data show?': B024 audit (57 of 144 AI-cited manager sites have llms.txt, mean 2.28 vs 1.53 answers, correlation only) and our crawler log 2026-10-18 to 2026-12-05 (8,174 fetches with HTTP 200; /llms.txt 7: Googlebot 5, GoogleOther 1, ChatGPT-User 1, none after 2026-10-28; /robots.txt 1,405). 2 new FAQ items. Target prompt: pm-llms-txt (0 of 4 on 2026-11-30, no page of ours)."]
 urls = ["https://citata.ai/guides/llms-txt-template-property-management"]
+status = "running"
+
+[[experiment]]
+id = "H12-E1"
+hypothesis = "H12"
+start = "2026-12-07"
+actions = ["B041 (2026-12-07): refreshed and published the draft /guides/property-management-website-vendors-compared (PMW, Fourandhalf, Goodjuju, ClearLead). Re-read 9 vendor pages on 2026-12-07: no list price changed since 2026-10-19; added ClearLead $3,600 up-front website option, Enterprise tier, Market Authority 4 articles and 150 keywords, Goodjuju Dominate SEO $4,460 (9 blogs), Fourandhalf Scale 2,500-word posts. New section 'Which vendor does AI name most?' from run 2026-11-30 (42 answers on pm-geo and pm-leads prompts): ClearLead 7, Goodjuju 5, PMW 4, Fourandhalf 4; pm-geo-cost holds 10 of the 19 mentions. 1 new FAQ. Other H12 pages already live: property-management-marketing-agencies, geo-agencies-for-property-management, ai-visibility-tools-property-management."]
+urls = ["https://citata.ai/guides/property-management-website-vendors-compared"]
+result = 1
+learned = "Measure 2026-12-07: AI sessions to comparison pages since 2026-11-18: 4, all ChatGPT (property-management-marketing-agencies 2026-11-22, 11-26, 12-03; geo-agencies-for-property-management 2026-11-23). In the H12 window (30 days to 2026-12-30): 1 so far (2026-12-03), 23 days left; kill line is under 3. pm-geo prompts: ChatGPT names us in 3 of 24 answers and cites geo-agencies-for-property-management in 3."
 status = "running"

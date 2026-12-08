@@ -3,10 +3,10 @@ title: "What Is an Owner Draw in Property Management? — Citata.ai"
 description: "An owner draw is the money a property manager pays the owner after rent is collected and bills, fees and reserves are paid. When it arrives and why it is less."
 headline: "What Is an Owner Draw in Property Management?"
 dek: "How a manager turns collected rent into your monthly payout, step by step, with numbers."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-06"
+updated: "2026-12-06"
 answer: "An owner draw (also called an owner distribution or payout) is the money a property manager sends the owner from the trust account each period. The manager starts with rent and other income actually collected, then subtracts paid bills, the management fee and any amount needed to keep the agreed reserve, and sends the rest by ACH or check on the day the agreement sets. Security deposits never go into the draw: they belong to the tenant until move-out."
-visible: false
+visible: true
 cluster: "glossary-templates"
 kind: "glossary"
 priority: 2
