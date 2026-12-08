@@ -4,8 +4,8 @@ description: "OpenAI's Business Hub lets a property manager claim its ChatGPT li
 headline: "Claim Your Property Management Company in ChatGPT"
 dek: "OpenAI opened Business Hub on November 10, 2026. Here is what a property manager gets, and what it does not."
 published: "2026-11-12"
-updated: "2026-11-12"
-answer: "Since 2026-11-10, OpenAI's Business Hub lets you claim your company in ChatGPT for free. Open Business Hub from the ChatGPT sidebar, find your listing, verify by business phone, business email or a DNS TXT record, then pass a Persona identity check. After approval you can edit your details and see 28 days of mentions, website clicks and discovery topics. OpenAI lets local stores claim only an existing US listing, so a property manager with an office should expect the same limit. OpenAI also says a claim does not make ChatGPT recommend you more often."
+updated: "2026-12-08"
+answer: "Since 2026-11-10, OpenAI's Business Hub lets you claim your company in ChatGPT for free. Open Business Hub from the ChatGPT sidebar, find your listing, verify by business phone, business email or a DNS TXT record, then pass a Persona identity check. After approval you can edit your details and see mentions, website clicks and discovery topics for 7 or 28 days. OpenAI says adding a new local listing is generally unavailable, so a property manager with an office should expect to claim only an existing listing. OpenAI also says a claim does not make ChatGPT recommend you more often."
 visible: true
 cluster: "ai-search"
 kind: "guide"
@@ -17,7 +17,7 @@ faq:
   - q: "Will claiming my company make ChatGPT recommend it?"
     a: "No. OpenAI's help page says a claim does not guarantee more visibility or give you control over ChatGPT's independent answers. It lets you manage the facts you give ChatGPT and see insights."
   - q: "What if ChatGPT has no listing for my property management company?"
-    a: "OpenAI says local stores and restaurants can currently claim only an existing US listing, and the add option shows for eligible online businesses. If Business Hub does not find your company, fix the sources ChatGPT reads first: your site, Bing Places, Yelp and the big directories."
+    a: "OpenAI says adding a new local listing is generally unavailable. Eligible ecommerce and online service businesses can add a profile. If Business Hub does not find your company, fix the sources ChatGPT reads first: your site, Bing Places, Yelp and the big directories."
   - q: "What counts as a mention in Business Hub for a local business?"
     a: "For a local business, a mention counts when ChatGPT shows a result for that location, even if the person does not open the listing or visit the site. For an online business, only a reference to its website counts."
   - q: "Can my marketing agency manage our ChatGPT profile?"
@@ -35,23 +35,23 @@ sources:
 
 On November 10, 2026, OpenAI opened Business Hub in beta. It is a free place to claim your company in ChatGPT. OpenAI says ChatGPT has 1.2 billion weekly users (OpenAI, 2026-11-10). Some of them are rental owners who ask it to name a property manager.
 
-This guide gives the steps, the limits for a local company, and what the dashboard can and cannot tell you. Every rule below comes from OpenAI's announcement and help page, read on 2026-11-12. Business Hub is a beta, so check the help page again before you start.
+This guide gives the steps, the limits for a local company, and what the dashboard can and cannot tell you. Every rule below comes from OpenAI's announcement and help page, first read on 2026-11-12 and read again on 2026-12-08. Business Hub is a beta, so check the help page again before you start.
 
 ## What is Business Hub in ChatGPT?
 
 Business Hub is OpenAI's free tool to claim a business profile in ChatGPT. After you claim and verify your company, you can do 3 things (OpenAI Help Center):
 
 - **Edit your details.** Website, description, service category, logo, cover photo and policies.
-- **See insights.** Mentions, website clicks and discovery topics for the past 28 days.
+- **See insights.** Mentions, website clicks and discovery topics for the past 7 or 28 days.
 - **Add people.** Give teammates or your agency access with their own ChatGPT accounts.
 
 People who see your company in an answer can click through to its ChatGPT profile. A verified profile gets a blue check.
 
-Business Hub also offers Business Agents, a chat that answers questions for a business. For now, OpenAI offers them only to eligible ecommerce and online service businesses in the US. Most property management companies sell a local service, so check the Business Agents Policy before you plan on one.
+Business Hub also offers Business Agents, a chat that answers questions for a business. OpenAI offers them to eligible ecommerce and online service businesses with a website. Since 2026-11-19 this includes businesses outside the US. Since 2026-12-07 you can share a direct link to your agent from the Overview section ("Share your business"). Most property management companies sell a local service, so check the Business Agents Policy before you plan on one.
 
 ## Can a property management company claim its listing?
 
-A property management company can claim its listing if it owns or represents the company and the listing is in Business Hub. The local rule is strict. OpenAI's help page says: "Local stores and restaurants can currently claim only an existing U.S. listing." The option to add a new business shows only for eligible online businesses. A property manager with a local office is closer to a local store than to an online business, so plan for this limit.
+A property management company can claim its listing if it owns or represents the company and the listing is in Business Hub. The local rule is strict. OpenAI's help page says: "Adding a new local listing is generally unavailable." Only eligible ecommerce and online service businesses can add a new profile. A property manager with a local office is closer to a local store than to an online business, so plan for this limit.
 
 So search first. If ChatGPT has no listing for you, Business Hub cannot fix that today. Fix the sources that ChatGPT reads instead (see the last section).
 
@@ -78,7 +78,7 @@ The 3 insights are:
 
 | Insight | What it shows | Limit |
 |---|---|---|
-| Mentions | Times ChatGPT showed your location in 28 days | Aggregate only, no prompts |
+| Mentions | Times ChatGPT showed your location in 7 or 28 days | Aggregate only, no prompts |
 | Website clicks | Clicks from ChatGPT to your site | Can be incomplete |
 | Discovery topics | Themes in answers that named or cited you | Not single questions, not intent |
 
