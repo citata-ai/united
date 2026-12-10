@@ -3,10 +3,10 @@ title: "Can Property Managers Advertise in ChatGPT? — Citata.ai"
 description: "Yes: US firms can buy ChatGPT ads in OpenAI's self-serve Ads Manager beta. Ads show below answers for Free and Go users and do not change the answers."
 headline: "Can Property Managers Advertise in ChatGPT?"
 dek: "What OpenAI allows, where ads show, and why an ad does not buy a place in the answer."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-10"
+updated: "2026-12-10"
 answer: "Yes. OpenAI sells ChatGPT ads through partners and a beta self-serve Ads Manager, and the United States is on its list of available countries. Ads show below a ChatGPT answer, only for Free and Go users. OpenAI says ads do not influence ChatGPT's answers, so an ad does not put your company in the recommended list. OpenAI's ad policy bans ads for individual rental listings, so advertise your management service, not a unit."
-visible: false
+visible: true
 cluster: "ai-search"
 kind: "guide"
 priority: 3
