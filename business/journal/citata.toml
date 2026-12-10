@@ -503,3 +503,11 @@ kind = "measure"
 title = "Weekly measure W50: H11 invalidated, H13 proposed"
 ref = "business/marketing/reports/2026-W50.md"
 result = "CTT-O6 stays at 2 of 1,000 (closed 2026-11-18); 5 AI sessions in the 30 days to 2026-12-07, all ChatGPT. 2,046 AI bot fetches in 7 days. H11 kill line met (3 of 80 landlord answers cite us, 3.75%)."
+
+[[entry]]
+date = "2026-12-08"
+side = "internal"
+kind = "site"
+title = "ChatGPT Business Hub claim kit (B038, H09) and claim guide refresh"
+ref = "business/marketing/listing-kit.md"
+result = "Kit staged: steps, fields, description with prices. Guide /guides/claim-property-management-company-in-chatgpt refreshed from OpenAI pages re-read 2026-12-08 (non-US online businesses since 2026-11-19, 7 or 28-day insights). Claim waits on Tao."

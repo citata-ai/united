@@ -3,10 +3,10 @@ title: "AppFolio or Buildium Website vs a Custom Site for Owner Leads — Citata
 description: "Buildium includes a free hosted website and AppFolio Sites costs $139 to $159 a month plus setup. Here is what each covers, the SEO limits, and when a custom site pays off."
 headline: "Is the AppFolio or Buildium Website Enough?"
 dek: "What the built-in sites include, where they stop, and a test for when to move."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-08"
+updated: "2026-12-08"
 answer: "The built-in sites are enough to show listings, take applications and link the portals. They are thin for owner leads: Buildium gives a template website with its subscription, and AppFolio Sites costs $139 or $159 a month plus a $1,200 to $10,000+ setup fee with basic SEO. If you want to rank for owner searches in several cities, you need owner pages, fee pages and content the templates do not give you. A custom site can still pull listings and applications from AppFolio or Buildium."
-visible: false
+visible: true
 cluster: "pm-marketing"
 kind: "comparison"
 priority: 3

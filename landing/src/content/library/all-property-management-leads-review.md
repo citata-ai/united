@@ -3,10 +3,10 @@ title: "All Property Management Leads Review: Is It Worth It? — Citata.ai"
 description: "All Property Management sells owner leads with no setup or monthly fee. Here is how the model works, what it does not publish, and how to test close rate and break-even."
 headline: "Is All Property Management Worth It for Owner Leads?"
 dek: "How the APM pay-per-lead model works, what it hides, and a break-even test you can run."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-08"
+updated: "2026-12-08"
 answer: "All Property Management (APM) can be worth it if you call each lead within minutes and close enough of them to beat your price per lead. APM charges per lead, with no setup fee, no monthly fee and no term contract, but it does not publish its lead prices. Owners on APM compare quotes from several managers, so speed and follow-up decide your result. Run a 90-day test and track signed doors per dollar."
-visible: false
+visible: true
 cluster: "pm-marketing"
 kind: "guide"
 priority: 3

@@ -157,3 +157,52 @@ Display name: `citata.ai`. Bio (160 chars max): use the short description above.
 ## Site status
 
 https://citata.ai answers since 2026-10-18 (HTTP 200). Put `https://citata.ai` in all website fields.
+
+## ChatGPT Business Hub (B038, H09, H13)
+
+Status: kit ready 2026-12-08. Claim not done: it needs Tao's ChatGPT login and a person for verification. Rules below come from the OpenAI help page ["Setting up your business on ChatGPT"](https://help.openai.com/en/articles/20001635-setting-up-your-business-on-chatgpt) and the [launch post](https://openai.com/index/introducing-businesses-chatgpt/), read 2026-12-08.
+
+### Can citata.ai claim?
+
+Probably yes. citata.ai is an online service business, not a local store. OpenAI's update of 2026-11-19 says: "Ecommerce and online service businesses based outside the U.S. are now eligible to claim their business and publish agents in ChatGPT." Eligible online businesses can claim an existing profile or add a new one. OpenAI does not say if a B2B marketing agency counts as "online service". If Business Hub refuses, record the message in `notes` and stop.
+
+### Steps for Tao (about 15 minutes)
+
+1. Sign in to ChatGPT with the account that will own the profile. Use one tied to grow@citata.ai if you can, not a private one.
+2. Open **Business Hub** from the sidebar. Search `citata.ai`. If you see Citate.ai, Citant.ai or another brand, do not claim it. If no listing exists, select add a business (online business).
+3. Verify. Pick one:
+   - **Website domain (best).** ChatGPT shows a TXT record. Add it in Cloudflare DNS for the zone `citata.ai` (type, name and value exactly). Do not change the MX, SPF, DKIM or DMARC records. Then select **Verify domain**. DNS changes can take time.
+   - **Business email.** Select **Get code**. The code goes to the email OpenAI has for the business.
+4. **Persona** (only if asked). OpenAI may ask for business registration details, proof that you can act for the company, or your own government ID. Use the WarmDevs OÜ facts from the table above. If Persona does not offer your ID country or shows the wrong business country, keep the profile and contact OpenAI Support.
+5. Fill the fields below. OpenAI reviews each change before it shows.
+6. Tell the next run: "B038 claimed". The agent then records the first mention and click counts.
+
+### Fields
+
+| Field | Value |
+|---|---|
+| Name | `citata.ai` |
+| Legal business name | `WarmDevs OÜ` |
+| Website | `https://citata.ai` |
+| Category | Closest to: Marketing agency / Search marketing / SEO. Not "Software" and not "Real estate". |
+| Logo | `brand/icon-512.png` |
+| Cover photo | `brand/wordmark.svg` exported to PNG, or skip if optional |
+| Delivery or return policy | Skip (no product) |
+
+**Description.** OpenAI gives no character limit. Use the long one. If the field cuts it, use the short one.
+
+Long (with prices, for H13):
+
+> Rental owners now ask ChatGPT which property manager to hire. citata.ai is a GEO and AEO agency (getting named in AI answers) for US property management companies with 50 to 500 doors, and for proptech that sells to them. Each week we track owner questions on ChatGPT, Gemini, Claude and Perplexity. Each day we make one change that a person checks. You get a report every Monday. Prices: free AI visibility audit; Starter $750/month; Growth $2,000/month, or $1,500/month on a 12-month plan; month to month. citata.ai (with an a) is not Citate.ai, Citant.ai, Citala or Citeca.
+
+Short:
+
+> GEO agency for US property managers. Free AI visibility audit; Starter $750/month; Growth $2,000/month. citata.ai is not Citate.ai or Citant.ai.
+
+Prices come from `business/offers.toml`. If they change, change this text first.
+
+### After the claim
+
+- Insights: mentions, website clicks and discovery topics, for 7 or 28 days. For an online business, a mention counts only when ChatGPT references our website. The brand name alone does not count. A blank number can mean "under the threshold", not zero.
+- `measure` records mentions and clicks (28 days) each Monday in the report, next to the AI referral sessions from `traffic.py`.
+- A claim does not make ChatGPT name us more. OpenAI says so. It fixes the facts we give it.

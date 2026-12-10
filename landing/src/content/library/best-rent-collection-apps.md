@@ -3,10 +3,10 @@ title: "Best Rent Collection Apps: Fees, Timing and Control — Citata.ai"
 description: "Compare Avail, Baselane and Hemlane for online rent collection. Check subscription costs, ACH and card fees, payout timing and payment controls before launch."
 headline: "Best Rent Collection Apps for Landlords"
 dek: "Compare what the landlord pays, what the renter pays and how each payment reaches your books."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-09"
+updated: "2026-12-09"
 answer: "Avail, Baselane and Hemlane are useful rent-collection options with different subscription and payment fees. Choose based on the full fee path, payout terms, records and payment controls. A free landlord plan is not the same as free payments for renters."
-visible: false
+visible: true
 cluster: "software"
 kind: "comparison"
 priority: 3
