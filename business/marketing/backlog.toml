@@ -412,7 +412,7 @@ kind = "guide"
 title = "Refresh the llms.txt guide with data: ClearLead 70-market check (llms.txt on 50% of most-cited vs 53% of never-cited sites) and our own /llms.txt fetch counts by AI bot (30 days)"
 demand = "AI visibility 2026-12-07: pm-llms-txt 0 of 4 for us although /library/llms-txt-template-property-management is live; AI cites developers.google.cn and bing.com, the only sources with facts. ClearLead 'State of Property Management Search' (2026-12-01): 'An llms.txt file made no difference'. Goodjuju study (2026-10-31) says the same for 'best property managers' prompts."
 score = 8
-status = "building"
+status = "staged"
 note = "Scout 2026-12-10. Report action 3 of 2026-12-07. Read the ClearLead page again in the tick and cite it with its date. Fetch counts from Analytics Engine citata_ai_traffic, path /llms.txt, with the date range. Honest answer first: llms.txt is cheap, but no data shows it gets a PM company named."
 
 [[item]]
