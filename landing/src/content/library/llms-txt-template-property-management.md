@@ -4,8 +4,8 @@ description: "A free llms.txt template for property managers: which pages to lis
 headline: "An llms.txt Template for Property Management Websites"
 dek: "A 20-to-40-line file you can copy in an hour. Do not expect citations from it."
 published: "2026-12-05"
-updated: "2026-12-05"
-answer: "An llms.txt file for a property management company holds an H1 with the company name, a 2–3 sentence summary, and short lists of links to the owner pages that matter: fees, services, service cities, reviews, contact. Keep it to 20–40 lines and update it when a fee, city or page changes. In our data, 87 of 144 manager sites that AI cited have no llms.txt, and our own file got 7 crawler fetches in 48 days. Spend an hour on it, not a week."
+updated: "2026-12-10"
+answer: "An llms.txt file for a property management company holds an H1 with the company name, a 2–3 sentence summary, and short lists of links to the owner pages that matter: fees, services, service cities, reviews, contact. Keep it to 20–40 lines and update it when a fee, city or page changes. In our data, 87 of 144 manager sites that AI cited have no llms.txt. ClearLead found the file on 50% of the most-cited firms and 53% of never-cited firms. Our own file got 0 crawler fetches in the 30 days to 2026-12-10. Spend an hour on it, not a week."
 visible: true
 cluster: "ai-search"
 kind: "template"
@@ -17,9 +17,11 @@ faq:
   - q: "Does llms.txt help a property manager get cited by ChatGPT?"
     a: "No study shows that. SE Ranking found no measurable link between llms.txt and AI citations across about 300,000 domains. Google says Search does not use the file."
   - q: "Do AI bots read llms.txt?"
-    a: "Rarely. Our own /llms.txt got 7 fetches from tracked crawlers between 2026-10-18 and 2026-12-05 (Googlebot 5, GoogleOther 1, ChatGPT-User 1), and none after 2026-10-28. In the same 48 days, the same crawlers fetched our robots.txt 1,405 times (our data, 2026-12-05)."
+    a: "Rarely. In the 30 days to 2026-12-10, tracked AI and search crawlers fetched our site 6,044 times and our /llms.txt 0 times. Since 2026-10-18 the file has 7 fetches in total (Googlebot 5, GoogleOther 1, ChatGPT-User 1), the last on 2026-10-28 (our data, 2026-12-10)."
   - q: "Do property managers that AI cites have llms.txt?"
     a: "Most do not. 57 of 144 manager sites that ChatGPT, Gemini or Claude cited in our 50-city test have an llms.txt file (40%). AI cited the other 87 sites without one (Citata.ai AI-readiness audit, 2026-10-24)."
+  - q: "Do the property managers AI cites most have an llms.txt file?"
+    a: "About as often as firms AI never cites. ClearLead Digital checked the homepages of the 20 most-cited firms and 17 firms with zero citations in 70 markets. 50% of the most-cited and 53% of the never-cited firms had an llms.txt file (ClearLead Digital, November 2026)."
   - q: "What is the only required part of llms.txt?"
     a: "The H1 with the name of the site or company is the only required part (llmstxt.org). The summary blockquote, the text and the link lists are optional, but they are the useful part."
   - q: "Do I need llms-full.txt for a property management website?"
@@ -29,6 +31,8 @@ faq:
 sources:
   - label: "Citata.ai: AI-readiness of 144 property manager sites that AI cites (2026-10-24)"
     url: "https://citata.ai/research/ai-readiness-property-managers-2026"
+  - label: "ClearLead Digital: The State of Property Management Search 2026 (November 2026, read 2026-12-10)"
+    url: "https://www.clearleaddigital.com/state-of-property-management-search"
   - label: "llmstxt.org: The /llms.txt file (proposal v2)"
     url: "https://llmstxt.org/"
   - label: "Google Search Central: Optimizing your website for generative AI features"
@@ -52,10 +56,11 @@ Be clear about the limits first:
 - **Google ignores it.** Google's guide to generative AI features says Search does not use such files. A new file "will neither harm nor help" your Google visibility.
 - **Studies show no citation lift.** SE Ranking tested about 300,000 domains. Only 10.13% had the file, and it did not predict citations (Search Engine Journal, 2025-11-20).
 - **Few bots read it.** Ahrefs checked 137,210 domains in May 2026. Of the sites with a file, 97% got zero requests for it (Ahrefs, 2026-06-15).
+- **Property managers show the same.** ClearLead Digital compared the homepages of the 20 most-cited firms and 17 never-cited firms in 70 markets. The file was on 50% and 53% of them (ClearLead Digital, November 2026).
 
 ## What does our own data show?
 
-We have two sets of numbers of our own. Both say the same thing: the file is cheap, but few bots use it.
+We have two sets of numbers of our own. Both say the same thing: the file is cheap, but few bots use it. Update 2026-12-10: we added the last 30 days of our crawler log.
 
 | Check | Result | Date |
 |---|---|---|
@@ -63,11 +68,39 @@ We have two sets of numbers of our own. Both say the same thing: the file is che
 | Manager sites that AI cited, with no llms.txt | 87 of 144 (60%) | 2026-10-24 |
 | Fetches of citata.ai/llms.txt by tracked crawlers | 7 in 48 days | 2026-10-18 to 2026-12-05 |
 | Fetches of citata.ai/robots.txt by the same crawlers | 1,405 in 48 days | 2026-10-18 to 2026-12-05 |
-| Last crawler fetch of our llms.txt | 2026-10-28 (Googlebot) | 2026-12-05 |
+| Last crawler fetch of our llms.txt | 2026-10-28 (Googlebot) | 2026-12-10 |
+| Fetches of citata.ai/llms.txt, last 30 days | 0 | 2026-11-10 to 2026-12-10 |
+| All crawler fetches of citata.ai, last 30 days | 6,044 | 2026-11-10 to 2026-12-10 |
+| Fetches of citata.ai/robots.txt, last 30 days | 767 | 2026-11-10 to 2026-12-10 |
 
 **The 144 sites.** We crawled the property manager sites that ChatGPT, Gemini and Claude named in our 50-city test. Sites with llms.txt were cited in 2.28 AI answers on average, sites without in 1.53. That is a correlation, not a cause: large brands often have both the file and more citations. Many of the 57 files came from a tool, not a person: 6 from Wix and 2 from SEO plugins. Full method and CSV: [AI-readiness of property manager sites](/research/ai-readiness-property-managers-2026).
 
 **Our own log.** Our site records each HTTP 200 fetch by a known AI or search crawler. In 48 days we logged 8,174 such fetches. Only 7 went to /llms.txt: Googlebot 5, GoogleOther 1 and ChatGPT-User 1. Google says Search does not use the file, so the Googlebot fetches are a normal crawl of a public URL, not a sign of use. No crawler fetched it after 2026-10-28.
+
+**The last 30 days.** From 2026-11-10 to 2026-12-10, tracked crawlers fetched citata.ai 6,044 times. OpenAI bots made 1,784 of those fetches, Amazon 1,386, Google 757 and Anthropic 728. None of them asked for /llms.txt. They fetched /robots.txt 767 times. The bots read our pages directly and skip the map.
+
+## What does the ClearLead 70-market study say about llms.txt?
+
+The ClearLead 70-market study says an llms.txt file made no difference. ClearLead Digital, a property management marketing agency, checked live homepages in November 2026. It compared the 20 firms that AI cites most with 20 random firms that AI never cites. 17 of those 20 pages loaded.
+
+| Homepage check | 20 most-cited | 17 never-cited |
+|---|---|---|
+| llms.txt file | 50% | 53% |
+| Readable text (median words) | 1,186 | 426 |
+| Any schema | 90% | 65% |
+| Business schema | 85% | 59% |
+| FAQ schema | 20% | 0% |
+
+Source: ClearLead Digital, The State of Property Management Search 2026 (November 2026).
+
+ClearLead adds that many of these files came from the website platform, not a person. The gap is in text and schema, not in llms.txt. ClearLead also says the table shows what cited sites look like, not proof that one fix causes citations. The cited firms are much bigger too: a median of 4,469 visits a month against 96.
+
+Two things follow for you:
+
+1. **Write more owner text first.** Cited homepages carry nearly three times the words.
+2. **Add business schema next.** It names your services, ratings and people in a form AI reads.
+
+Then copy the template below, if you have an hour left.
 
 So why write one? It costs an hour, and it forces you to list your own facts in one place. That list helps when you fix your About page, your directory profiles and your schema.
 
