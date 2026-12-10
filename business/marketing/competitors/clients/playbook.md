@@ -35,6 +35,18 @@ Moves seen at 2 or more direct competitors. Client lists not re-checked in this 
 | Own AI-search research with a dataset | Goodjuju 30-city study (2026-10-31); Citant.ai B2B SaaS benchmark (`/research/`) | Our edge in "AI measurement" above is now shared. Keep it with repeat runs: index update 2 (B034), per-city lookup (B037). |
 | Claim the company in ChatGPT (Business Hub, OpenAI beta 2026-11-10) | ClearLead how-to (2026-11-11); PMW OpenAI listing post (2026-05-12) | Add to move 2 (listings, week 1) once we read the OpenAI help page. Guide B031; our own profile B038. |
 
+## New moves (scout 2026-12-10)
+
+Moves seen at 2 or more direct competitors since 2026-11-12. Source: sitemaps and pages read 2026-12-10. Client lists not re-checked (see the scout file).
+
+| Move | Who | Our answer |
+|---|---|---|
+| Own market study with a dataset (now 3 of 4) | ClearLead "State of Property Management Search" (2026-12-01, 70 markets, Semrush + Ahrefs); Goodjuju research hub (2026-11-22); Citant.ai methodology (2026-11-14) | Repeat runs stay our edge. Answer their claims with answer data (B045), publish how we count (B047). |
+| "How to choose a PM marketing agency" page | ClearLead (2026-11-22), Goodjuju (2026-11-18) | We have /library/questions-to-ask-property-management-marketing-agency and the agencies guide. No copy. |
+| "SEO vs Google Ads / are ads worth it" page | ClearLead seo-vs-google-ads (2026-11-22), Goodjuju is-google-ads-worth-it (2026-11-19) | We have /library/seo-vs-google-ads-property-management. No copy. |
+| llms.txt called low value, with data | ClearLead (50% vs 53%), Goodjuju (2026-10-31) | Say it plainly in our guide, with our fetch counts (B042). |
+| Fewer, bigger pages | ClearLead removed 30 /ai-answers pages (301 to one FAQ) | Merge our duplicate library pages (B044). |
+
 ## Limits
 
 Small samples. "Named in H03" is correlation, not proof. Door counts are unknown for most clients; 3 PMW clients have more than 500 doors. All expected effects are hypotheses.

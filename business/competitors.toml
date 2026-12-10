@@ -123,3 +123,19 @@ vertical = "B2B SaaS, 20-200 employees, Seed to Series B (US, UK, CA, AU)"
 claim = "AI-Toolbox.co: ChatGPT citations 58 -> 110, weekly AI sessions ~100 -> 378 in 5 weeks (vendor claim)"
 price = "AI Search Audit $440 one-time; GEO Pilot $7,875 / 9 weeks with a refund guarantee (named in 3 of 10 queries on 2 of 6 engines); retainer from $5,000/mo, 3-month minimum"
 owner = "Hamza Wamiq, founder (Oct 2025)"
+
+[[agency]]
+name = "The Answer Engine"
+url = "https://www.theanswerengine.ai/"
+role = "adjacent"
+why = "AEO for local businesses in general (Glendale, LA, 'one client per niche per market'); property management is one niche among many. Rule check 2026-12-10 (home page)."
+vertical = "local businesses; PM blog posts"
+claim = "AI cited theanswerengine.ai in 7 answers (run 2026-12-07)."
+
+[[agency]]
+name = "Progression Agency"
+url = "https://progressionagency.com/aeo-for-property-management"
+role = "adjacent"
+why = "Full-service NYC digital agency ('27 services'); the AEO for property management page is one service page. Rule check 2026-12-10 (home page)."
+vertical = "general; AEO pages for property management and apartments"
+claim = "AI cited progressionagency.com in 5 answers (run 2026-12-07)."

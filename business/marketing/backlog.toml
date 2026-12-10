@@ -404,3 +404,93 @@ demand = "Measure 2026-11-30: all 3 non-brand AI sessions came from ChatGPT to a
 score = 7
 status = "live"
 note = "Tick 2026-12-07. All other idea items are blocked (B012, B038, B013, B007 need Tao) or tied to invalidated H02/H01."
+
+[[item]]
+id = "B042"
+hypothesis = "H07"
+kind = "guide"
+title = "Refresh the llms.txt guide with data: ClearLead 70-market check (llms.txt on 50% of most-cited vs 53% of never-cited sites) and our own /llms.txt fetch counts by AI bot (30 days)"
+demand = "AI visibility 2026-12-07: pm-llms-txt 0 of 4 for us although /library/llms-txt-template-property-management is live; AI cites developers.google.cn and bing.com, the only sources with facts. ClearLead 'State of Property Management Search' (2026-12-01): 'An llms.txt file made no difference'. Goodjuju study (2026-10-31) says the same for 'best property managers' prompts."
+score = 8
+status = "idea"
+note = "Scout 2026-12-10. Report action 3 of 2026-12-07. Read the ClearLead page again in the tick and cite it with its date. Fetch counts from Analytics Engine citata_ai_traffic, path /llms.txt, with the date range. Honest answer first: llms.txt is cheap, but no data shows it gets a PM company named."
+
+[[item]]
+id = "B043"
+hypothesis = "H13"
+kind = "fix"
+title = "Put our prices where AI reads brand facts: a 'Does Citata.ai publish prices?' answer on /about and /property-management, and check Offer schema and llms.txt say Starter $750/mo and Growth $2,000/mo"
+demand = "AI visibility 2026-12-07: both Claude brand-review answers say Citata.ai publishes no prices and quote the Clutch rate '$50-$99 an hourly rate'. Claude cites /about in 3 answers, so /about is the page to fix. The Clutch, The Manifest and G2 fix needs Tao (login)."
+score = 7
+status = "idea"
+note = "Scout 2026-12-10. No new prices: use the prices in business/offers.toml only. A price change goes to Asks for Tao (publish rule). Measure on the next Monday run: Claude brand-review answers with the right price, k of 4."
+
+[[item]]
+id = "B044"
+hypothesis = "H07"
+kind = "fix"
+title = "Library thin-page check: merge near-duplicate pages (how-many-reviews x2, referral-fee rules x2, review-request templates x2) and list pages with 0 AI bot fetches in 60 days"
+demand = "ClearLead removed all 30 /ai-answers Q&A pages between 2026-11-12 and 2026-12-10; they now 301 to one FAQ page. Our /library has about 290 short pages. Pairs that answer the same question: how-many-reviews-property-manager-needs / how-many-reviews-property-management-needs; referral-fee-rules-property-management / referral-fees-property-management-rules; owner-review-request-templates / review-request-templates-property-management. Google 'scaled content abuse' rule in docs/growth-loop.md."
+score = 7
+status = "idea"
+note = "Scout 2026-12-10. Merge into the stronger page, 301 the other in landing/worker.js, update links and sitemap, ping IndexNow. Do not delete pages that AI bots fetch; list them with counts in the tick log."
+
+[[item]]
+id = "B045"
+hypothesis = "H03"
+kind = "research"
+title = "Does Google rank 1 get you named by AI? Compare companies AI names in our 50-city index with the cities' Google leaders, plus homepage text length of named vs not named"
+demand = "ClearLead 'State of Property Management Search' (2026-12-01, 70 markets): the Google leader is also the most AI-cited firm in only 25 of 70 markets; ChatGPT cites 21% of local firms; most-cited homepages carry nearly 3x the text (20 vs 17 firms, Ahrefs data). Our index has repeat runs on 3 engines; it can test the 3x claim with answer data, not citation counts."
+score = 7
+status = "idea"
+note = "Scout 2026-12-10. Needs a Google rank source for each city: if no SERP access, ship only the homepage part (word count, schema, llms.txt) from the named vs not-named samples, and say so. Research page gets a cover (brand/IMAGES.md section 7). Pitch it to the H03 list."
+
+[[item]]
+id = "B046"
+hypothesis = "H07"
+kind = "data-page"
+title = "Refresh the Section 8 shortfall tracker and payment-standard-cuts-2026 for January 2027: funding after 2026-12-11, LA Emergency Housing Voucher notice, Decatur cuts; add a 'checked on' date and a 2-line answer"
+demand = "The only AI click to a data page: chatgpt to /guides/section-8-rent-limits/payment-standard-cuts-2026 on 2026-12-02. On 2026-12-07 ll-s8-payment-cuts cited cmhanet.com and ocalahousing.org, not us. Search 2026-12-10: federal stopgap ends 2026-12-11; an LA housing authority notice says EHV payments end 2027-01-01 without more HUD money; Decatur Housing Authority cuts 2027 payment standards and rejects landlord rent increases."
+score = 7
+status = "idea"
+note = "Scout 2026-12-10. H01 and H11 are invalidated: this is an H07 refresh of a page that already got a click, not new metro pages. Read the primary notices (HUD, the housing authority pages) in the tick; secondary blogs only as leads. No guess about payments that the sources do not state."
+
+[[item]]
+id = "B047"
+hypothesis = "H03"
+kind = "page"
+title = "Methodology page /research/methodology: how we count a mention (answer text, not source card), k of n per engine with date, frozen prompt list, corrections log"
+demand = "Citant.ai (direct) published /methodology/ on 2026-11-14: 'every number carries its denominator, its platform and its date'. Our index, readiness study and weekly runs use counts with no single page that defines them. Journalists and list owners on the H03 list need a page to check before they cite."
+score = 6
+status = "idea"
+note = "Scout 2026-12-10. Facts only from tools/ai-visibility (run.py, prompts.toml) and the research pages. Link it from both research pages and /about."
+
+[[item]]
+id = "B048"
+hypothesis = "H07"
+kind = "guide"
+title = "Refresh /library/landlord-laws-2027: Illinois HB 3564 fee rules (leases from 2027-01-01), San Francisco total monthly cost disclosure (2027-01-01), Washington 10% cap for 2027"
+demand = "Search 2026-12-10: sf.gov 'New disclosure of rental fees and charges beginning January 1, 2027'; Gould + Ratner on Illinois HB 3564; Washington cap of 10% for 2027. Landlord-laws-2027 holds none of these. Laws pages get AI bot fetches each week."
+score = 6
+status = "idea"
+note = "Scout 2026-12-10. Read sf.gov, ilga.gov (HB 3564) and the Washington Commerce notice in the tick; cite primary text. Missouri HB 2996 is a bill only: leave it out unless passed."
+
+[[item]]
+id = "B049"
+hypothesis = "H12"
+kind = "comparison"
+title = "Refresh /library/chatgpt-ads-property-management: which PM vendors now sell ChatGPT Ads, what they say about results, and ads vs being named in the answer"
+demand = "Property Manager Websites (direct) now sells ChatGPT Ads to every client ('PMW Now Offers ChatGPT Ads', blog, read 2026-12-10); it says OpenAI opened self-serve ads in May 2026 and that benchmarks are not mature. PMW also lists 'ChatGPT Ads' and 'AIO Reporting' in its main menu."
+score = 5
+status = "idea"
+note = "Scout 2026-12-10. Vendor claims stay vendor claims (one client example, no numbers). Add our own number: share of non-brand answers that name a PM vendor, from the 2026-12-07 run."
+
+[[item]]
+id = "B050"
+hypothesis = "H05"
+kind = "ugc"
+title = "Disclosed BiggerPockets reply: 'Who keeps the late fees, the owner or the property manager?' with a link to /library/who-keeps-late-fees-owner-or-property-manager"
+demand = "BiggerPockets forum 899, topic 1301942 (about 19 days old on 2026-12-10). Our page answers the same question with state rules."
+score = 4
+status = "idea"
+note = "Scout 2026-12-10. Needs Tao: post as a person, disclose 'I run Citata.ai', follow the forum's self-promotion rule. Agent drafts the reply only."
