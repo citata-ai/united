@@ -3,10 +3,10 @@ title: "How to Collect Unpaid Rent After a Tenant Moves Out — Citata.ai"
 description: "Send an itemized demand, then choose small claims court or a collection agency. Check your state's claim limit and deadline: 4 years in California and Texas, 5 in Florida."
 headline: "Collecting Unpaid Rent After a Tenant Leaves"
 dek: "Demand letter, small claims or an agency, and how long the law gives you to act."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-10"
+updated: "2026-12-10"
 answer: "Start with an itemized statement that applies the security deposit, then send a written demand with a deadline. If the former tenant does not pay, file in small claims court for amounts under your state's limit, or hire a licensed collection agency. Act early: the deadline for a written lease claim is 4 years in California and Texas and 5 years in Florida."
-visible: false
+visible: true
 cluster: "landlord-ops"
 kind: "how-to"
 priority: 3

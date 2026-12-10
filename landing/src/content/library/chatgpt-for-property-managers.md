@@ -3,10 +3,10 @@ title: "ChatGPT for Property Managers: Prompts and Checks — Citata.ai"
 description: "Use ChatGPT for rental drafts, owner updates and staff checklists. These prompts keep private data out and require a person to check facts before sending."
 headline: "ChatGPT for Property Managers: Practical Prompts"
 dek: "Start with low-risk drafts, remove private details and check every fact before anyone receives the result."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-10"
+updated: "2026-12-10"
 answer: "Use ChatGPT or Claude to draft messages, organize notes and build checklists from approved facts. Keep private records and access details out of unapproved accounts. A person should check every output, especially housing language, numbers and legal claims, before using it."
-visible: false
+visible: true
 cluster: "software"
 kind: "how-to"
 priority: 3
