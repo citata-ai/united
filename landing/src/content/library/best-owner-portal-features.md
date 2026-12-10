@@ -3,10 +3,10 @@ title: "Owner Portal Features: Reports, Repairs and Access — Citata.ai"
 description: "An owner portal should explain income, costs, reserves and distributions. Use this checklist to test reports, repair updates, documents and secure access."
 headline: "Owner Portal Features Rental Owners Need"
 dek: "A useful portal explains the money and shows owners where their property work stands."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-09"
+updated: "2026-12-09"
 answer: "An owner portal should show dated statements, income, expenses, reserves, distributions and the documents behind them. Add clear repair updates and a way to contact the manager. Choose the portal owners can use without help, with access limited to their own records."
-visible: false
+visible: true
 cluster: "software"
 kind: "checklist"
 priority: 3

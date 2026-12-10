@@ -3,10 +3,10 @@ title: "Buying a Rental With Existing Tenants: Owner Checklist — Citata.ai"
 description: "Get the leases, rent roll, deposit ledger and tenant estoppel certificates before closing. Move the deposits in writing and send each tenant a new-owner notice."
 headline: "Taking Over a Rental With Existing Tenants"
 dek: "Which papers to get from the seller, how deposits move, and what to tell tenants."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-10"
+updated: "2026-12-10"
 answer: "When you buy a rental with tenants in it, you step into the seller's leases. Before closing, get every lease, the rent roll, the deposit ledger and a signed estoppel certificate from each tenant. At closing, take over the deposits with a written accounting. Then send each tenant a notice with your name, address, phone and the new way to pay rent."
-visible: false
+visible: true
 cluster: "landlord-ops"
 kind: "how-to"
 priority: 3

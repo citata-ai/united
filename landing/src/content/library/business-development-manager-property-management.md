@@ -3,10 +3,10 @@ title: "When to Hire a Business Development Manager (BDM) in PM — Citata.ai"
 description: "Hire a BDM when you can sell, have a sales process to hand over and enough leads. How a BDM spends the day, base plus per-door pay, and the numbers to track."
 headline: "When to Hire a Property Management BDM, and How to Pay"
 dek: "Most BDM hires fail because the owner was not ready. Here is the test and the math."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-09"
+updated: "2026-12-09"
 answer: "Hire a business development manager (BDM, the salesperson who signs new owners) when you can already close owners yourself, have written scripts and a lead flow, and your door value pays the BDM back within about a year. Pay a base salary plus a bonus per door signed, paid in parts so the bonus follows doors that stay. Measure the BDM on doors added, doors that stay past 12 months and revenue per new door, not on calls made."
-visible: false
+visible: true
 cluster: "pm-business"
 kind: "guide"
 priority: 3

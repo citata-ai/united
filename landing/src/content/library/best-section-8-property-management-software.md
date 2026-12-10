@@ -3,10 +3,10 @@ title: "Best Section 8 Rental Software: HAP and Rent Tracking — Citata.ai"
 description: "Choose Section 8 software by split-rent records, inspection tracking and HAP reconciliation. Test housing authority deposits and fee rules before you buy."
 headline: "Best Software for Section 8 Rentals"
 dek: "Test tenant rent and housing assistance separately before trusting an affordable-housing feature label."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-09"
+updated: "2026-12-09"
 answer: "Shortlist Hemlane for a stated split-payment workflow, DoorLoop for its listed HAP reports, and ExactEstate for broader affordable-housing workflows. Require each vendor to demonstrate your actual voucher process. Choose software that separates tenant rent from housing authority payments and keeps inspection and reconciliation records clear."
-visible: false
+visible: true
 cluster: "software"
 kind: "comparison"
 priority: 3

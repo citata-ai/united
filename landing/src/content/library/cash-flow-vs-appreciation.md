@@ -3,10 +3,10 @@ title: "Cash Flow vs Appreciation: What Should Drive a Rental Decision — Citat
 description: "Should you own a rental for cash flow or long-term appreciation? See the 4 parts of total return, loan paydown math, appreciation-only risks and a worksheet."
 headline: "Cash Flow vs Appreciation: What Should Drive a Rental Decision?"
 dek: "Cash flow pays the bills this year. Appreciation is a bet on next decade's prices."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-10"
+updated: "2026-12-10"
 answer: "A rental earns in 4 ways: cash flow, loan paydown, appreciation and tax benefits. Cash flow is the only one you can spend now, and it keeps you solvent when prices stall. Appreciation can be the largest part over many years, but it is not certain: FHFA reported US house prices up only 2.6% from July 2025 to July 2026. A safe plan buys for at least break-even cash flow and treats appreciation as a bonus, unless you have the reserves to carry a loss for years."
-visible: false
+visible: true
 cluster: "owner-education"
 kind: "comparison"
 priority: 3

@@ -3,10 +3,10 @@ title: "Where AI Saves Time in a Property Management Company — Citata.ai"
 description: "AI can draft leasing replies, sort maintenance requests and prep owner reports. It should not make screening decisions alone. Tasks, risks and a time log."
 headline: "Where AI Saves Time in Property Management"
 dek: "AI use among property managers rose from 21% to 34% in one year. Here is where it fits."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-07"
+updated: "2026-12-07"
 answer: "AI can do first drafts today: replies to leasing inquiries, sorting and routing of maintenance requests, email triage, and summaries for owner reports. A person should still approve anything that decides who gets housing, what a tenant owes, or what a notice says. The two main risks are Fair Housing exposure (the law applies no matter who or what makes the decision) and leaks of owner and tenant data. Measure time saved with a two-week before-and-after log, not with vendor claims."
-visible: false
+visible: true
 cluster: "pm-business"
 kind: "guide"
 priority: 3

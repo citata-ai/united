@@ -3,10 +3,10 @@ title: "AI Search ROI for Property Managers: Break-Even Math — Citata.ai"
 description: "Work out if AI search pays back: value one signed owner, use your own close rate, and divide the yearly cost by the margin per owner. A 100-door example inside."
 headline: "Is AI Search Worth It? An ROI Calculation"
 dek: "One formula, one break-even table and a 100-door example you can redo with your own numbers."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-07"
+updated: "2026-12-07"
 answer: "AI search work pays back when the margin from new owners it brings in is larger than its yearly cost. Find the value of one signed owner: monthly fee per owner, times 12, times the years an owner stays, times your margin. Divide the yearly cost of the work by that value to get the owners you must sign. Divide that by your lead-to-signed rate to get the leads you need."
-visible: false
+visible: true
 cluster: "ai-search"
 kind: "data"
 priority: 3

@@ -3,10 +3,10 @@ title: "Best Self-Showing Software: Price, Access and Safety — Citata.ai"
 description: "Compare ShowMojo, Tenant Turner, Rently and Showdigs by pricing, identity checks, access devices and staff backup. Test failed access before your first tour."
 headline: "Best Self-Showing Software for Rental Homes"
 dek: "Choose the access process your team can secure and support when a prospect gets stuck."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-09"
+updated: "2026-12-09"
 answer: "Compare ShowMojo and Tenant Turner for leasing automation, Rently for a quoted access package, and Showdigs for software with optional agent help. Choose based on compatible hardware, identity checks, valid access windows and staff fallback. No identity check removes every risk."
-visible: false
+visible: true
 cluster: "software"
 kind: "comparison"
 priority: 3
