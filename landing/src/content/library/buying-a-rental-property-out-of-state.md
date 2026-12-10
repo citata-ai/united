@@ -3,10 +3,10 @@ title: "Buying a Rental Property Out of State: A Step-by-Step Guide — Citata.a
 description: "How to buy and run a rental in another state: pick a market with data, check a home you cannot visit, judge turnkey offers, and build a local team."
 headline: "Buying a Rental Property in Another State"
 dek: "Distance changes 3 things: how you check the house, who you trust, and which laws apply."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-10"
+updated: "2026-12-10"
 answer: "To buy a rental in another state, pick the market with data (rents, vacancy, price trends, landlord law and taxes), then check the property through people you hire, not the seller's team: an inspector, a local agent and a property manager you vetted first. Treat turnkey offers with care, because the seller often also sells the repairs and the management. Before you close, line up a licensed manager, an insurance agent and a local contractor, and learn that state's landlord rules."
-visible: false
+visible: true
 cluster: "owner-education"
 kind: "guide"
 priority: 3

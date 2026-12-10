@@ -3,10 +3,10 @@ title: "Can Tenants Withhold Rent for Repairs? A Landlord Guide — Citata.ai"
 description: "Tenants may withhold rent or repair and deduct only under state rules: written notice, a serious defect and time to fix. See CA, TX, FL and NY rules and how to respond."
 headline: "Can Tenants Withhold Rent for Repairs?"
 dek: "State rules on repair and deduct, the notice a tenant must give, and how to stop a dispute."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-10"
+updated: "2026-12-10"
 answer: "In many states, yes, but only for serious defects and only after the tenant gives notice and the landlord fails to fix the problem in time. The rules differ by state: California caps repair and deduct at 1 month's rent, twice in 12 months, and Texas caps it at 1 month's rent or $500, whichever is greater. The best defense is to answer repair requests fast and keep a written record."
-visible: false
+visible: true
 cluster: "landlord-ops"
 kind: "guide"
 priority: 3

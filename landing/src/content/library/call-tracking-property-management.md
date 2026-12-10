@@ -3,10 +3,10 @@ title: "Call Tracking for Property Management Marketing in 2026 — Citata.ai"
 description: "Call tracking shows which ads, pages and listings make owners call. How dynamic numbers work, the local SEO rules, recording consent and what it costs."
 headline: "Call Tracking for Property Management Owner Leads"
 dek: "Many owners call instead of filling a form, so count the calls by source."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-10"
+updated: "2026-12-10"
 answer: "Call tracking gives each marketing source its own phone number, so you can see which ad, page or listing made an owner call. Dynamic number insertion swaps the number on your website by visitor source. Keep one real local number on your Google Business Profile and in your site code. Check your state's recording consent law before you record calls."
-visible: false
+visible: true
 cluster: "pm-marketing"
 kind: "how-to"
 priority: 3
