@@ -3,10 +3,10 @@ title: "First Come, First Served: Choosing Between Rental Applicants — Citata.
 description: "Publish your screening criteria, time-stamp each complete application, and offer the unit to the first applicant who qualifies. Seattle and Portland require this order."
 headline: "First Come, First Served Between Rental Applicants"
 dek: "How to pick between two qualified applicants with a rule you can show in writing."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-13"
+updated: "2026-12-13"
 answer: "The fairest way to choose between qualified rental applicants is a written first-come, first-served policy. Publish your screening criteria before you take applications, record the date and time each complete application arrives, screen in that order, and offer the unit to the first applicant who meets every criterion. Seattle and Portland, Oregon, require this order by law; elsewhere it is a strong Fair Housing practice."
-visible: false
+visible: true
 cluster: "landlord-ops"
 kind: "guide"
 priority: 3

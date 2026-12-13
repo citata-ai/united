@@ -3,10 +3,10 @@ title: "First 30 Days of AI Search for a Property Management Company — Citata.
 description: "A week-by-week 30-day plan to show up in AI search: fix crawl access and listings, write owner pages, ask for reviews, then measure with a fixed prompt list."
 headline: "Your First 30 Days of AI Search"
 dek: "A 4-week checklist: access and listings, owner pages, reviews, then a fixed prompt test."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-13"
+updated: "2026-12-13"
 answer: "In week 1, run a baseline prompt test, let AI crawlers in and fix your name, address and phone on Google Business Profile and the big directories. In week 2, publish exact owner pages: fees, service area and one page per main city. In week 3, complete Expertise.com, iPropertyManagement, Yelp and BBB profiles and start honest review requests. In week 4, run the same prompts again and set up monthly tracking. Expect months, not days: SOCi and ClearLead both plan for 3 to 6 months of steady work."
-visible: false
+visible: true
 cluster: "ai-search"
 kind: "checklist"
 priority: 3
