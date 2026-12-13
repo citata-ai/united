@@ -3,10 +3,10 @@ title: "The 50% Rule for Rentals: How Much of Rent Goes to Expenses — Citata.a
 description: "The 50% rule says operating costs take half of rent. See what it includes, how real expense ratios compare in 2023–2024 data, and when the rule is wrong."
 headline: "The 50% Rule: How Much of Rent Goes to Expenses?"
 dek: "A quick filter for deals, not a budget. Real ratios run from about 35% to over 60%."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-13"
+updated: "2026-12-13"
 answer: "The 50% rule says that about half of a rental's gross rent goes to operating costs, not counting the mortgage. It is a fast screen for deals. Real data shows a wide range: Baselane cites Novogradac's typical range of 35% to 45% for market-rate properties, and 61.8% for its 2024 affordable housing (LIHTC) dataset. For a single house, build the expense list line by line, because property tax, insurance, HOA dues and the age of the home can move the ratio far from 50%."
-visible: false
+visible: true
 cluster: "owner-education"
 kind: "guide"
 priority: 3

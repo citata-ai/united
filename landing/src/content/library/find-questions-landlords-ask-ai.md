@@ -3,10 +3,10 @@ title: "How to Find the Questions Landlords Ask AI and Google — Citata.ai"
 description: "Find the real questions owners ask ChatGPT and Google: your inbox, Search Console regex, People Also Ask, Reddit and Bing grounding queries. Then turn them into pages."
 headline: "How to Find the Questions Landlords Ask AI"
 dek: "Five free sources of real owner questions, and a 4-step way to turn them into pages."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-13"
+updated: "2026-12-13"
 answer: "Start with the questions owners already sent you: emails, calls and lead forms. Then add 4 free sources: Google Search Console with a question-word regex filter, People Also Ask boxes in Google, Reddit threads from landlords, and the grounding queries in Bing Webmaster Tools AI Performance. Group the questions by topic, give each group one page with a direct answer, and test the answer in ChatGPT, Gemini and Perplexity each month."
-visible: false
+visible: true
 cluster: "ai-search"
 kind: "how-to"
 priority: 3

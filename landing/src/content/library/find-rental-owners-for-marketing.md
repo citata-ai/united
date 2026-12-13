@@ -3,10 +3,10 @@ title: "How to Find Rental Owners to Market Property Management To — Citata.ai
 description: "Build a local owner list from county parcel records, absentee owner filters and for-rent-by-owner listings. Steps, a worked filter and the data rules to follow."
 headline: "How to Find Rental Owners to Market To"
 dek: "County parcel files show who owns what and where the tax bill goes."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-13"
+updated: "2026-12-13"
 answer: "The best free source of rental owners is your county assessor or recorder data. It lists each parcel, the owner and the mailing address for the tax bill. An absentee owner list keeps parcels where the mailing address differs from the property address, which often means a rental. Add owners who list homes for rent themselves, clean the list each quarter, and follow Do Not Call, CAN-SPAM and state privacy rules."
-visible: false
+visible: true
 cluster: "pm-marketing"
 kind: "how-to"
 priority: 3
