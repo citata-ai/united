@@ -3,10 +3,10 @@ title: "FAQ Page Template for Property Management Websites — Citata.ai"
 description: "An FAQ page template for property managers: 20 owner questions in 5 groups, a 40–80 word answer pattern, and what FAQ schema does and does not do in 2026."
 headline: "FAQ Page Template for Property Management Websites"
 dek: "Twenty owner questions, one answer pattern, and a plain rule for FAQ schema."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-13"
+updated: "2026-12-13"
 answer: "A property management FAQ page should answer the questions owners ask before they call: fees, vacancy charges, contract and cancel terms, screening, maintenance approval, rent payout and service area. Start each answer with a direct sentence and keep it to about 40–80 words, with real numbers. Put service-specific questions on each service page and keep one main FAQ page for company-wide answers. FAQ schema no longer gives a Google rich result, so write for the reader first."
-visible: false
+visible: true
 cluster: "ai-search"
 kind: "template"
 priority: 3

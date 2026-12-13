@@ -3,10 +3,10 @@ title: "E&O Insurance for Property Managers: Cost and Coverage — Citata.ai"
 description: "Property managers pay a median $83 a month for E&O with $1M limits and a $1,000 deductible (Insureon). What it covers, what it excludes and what moves the price."
 headline: "E&O Insurance for Property Managers: Cost and Coverage"
 dek: "A $1M policy costs about $996 a year. Here is what that money buys and what it does not."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-13"
+updated: "2026-12-13"
 answer: "Errors and omissions (E&O) insurance pays defense costs, settlements and judgments when a client says your professional work was negligent, late, wrong or never done. Insureon reports a median of $83 per month ($996 per year) for property managers, for a policy with $1 million per claim, $1 million total and a $1,000 deductible. E&O does not cover bodily injury, property damage, employee injuries or intentional wrongdoing. It is a claims-made policy, so the policy must be active when the claim comes in."
-visible: false
+visible: true
 cluster: "pm-business"
 kind: "guide"
 priority: 3

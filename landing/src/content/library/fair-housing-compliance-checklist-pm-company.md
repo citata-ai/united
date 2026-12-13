@@ -3,10 +3,10 @@ title: "Fair Housing Compliance Checklist for a PM Company (2026) — Citata.ai"
 description: "A fair housing checklist for property management companies: staff training, ad and screening review, reasonable accommodation steps and the records to keep."
 headline: "Fair Housing Compliance Checklist for Your PM Company"
 dek: "Federal rules from the Fair Housing Act, HUD and the FTC, turned into checklists you can use."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-13"
+updated: "2026-12-13"
 answer: "To comply with fair housing law, a property management company trains every staff member who talks to applicants or residents, reviews each ad and screening rule for words or effects that exclude a protected class, answers reasonable accommodation requests without extra fees, and keeps written records. The Fair Housing Act protects race, color, religion, sex, familial status, national origin and disability. State and local laws often add more classes, so check them too."
-visible: false
+visible: true
 cluster: "pm-business"
 kind: "checklist"
 priority: 3
