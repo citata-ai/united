@@ -3,10 +3,10 @@ title: "Does Schema Markup Help AI Citations? What the Data Says — Citata.ai"
 description: "An Ahrefs test of 1,885 pages found no clear AI citation lift from JSON-LD schema. Here is what that means for a property management site, and what to keep."
 headline: "Does Schema Markup Help AI Citations"
 dek: "Ahrefs added schema to 1,885 pages and saw no clear lift in ChatGPT or AI Mode."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-13"
+updated: "2026-12-13"
 answer: "Not in a way anyone has measured yet. In a May 2026 Ahrefs study, 1,885 pages that added JSON-LD schema got about 2.2% more ChatGPT citations and 2.4% more Google AI Mode citations than 4,000 control pages, and both numbers were too small to tell apart from zero. Keep schema that is true and matches your page, because Google uses it for other features. Do not buy schema as a way to get named by AI."
-visible: false
+visible: true
 cluster: "ai-search"
 kind: "data"
 priority: 3

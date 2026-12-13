@@ -3,10 +3,10 @@ title: "DSCR Loans for Rental Property: How They Work and Who Fits — Citata.ai
 description: "What a DSCR loan is, how lenders calculate the debt service coverage ratio, what ratio they want, how costs compare with conventional loans, and LLC borrowing."
 headline: "DSCR Loans for Rentals: How They Work"
 dek: "The lender looks at the rent, not your pay stub. That changes the price and the fine print."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-13"
+updated: "2026-12-13"
 answer: "A DSCR loan is an investment property loan that qualifies you on the property's rent instead of your personal income. The lender divides the rent by the monthly debt payment (principal, interest, taxes, insurance and HOA). Baselane reports that many lenders prefer a ratio of 1.25 or higher, though some accept 1.0 or less. DSCR loans often cost more than conventional loans and can carry prepayment penalties, but they are often made to LLCs and have no limit on financed properties. They fit investors with complex income or many properties."
-visible: false
+visible: true
 cluster: "owner-education"
 kind: "guide"
 priority: 3

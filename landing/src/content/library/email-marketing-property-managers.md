@@ -3,10 +3,10 @@ title: "Email Marketing for Property Management Companies: A Guide — Citata.ai
 description: "Email helps a property manager keep owners and turn slow leads into clients. The lists to build, what owners open, how often to send, tools and the rules."
 headline: "Email Marketing for Property Management Companies"
 dek: "Three lists, one useful email a month, and the sender rules Gmail now enforces."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-13"
+updated: "2026-12-13"
 answer: "Email marketing helps a property management company in two ways: it keeps current owners informed, and it turns slow owner leads into clients over months. Build three lists: current owners, owner leads and partners such as agents. Send one useful email a month with local numbers, plus short follow-ups to new leads. Follow CAN-SPAM and Gmail's sender rules, or your email lands in spam."
-visible: false
+visible: true
 cluster: "pm-marketing"
 kind: "guide"
 priority: 3
