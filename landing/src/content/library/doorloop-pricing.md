@@ -3,10 +3,10 @@ title: "DoorLoop Pricing: Plans, Unit Counts and Extra Fees — Citata.ai"
 description: "DoorLoop lists starting prices that vary by billing term and units. Check plan features, onboarding, payment fees and conflicting page details before signing."
 headline: "DoorLoop Pricing: Plans and Full Cost"
 dek: "Use the public starting prices as a reference, then request a quote for your exact portfolio."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-13"
+updated: "2026-12-13"
 answer: "DoorLoop's pricing page lists Starter, Pro and Premium with different monthly and annual-billing rates. Your unit count, onboarding and payment fees can change the total. Because parts of the page conflict, get a dated, itemized quote before using any starting price as your budget."
-visible: false
+visible: true
 cluster: "software"
 kind: "data"
 priority: 3
