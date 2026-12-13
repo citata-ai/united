@@ -3,10 +3,10 @@ title: "Facebook and Instagram Ads for Property Managers: What Works — Citata.
 description: "Meta ads can bring owner leads, but in one 2026 study social was 0.8% of owner leads. Audiences, offers, Meta lead forms vs the website, and cost per lead."
 headline: "Facebook and Instagram Ads for Property Managers"
 dek: "Meta ads can reach owners who never search, but measure every lead to the signed door."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-13"
+updated: "2026-12-13"
 answer: "Facebook and Instagram ads can bring owner leads, but they are a small channel for most property managers. In Goodjuju's fall 2026 study of 35 PM companies, social media brought 0.8% of owner form leads from 4.3% of traffic. Meta ads work best with a strong owner offer, such as a free rent estimate, and retargeting of people who already visited your site. Judge them by cost per signed door, not cost per click."
-visible: false
+visible: true
 cluster: "pm-marketing"
 kind: "guide"
 priority: 3

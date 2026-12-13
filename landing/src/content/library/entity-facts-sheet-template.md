@@ -3,10 +3,10 @@ title: "Entity Facts Sheet Template for Property Management Companies — Citata
 description: "A copy-ready facts sheet for a property management company: name, address, phone, service area, door count, fees. Keep it the same on your site and listings."
 headline: "Entity Facts Sheet Template for Property Managers"
 dek: "One page of company facts that your site, listings and profiles all copy from."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-13"
+updated: "2026-12-13"
 answer: "Keep one facts sheet with your legal and public name, address, phone, website, hours, service area, property types, door count, fees, licenses and founding year. Copy every listing and every page from that sheet, word for word. SOCi's 2026 Local Visibility Index found only 68% of business contact data on ChatGPT and Perplexity matched Google Business Profiles, so a single source of truth matters. Check the sheet each quarter and after any change."
-visible: false
+visible: true
 cluster: "ai-search"
 kind: "template"
 priority: 3
