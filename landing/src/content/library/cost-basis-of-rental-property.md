@@ -3,10 +3,10 @@ title: "How to Find the Cost Basis of Your Rental Property (IRS Rules) — Citat
 description: "Find your rental cost basis for depreciation and sale: what goes in at purchase, how improvements change it, converted homes, and the land and building split."
 headline: "How to Find the Cost Basis of Your Rental Property"
 dek: "Basis drives 2 numbers: your yearly depreciation now and your taxable gain when you sell."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-10"
+updated: "2026-12-10"
 answer: "Cost basis starts with the price you paid plus most settlement costs, such as title fees, recording fees, transfer taxes, surveys and owner's title insurance (IRS Publication 551). Improvements add to it, and depreciation and casualty losses reduce it. For a former home you now rent, the basis for depreciation is the lower of your adjusted basis or the fair market value on the day you convert it. Land is not depreciable, so split the total between land and building, by fair market value or by the county's assessed values."
-visible: false
+visible: true
 cluster: "owner-education"
 kind: "how-to"
 priority: 3

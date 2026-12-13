@@ -3,10 +3,10 @@ title: "Content Clusters for a Property Management Website — Citata.ai"
 description: "A content cluster is one pillar page plus linked pages that answer related owner questions. How to pick PM topics, link the pages and size each cluster."
 headline: "How to Plan Content Clusters for a PM Website"
 dek: "One pillar page, 6 to 12 linked answers, and a link plan you can check."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-10"
+updated: "2026-12-10"
 answer: "A content cluster is one pillar page on a broad owner topic plus a group of shorter pages that each answer one related question. The pages link to the pillar and to each other, so Google and AI tools see that your site covers the topic in depth. For a property management site, build clusters around real owner decisions, such as fees, rent-ready costs or local law. Start with 6 to 12 pages per cluster and add pages when owners ask new questions."
-visible: false
+visible: true
 cluster: "pm-marketing"
 kind: "how-to"
 priority: 3

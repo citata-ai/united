@@ -101,3 +101,11 @@ Pages that went to stage and then to prod. Rule: `docs/growth-loop.md` "Publish 
 
 - B038: claim citata.ai in ChatGPT Business Hub. About 15 minutes. Follow `listing-kit.md` "ChatGPT Business Hub": verify by DNS TXT on the `citata.ai` zone in Cloudflare (do not touch MX, SPF, DKIM, DMARC) or by business email, paste the description with prices, then tell the next run "B038 claimed".
 - Still open: B012 (Bing/GSC key), H13 Clutch and G2 prices, H10 pitches.
+
+## Tick 2026-12-10 (B042 llms.txt guide refresh)
+
+- /guides/llms-txt-template-property-management (H07-E6): new ClearLead section (llms.txt on 50% of the 20 most-cited vs 53% of 17 never-cited PM homepages, ClearLead Digital, November 2026, read 2026-12-10) and our 30-day crawler log (0 of 6,044 fetches went to /llms.txt). On stage. Not merged to `main` by this run (no "publish" from Tao). The library publisher (`tools/library/publish.sh`) merges `stage` into `main` at 14:00 and 22:00, so this change rides with the next library batch.
+
+## Asks for Tao (tick 2026-12-10)
+
+- Still open: B038 ChatGPT Business Hub claim, B012 (Bing/GSC key), H13 Clutch and G2 prices, H10 pitches.

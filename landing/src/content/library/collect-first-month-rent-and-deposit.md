@@ -3,10 +3,10 @@ title: "How to Collect First Month's Rent and the Security Deposit — Citata.ai
 description: "Collect move-in funds by a traceable method, wait for the payment to clear before you hand over keys, prorate a mid-month start, and hold the deposit as state law says."
 headline: "Collecting First Month's Rent and the Deposit"
 dek: "When to collect, which payments to accept, how to prorate, and where the deposit goes."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-10"
+updated: "2026-12-10"
 answer: "Collect the security deposit and first month's rent after the lease is signed and before move-in day. Use a traceable method, such as an online payment, a cashier's check or a money order, and wait until the funds clear before you hand over keys. If the tenant moves in mid-month, prorate the first month by the daily rent. Then hold the deposit the way your state requires and give the tenant a written receipt."
-visible: false
+visible: true
 cluster: "landlord-ops"
 kind: "how-to"
 priority: 3

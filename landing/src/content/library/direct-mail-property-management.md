@@ -3,10 +3,10 @@ title: "Direct Mail for Property Management Owner Leads in 2026 — Citata.ai"
 description: "Direct mail can still reach rental owners if you mail a clean owner list, repeat the touch and track every piece. Mail types, costs and a tracking plan."
 headline: "Direct Mail for Property Management Owner Leads"
 dek: "Postcards reach owners who never search, but only a tracked list tells you if they work."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-10"
+updated: "2026-12-10"
 answer: "Direct mail can still bring owner leads, because many small landlords never search for a manager online. It works best when you mail a list of real rental owners, not every door, and mail the same list several times. USPS Every Door Direct Mail retail postage was $0.26 per flat piece on 2026-10-19, so a route test is cheap. Give each mailing its own phone number and web link, or you will not know if it worked."
-visible: false
+visible: true
 cluster: "pm-marketing"
 kind: "guide"
 priority: 3

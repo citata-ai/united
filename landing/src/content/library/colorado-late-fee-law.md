@@ -3,10 +3,10 @@ title: "Colorado Late Fee Law: $50 or 5% Cap, 7-Day Grace Period — Citata.ai"
 description: "Colorado caps a late rent fee at the greater of $50 or 5% of the past-due rent, after 7 days late. The lease must disclose it, and you cannot evict for it."
 headline: "Colorado Late Fee Law for Landlords"
 dek: "C.R.S. 38-12-105 sets a cap, a 7-day wait and 10 banned acts for every Colorado landlord."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-10"
+updated: "2026-12-10"
 answer: "A Colorado landlord may charge a late fee only after rent is at least 7 calendar days late, and only if the rental agreement discloses the fee (C.R.S. 38-12-105). The fee may not exceed the greater of $50 or 5% of the past-due rent payment, in total, for each late payment. A landlord may not evict a tenant or end a tenancy because the tenant did not pay late fees."
-visible: false
+visible: true
 cluster: "state-law"
 kind: "data"
 priority: 3

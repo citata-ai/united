@@ -3,10 +3,10 @@ title: "Denver Rental License and Colorado Eviction Rules for Owners — Citata.
 description: "Every Denver rental of 30 days or more needs a city license and a passing private inspection. Colorado requires cause to evict and bans local rent control."
 headline: "Denver Rental License and Colorado Landlord Rules"
 dek: "A 4-year city license, a private inspection, for-cause eviction, and no local rent caps."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-10"
+updated: "2026-12-10"
 answer: "In Denver, anyone who rents a home for 30 days or more needs a Residential Rental Property License. You get it after a passing inspection by a certified private home inspector, and it lasts 4 years unless the owner changes. Colorado's HB24-1098 lets you evict only for cause, including listed no-fault reasons. Colorado law (C.R.S. 38-12-301) bans Denver from capping rents, but state law allows only one rent increase in 12 months."
-visible: false
+visible: true
 cluster: "local-market"
 kind: "local"
 priority: 3

@@ -3,10 +3,10 @@ title: "Can You Do SEO Yourself as a Property Management Company? — Citata.ai"
 description: "A small property management company can do most of its own SEO in 2 to 4 hours a week. The tasks you can own, the ones that need an expert, and free tools."
 headline: "Can You Do SEO Yourself as a Property Manager?"
 dek: "Google says a small local business can do much of the work. Here is the weekly plan."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-10"
+updated: "2026-12-10"
 answer: "Yes, a small property management company can do most of its own SEO. Google's own guidance says a small local business can probably do much of the work itself. The owner can run the Google Business Profile, reviews, local answer pages and listings in 2 to 4 hours a week. Hire help for site rebuilds, migrations, technical errors and link work you cannot judge."
-visible: false
+visible: true
 cluster: "pm-marketing"
 kind: "how-to"
 priority: 3

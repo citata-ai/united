@@ -331,7 +331,7 @@ status = "running"
 id = "H07-E6"
 hypothesis = "H07"
 start = "2026-12-05"
-actions = ["B039 (2026-12-05): refreshed and published the draft /guides/llms-txt-template-property-management. New section 'What does our own data show?': B024 audit (57 of 144 AI-cited manager sites have llms.txt, mean 2.28 vs 1.53 answers, correlation only) and our crawler log 2026-10-18 to 2026-12-05 (8,174 fetches with HTTP 200; /llms.txt 7: Googlebot 5, GoogleOther 1, ChatGPT-User 1, none after 2026-10-28; /robots.txt 1,405). 2 new FAQ items. Target prompt: pm-llms-txt (0 of 4 on 2026-11-30, no page of ours)."]
+actions = ["B039 (2026-12-05): refreshed and published the draft /guides/llms-txt-template-property-management. New section 'What does our own data show?': B024 audit (57 of 144 AI-cited manager sites have llms.txt, mean 2.28 vs 1.53 answers, correlation only) and our crawler log 2026-10-18 to 2026-12-05 (8,174 fetches with HTTP 200; /llms.txt 7: Googlebot 5, GoogleOther 1, ChatGPT-User 1, none after 2026-10-28; /robots.txt 1,405). 2 new FAQ items. Target prompt: pm-llms-txt (0 of 4 on 2026-11-30, no page of ours).", "B042 (2026-12-10): refresh. New section 'What does the ClearLead 70-market study say about llms.txt?' (ClearLead Digital, November 2026, read 2026-12-10: llms.txt on 50% of the 20 most-cited vs 53% of 17 never-cited homepages; median text 1,186 vs 426 words; any schema 90% vs 65%). Crawler log 2026-11-10 to 2026-12-10: 6,044 HTTP 200 fetches, /llms.txt 0, /robots.txt 767; last /llms.txt fetch still 2026-10-28. 1 new FAQ, answer and fetch FAQ updated. Target prompt: pm-llms-txt (0 of 4 on 2026-12-07)."]
 urls = ["https://citata.ai/guides/llms-txt-template-property-management"]
 status = "running"
 

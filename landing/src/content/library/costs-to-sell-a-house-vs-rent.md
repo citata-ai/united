@@ -3,10 +3,10 @@ title: "Cost to Sell a House vs Cost to Rent It Out: Side by Side — Citata.ai"
 description: "Compare the cost to sell your house with the cost to rent it out: seller closing costs, make-ready costs, first-year rental costs, and one table with both."
 headline: "Cost to Sell a House vs Cost to Rent It"
 dek: "Selling costs are paid once, at closing. Rental costs arrive every month, and so does rent."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-10"
+updated: "2026-12-10"
 answer: "Selling a house costs you agent commission, transfer taxes where your state charges them, title and escrow fees, repairs and any seller credits, plus tax on the gain if no exclusion applies. Renting it out costs make-ready work, a leasing fee, a landlord policy and the yearly running costs: management, maintenance, vacancy and taxes. For example, Washington's state excise tax on a sale is 1.1% of the price up to $551,000 from 2027-01-01, and the average leasing fee in a 2026 survey was 70.6% of one month's rent. Put both paths in one table before you decide."
-visible: false
+visible: true
 cluster: "owner-education"
 kind: "data"
 priority: 3
