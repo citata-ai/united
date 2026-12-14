@@ -96,9 +96,9 @@ python3 tools/ai-visibility/search_console.py
 python3 tools/ai-visibility/search_console.py --inspect https://citata.ai/guides/property-management-fees-chicago
 ```
 
-The reader uses the existing local `gcloud` login for `grow@citata.ai`. It obtains
-a short-lived token for `gsc-sitemap@citata-ai-ops.iam.gserviceaccount.com` with
-the `webmasters.readonly` scope. No service-account key file is created. This
+The reader uses the existing local `gcloud` login for `grow@citata.ai`. Read
+commands obtain a short-lived token for `gsc-sitemap@citata-ai-ops.iam.gserviceaccount.com`
+with the `webmasters.readonly` scope. No service-account key file is created. This
 service account already has Full access to `sc-domain:citata.ai` for the CI
 sitemap step. Its IAM policy also lets `grow@citata.ai` use
 `roles/iam.serviceAccountTokenCreator`; the existing GitHub access stays in place.
@@ -109,3 +109,31 @@ final web-search data. Search Console dates follow Pacific Time. `--end` sets
 the last date, inclusive. URL inspection reads Google's stored index state; it
 does not run a live test or request indexing. A page with no impressions is not
 necessarily absent from the index. Inspect its URL to check.
+
+To notify Google about the current live sitemap from the command line:
+
+```sh
+python3 tools/ai-visibility/search_console.py --submit-sitemap
+```
+
+This explicit write command requests the `webmasters` scope and submits only
+`https://citata.ai/sitemap.xml`. The deploy workflow already submits that sitemap
+after a production deploy with changed pages. Submission does not force crawling
+or indexing. Do not send repeated requests to try to speed up the queue.
+
+For a few individual pages, a Search Console Full user can use URL Inspection
+in the web UI and select **Request indexing**. The URL Inspection API only reads
+the stored index state; it has no request-indexing operation. Google's Indexing
+API is limited to JobPosting and BroadcastEvent pages and does not apply to
+these articles. Sources: [recrawl requests](https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl),
+[sitemap submission API](https://developers.google.com/webmaster-tools/v1/sitemaps/submit),
+[Indexing API scope](https://developers.google.com/search/apis/indexing-api/v3/using-api).
+
+## Library discovery
+
+The library route renders topic navigation as plain HTML. It links the previous
+and next published article in the same cluster, plus the latest one. Drafts and
+self-links are excluded. This gives each article links from topic peers as the
+library grows. It helps readers and crawlers find pages; it does not guarantee
+that Google will index them. `landing/library-navigation.test.ts` checks that
+published topic peers stay connected and drafts do not leak into navigation.
