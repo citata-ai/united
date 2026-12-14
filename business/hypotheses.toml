@@ -336,6 +336,14 @@ urls = ["https://citata.ai/guides/llms-txt-template-property-management"]
 status = "running"
 
 [[experiment]]
+id = "H07-E7"
+hypothesis = "H07"
+start = "2026-12-14"
+actions = ["B044 (2026-12-14): library duplicate check. TF-IDF cosine plus headline overlap over all 1,105 library files (388 live, 717 drafts). Found 10 drafts that ask the same question as another page: 9 duplicate a live page (what-is-a-1031-exchange-rental-owners, what-is-a-1099-for-landlords-and-property-managers, gbp-categories-property-management, what-is-a-hap-contract-section-8, preventive-maintenance-checklist-rental, what-is-landlord-insurance, owner-review-request-templates, referral-fees-property-management-rules, manage-a-rental-remotely) and require-renters-insurance duplicates the draft renters-insurance-requirement. Deleted the 10 drafts before the publisher made them live; content-plan topics set to status dropped with duplicate_of. No 301 needed: none was ever live. The how-many-reviews pair from the scout note no longer exists (one file left). New test in landing/library.test.ts fails when two library files share a headline (same words, any order)."]
+urls = []
+status = "running"
+
+[[experiment]]
 id = "H12-E1"
 hypothesis = "H12"
 start = "2026-12-07"

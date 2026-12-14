@@ -1727,7 +1727,8 @@ subquestions = ["Which tasks need a local person?", "How do I do showings remote
 inspired_by = "https://www.turbotenant.com/property-management/how-to-manage-rental-property-remotely/"
 demand = "TurboTenant publishes a post on this question (/property-management/how-to-manage-rental-property-remotely/); same topic appears in other landlord-software blogs"
 priority = 3
-status = "planned"
+status = "dropped"
+duplicate_of = "long-distance-landlord-guide" # tick 2026-12-14, B044: same question as another page
 
 [[topic]]
 slug = "first-time-landlord-setup"

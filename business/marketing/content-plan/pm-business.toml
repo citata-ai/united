@@ -1079,7 +1079,8 @@ subquestions = ["Can I pay an unlicensed person for a referral?", "How do agent-
 inspired_by = ""
 demand = "Referral and partner programs show up in DoorGrow and Buildium growth content; license rules vary by state"
 priority = 4
-status = "planned"
+status = "dropped"
+duplicate_of = "referral-fee-rules-property-management" # tick 2026-12-14, B044: same question as a live page
 
 [[topic]]
 slug = "property-management-business-plan"

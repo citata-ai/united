@@ -109,3 +109,12 @@ Pages that went to stage and then to prod. Rule: `docs/growth-loop.md` "Publish 
 ## Asks for Tao (tick 2026-12-10)
 
 - Still open: B038 ChatGPT Business Hub claim, B012 (Bing/GSC key), H13 Clutch and G2 prices, H10 pitches.
+
+## Tick 2026-12-14 (B044 library duplicate check)
+
+- No new URL. 10 duplicate drafts deleted from `landing/src/content/library/` before the publisher made them live; `landing/library.test.ts` now blocks two files with the same headline. On stage. The library publisher (`tools/library/publish.sh`) merges `stage` into `main` at 14:00 and 22:00, so this rides with the next batch.
+
+## Asks for Tao (tick 2026-12-14)
+
+- B012: Bing Webmaster API key (or a login for the agent) to audit and submit sitemap URLs in Bing. GSC read access already works.
+- Still open: B038 ChatGPT Business Hub claim, H13 Clutch and G2 prices, H10 pitches.

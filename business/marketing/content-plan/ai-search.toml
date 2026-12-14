@@ -431,7 +431,8 @@ subquestions = ["What is the right primary category?", "Which secondary categori
 inspired_by = "https://www.clearleaddigital.com/blog/seo-google-my-business"
 demand = "ClearLead GBP guide; Goodjuju local SEO checklist"
 priority = 4
-status = "planned"
+status = "dropped"
+duplicate_of = "google-business-profile-categories-property-management" # tick 2026-12-14, B044: same question as a live page
 
 [[topic]]
 slug = "reviews-ai-recommendations-property-management"
@@ -455,7 +456,8 @@ subquestions = ["When is the best time to ask?", "What should the email and text
 inspired_by = "https://gogoodjuju.com/property-management-reputation-management-and-reviews/"
 demand = "Goodjuju reputation pages; playbook move 7 (honest review requests)"
 priority = 3
-status = "planned"
+status = "dropped"
+duplicate_of = "review-request-templates-property-management" # tick 2026-12-14, B044: same question as a live page
 
 [[topic]]
 slug = "negative-reviews-ai-answers"
