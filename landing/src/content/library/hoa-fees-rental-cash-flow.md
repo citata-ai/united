@@ -3,10 +3,10 @@ title: "How HOA Fees and Special Assessments Change Rental Cash Flow — Citata.
 description: "How HOA dues and special assessments affect rental returns: what dues cover, how assessments work, how to read the reserve study, and the IRS tax treatment."
 headline: "How HOA Fees and Special Assessments Change Rental Cash Flow"
 dek: "The monthly dues are on the listing. The special assessment is in the board minutes."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-14"
+updated: "2026-12-14"
 answer: "HOA dues are a fixed monthly cost that comes off rent before you see any cash flow, and they tend to rise over time. A special assessment is a one-time or short-term charge for a large project or a reserve shortfall, and it can wipe out years of cash flow. Read the budget, the reserve study and recent board minutes before you buy. On a rental, IRS Publication 527 says you can deduct dues for maintenance of common elements, but not special assessments for improvements, which you may recover through depreciation."
-visible: false
+visible: true
 cluster: "owner-education"
 kind: "how-to"
 priority: 3

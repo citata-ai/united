@@ -3,10 +3,10 @@ title: "Full-Service Management vs Leasing-Only: Costs and Duties — Citata.ai"
 description: "Full-service management vs a leasing-only (tenant placement) service: what each includes, 2026 average fees, who does the work after move-in, and who fits."
 headline: "Full-Service Management vs Leasing-Only: Which Do You Need?"
 dek: "Leasing-only buys you a tenant. Full service buys you time for every month after that."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-14"
+updated: "2026-12-14"
 answer: "A leasing-only service, also called tenant placement, markets the home, screens applicants, signs the lease and hands the tenant to you. Full-service management does that and then runs the rental every month: rent, repairs, notices, inspections and renewals. In iPropertyManagement's 2026 survey, leasing-only cost an average of 81.8% of one month's rent, while full service averaged 8.49% of monthly rent plus a leasing fee averaging 70.6%. Leasing-only fits owners who live nearby and have time. Full service fits owners who are far away, busy or new to landlord law."
-visible: false
+visible: true
 cluster: "owner-education"
 kind: "comparison"
 priority: 3

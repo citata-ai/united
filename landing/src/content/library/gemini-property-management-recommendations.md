@@ -3,10 +3,10 @@ title: "How Google Gemini Recommends Property Management Companies — Citata.ai
 description: "Gemini picks property managers from Google Search, Google Maps place data and company sites. What it cites, how it differs from AI Overviews, how to test it."
 headline: "How Google Gemini Recommends Property Managers"
 dek: "In our 50-city test, Gemini linked a manager's own site in 48 of 50 answers."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-14"
+updated: "2026-12-14"
 answer: "Gemini builds its list of property managers from Google Search results, Google Maps place data and the pages it reads, such as company sites, Reddit threads and directories. In our 50-city test, Gemini linked a property manager's own site in 48 of 50 answers, more than ChatGPT or Claude. To be in Gemini's list, keep your Google Business Profile complete, put clear city and service pages on your site, and earn real reviews."
-visible: false
+visible: true
 cluster: "ai-search"
 kind: "how-to"
 priority: 3

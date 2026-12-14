@@ -3,10 +3,10 @@ title: "How to Verify a Google Business Profile for a PM Company — Citata.ai"
 description: "Google picks the verification method: phone, email, video recording, live video or mail. What a property manager must show on video, fixes, and virtual offices."
 headline: "How to Verify a Google Business Profile for a PM Company"
 dek: "Google picks the method. Plan the video before you press record."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-14"
+updated: "2026-12-14"
 answer: "Google picks the verification methods for your Business Profile, and you cannot change them. Options can include phone or text, email, a video recording, a live video call or a postcard. For a video, record at least 30 seconds, live and unedited, showing your location, your signage or tools, and proof that you manage the business. A virtual office or a rented mailbox is not eligible, and review takes up to 5 business days."
-visible: false
+visible: true
 cluster: "pm-marketing"
 kind: "how-to"
 priority: 3
