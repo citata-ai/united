@@ -519,3 +519,11 @@ kind = "site"
 title = "llms.txt guide refresh with ClearLead 70-market data and our 30-day crawler log (B042, H07)"
 ref = "landing/src/content/library/llms-txt-template-property-management.md"
 result = "On stage. ClearLead (November 2026): llms.txt on 50% of most-cited vs 53% of never-cited PM homepages. Our log 2026-11-10 to 2026-12-10: 0 of 6,044 crawler fetches went to /llms.txt; robots.txt 767."
+
+[[entry]]
+date = "2026-12-14"
+side = "internal"
+kind = "site"
+title = "Library duplicate check: 10 duplicate drafts removed, headline-duplicate test (B044, H07)"
+ref = "landing/library.test.ts"
+result = "On stage. 1,105 library files checked; 10 drafts asked the same question as another page (9 as a live page). Deleted before publish, topics marked dropped with duplicate_of. Library now 1,095 files: 388 live, 707 drafts."
