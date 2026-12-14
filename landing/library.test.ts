@@ -61,3 +61,33 @@ describe.skipIf(files.length === 0)("library articles", () => {
     expect(body, "no H1 in body: the layout prints the headline").not.toMatch(/^# /m);
   });
 });
+
+// Two articles with the same headline answer the same question: Google "scaled content abuse"
+// risk (docs/growth-loop.md). Merge them, keep the live one. Tick 2026-12-14, B044.
+describe.skipIf(files.length === 0)("library headlines", () => {
+  it("no two articles share a headline", () => {
+    const norm = (h: string) =>
+      [
+        ...new Set(
+          h
+            .toLowerCase()
+            .split(/[^a-z0-9]+/)
+            .filter(
+              (w) => w && !["a", "an", "the", "of", "to", "and", "for", "in", "your"].includes(w),
+            ),
+        ),
+      ]
+        .sort()
+        .join(" ");
+    const seen = new Map<string, string>();
+    const dupes: string[] = [];
+    for (const f of files) {
+      const fm = readFileSync(join(lib, f), "utf8").split(/^---$/m)[1] ?? "";
+      const key = norm(String((parse(fm) as { headline?: string }).headline ?? ""));
+      const other = seen.get(key);
+      if (other) dupes.push(`${other} = ${f}`);
+      else seen.set(key, f);
+    }
+    expect(dupes).toEqual([]);
+  });
+});

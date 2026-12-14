@@ -1320,7 +1320,8 @@ subquestions = ["What does renters insurance cover?", "How does it protect the o
 inspired_by = "https://www.baselane.com/resources/what-is-renters-insurance-and-why-do-you-need-it"
 demand = "Baselane what-is-renters-insurance-and-why-do-you-need-it"
 priority = 5
-status = "planned"
+status = "dropped"
+duplicate_of = "renters-insurance-requirement" # tick 2026-12-14, B044: same question as another page
 
 [[topic]]
 slug = "loss-of-rent-insurance"

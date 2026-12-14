@@ -264,7 +264,8 @@ subquestions = ["What are the 45-day and 180-day rules?", "What is a like-kind p
 inspired_by = "https://www.buildium.com/dictionary/1031-exchange/"
 demand = "Buildium dictionary term; Investopedia term page"
 priority = 4
-status = "planned"
+status = "dropped"
+duplicate_of = "1031-exchange-basics-rental-owners" # tick 2026-12-14, B044: same question as a live page
 
 [[topic]]
 slug = "what-is-a-1099-for-landlords-and-property-managers"
@@ -276,7 +277,8 @@ subquestions = ["Does a property manager send owners a 1099-MISC?", "When must 1
 inspired_by = "https://www.buildium.com/dictionary/1099/"
 demand = "Buildium dictionary term; seasonal question each January"
 priority = 4
-status = "planned"
+status = "dropped"
+duplicate_of = "1099-forms-for-property-managers" # tick 2026-12-14, B044: same question as a live page
 
 [[topic]]
 slug = "what-is-an-owner-reserve-property-management"
@@ -348,7 +350,8 @@ subquestions = ["Is homeowners insurance enough for a rental?", "What is dwellin
 inspired_by = "https://www.buildium.com/dictionary/landlord-insurance/"
 demand = "Buildium dictionary terms 'Landlord Insurance', 'Renters Insurance', 'Dwelling Fire Insurance'"
 priority = 5
-status = "planned"
+status = "dropped"
+duplicate_of = "what-does-landlord-insurance-cover" # tick 2026-12-14, B044: same question as a live page
 
 [[topic]]
 slug = "what-is-rent-guarantee-insurance"
@@ -432,7 +435,8 @@ subquestions = ["Who signs the HAP contract?", "When does the housing authority 
 inspired_by = ""
 demand = "Section 8 owners ask it; links to our section-8 cluster"
 priority = 5
-status = "planned"
+status = "dropped"
+duplicate_of = "section-8-hap-contract-explained" # tick 2026-12-14, B044: same question as a live page
 
 [[topic]]
 slug = "what-is-lease-renewal-rate"
@@ -792,7 +796,8 @@ subquestions = ["Which HVAC, roof and plumbing checks go in each season?", "How 
 inspired_by = "https://ipropertymanagement.com/templates/smoke-carbon-monoxide-detector-addendum"
 demand = "Seasonal maintenance checklists are common landlord content"
 priority = 3
-status = "planned"
+status = "dropped"
+duplicate_of = "preventive-maintenance-schedule-for-rentals" # tick 2026-12-14, B044: same question as a live page
 
 [[topic]]
 slug = "property-management-proposal-template"
