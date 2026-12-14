@@ -3,10 +3,10 @@ title: "How AI Assistants Decide Which Property Manager Sites to Cite — Citata
 description: "AI assistants cite pages that their search step finds and that answer with clear facts. Brand mentions on other sites matter more than rank. Data inside."
 headline: "How AI Assistants Decide Which Sites to Cite"
 dek: "Only 38% of Google AI Overview citations rank in the top 10 for the same query."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-14"
+updated: "2026-12-14"
 answer: "An AI assistant first runs one or more web searches, then reads the pages it finds and cites the ones that answer the question with clear, specific facts. Rank on the first query matters less than it did: Ahrefs found that only 38% of Google AI Overview citations rank in the top 10 for that query. Mentions of your brand on other sites correlate with AI visibility more than backlinks do. The answer changes from run to run, so measure your share over many runs."
-visible: false
+visible: true
 cluster: "ai-search"
 kind: "guide"
 priority: 3
