@@ -33,7 +33,7 @@ Scripts do the daily work. An agent only checks the result once a night.
 | `tools/library/publish.sh` | 06:00, 14:00, 22:00 (launchd) | Makes the next drafts visible, with or without a cover, tests, builds, pushes `stage`, waits for the deploy, checks 200, merges `stage` into `main`, waits, checks 200. Logs to `business/marketing/content-plan/publish-log.tsv`. |
 | Night check (T3 scheduled agent) | 04:00 | Reads the logs, looks at each new cover, removes bad ones, fixes a failed run, checks review notes for the next drafts. |
 
-- Speed: `tools/library/schedule.toml`. From 2026-10-20: 4 a day for 7 days, 8 a day for 21 days, then 16 a day. Change the file to change the speed.
+- Speed: `tools/library/schedule.toml`. From 2026-10-20: 4 a day for 7 days, 8 a day for 21 days, 16 a day to 2026-12-13, then 4 a day (Tao, 2026-12-14: Google indexes 0 of the Nov-Dec articles). Change the file to change the speed.
 - Both jobs run in the standalone clone `/Users/admin/.citata-library-publisher` on branch `stage`. A lock (`/tmp/citata-library.lock`) keeps them apart. Since 2026-11-24, this clone has its own Git object store. Missing objects in the shared development repo cannot block its pulls.
 - A replacement clone must fetch both `stage` and `main` and have a local `main` that tracks `origin/main`. The publisher checks out `main` after the stage deploy; a clone with only `stage` stops there.
 - Logs: `~/Library/Logs/citata-library/{covers,publish}.log`.
