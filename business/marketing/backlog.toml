@@ -432,7 +432,7 @@ kind = "fix"
 title = "Library thin-page check: merge near-duplicate pages (how-many-reviews x2, referral-fee rules x2, review-request templates x2) and list pages with 0 AI bot fetches in 60 days"
 demand = "ClearLead removed all 30 /ai-answers Q&A pages between 2026-11-12 and 2026-12-10; they now 301 to one FAQ page. Our /library has about 290 short pages. Pairs that answer the same question: how-many-reviews-property-manager-needs / how-many-reviews-property-management-needs; referral-fee-rules-property-management / referral-fees-property-management-rules; owner-review-request-templates / review-request-templates-property-management. Google 'scaled content abuse' rule in docs/growth-loop.md."
 score = 7
-status = "idea"
+status = "building"
 note = "Scout 2026-12-10. Merge into the stronger page, 301 the other in landing/worker.js, update links and sitemap, ping IndexNow. Do not delete pages that AI bots fetch; list them with counts in the tick log."
 
 [[item]]
