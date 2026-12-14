@@ -3,10 +3,10 @@ title: "Fixed-Term vs Month-to-Month Lease: Which to Offer — Citata.ai"
 description: "A 12-month lease gives steady rent and fewer turnovers. Month-to-month gives flexibility but ends on short notice. Compare notice rules, rent and risk by state."
 headline: "Fixed-Term vs Month-to-Month Lease"
 dek: "Steady income or flexibility: compare notice periods, rent premiums and turnover risk."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-14"
+updated: "2026-12-14"
 answer: "Offer a 12-month fixed-term lease when you want steady income and fewer turnovers. Offer month-to-month when you plan to sell, renovate or move in soon, or when a good tenant needs flexibility. A month-to-month tenancy can end with short notice, often 30 days, but state law sets the exact period. Some states, such as California, limit how you end any tenancy after the first year."
-visible: false
+visible: true
 cluster: "landlord-ops"
 kind: "comparison"
 priority: 3

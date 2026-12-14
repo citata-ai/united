@@ -3,10 +3,10 @@ title: "Foursquare Listing for Property Managers: Is It Worth It? — Citata.ai"
 description: "Claim your Foursquare place: it is quick and keeps your facts the same. But studies on how much ChatGPT uses Foursquare conflict, and our test saw 0 citations."
 headline: "Foursquare Listing for Property Managers: Worth It?"
 dek: "Claims say 60–70% of ChatGPT local results come from Foursquare. Our 150 answers cited it 0 times."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-14"
+updated: "2026-12-14"
 answer: "Yes, claim your Foursquare place, but put it after Google Business Profile, Yelp, Expertise.com and iPropertyManagement. A claim is a short job, and it keeps your name, address and phone the same in one more data feed. The often-quoted claim that 60–70% of ChatGPT local results come from Foursquare has no named study behind it. In our own test of 150 AI answers about property managers, no answer cited foursquare.com."
-visible: false
+visible: true
 cluster: "ai-search"
 kind: "how-to"
 priority: 3
