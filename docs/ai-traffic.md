@@ -71,9 +71,20 @@ The script needs `AHREFS_API_KEY` at runtime. The Web Analytics project ID is
 numeric; the script key in the page is not that ID. A workspace owner or admin
 creates API keys at <https://app.ahrefs.com/account/api-keys>. The `stats` endpoint
 does not consume API units, per the [API reference](https://docs.ahrefs.com/en/api/reference/web-analytics/get-stats).
-Account access still applies. As of 2026-12-14, the reader is ready, but no Ahrefs
-key or numeric project ID has been supplied or verified. Do not report estimates
-from Site Explorer as measured Web Analytics visits.
+Account access still applies. On 2026-12-14 the workspace's Free plan offered
+only a public-endpoint API key. That key is stored in
+[Executor's Ahrefs app](https://executor.warmdevs.com/org/executor/apps/app_02fe1e06-e4bc-4357-8e3b-e56b404e416c?view=accounts)
+as `Citata · Free public API`. Use Executor for its supported calls; do not copy
+the saved key into local files or Infisical. The public domain-rating call
+passed, but `/v3/web-analytics/stats` returned `Unauthorized`. The local stats
+reader therefore still needs an account with Web Analytics API access.
+
+The signed-in Arc dashboard can read Web Analytics. Citata project IDs
+`10551207` and `10551199` both showed the same totals on 2026-12-14. Their
+displayed scope is `*.citata.ai/*`, including subdomains; do not call these
+production-only totals without a hostname filter. Do not add the two copies
+together. Do not report estimates from Site Explorer as measured Web Analytics
+visits.
 
 ## Google Search Console
 
