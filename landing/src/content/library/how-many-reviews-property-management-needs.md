@@ -1,11 +1,11 @@
 ---
 title: "How Many Reviews a Property Management Company Needs — Citata.ai"
-description: "Aim for at least 20 Google reviews and a steady flow of new ones: 47% of consumers skip a business with fewer than 20. How to benchmark rivals and set a pace."
+description: "Use consumer survey data and local rivals to set a Google review target. No published review count guarantees a Google rank or an AI recommendation."
 headline: "How Many Google Reviews a Property Manager Needs"
-dek: "Twenty reviews is the floor for trust. Recent reviews and your local rivals set the real target."
+dek: "Use survey data as a guide. Recent reviews and local rivals help set your target."
 published: "2026-10-19"
 updated: "2026-10-19"
-answer: "A property management company needs at least 20 Google reviews to pass the first trust check: 47% of US consumers will not use a business with fewer than 20, per BrightLocal's 2026 survey. Recency matters as much as count, because 74% only care about reviews from the last 3 months. To compete in the Map Pack, match the review count of the top 3 local managers and add new reviews every month."
+answer: "There is no fixed review count that every property manager needs: 47% of US consumers will not use a business with fewer than 20, per BrightLocal's 2026 survey. Recency matters as much as count, because 74% only care about reviews from the last 3 months. To compete in the Map Pack, match the review count of the top 3 local managers and add new reviews every month."
 visible: false
 cluster: "pm-marketing"
 kind: "data"
@@ -13,16 +13,18 @@ priority: 3
 inspired_by: "https://www.propertymanagerwebsites.com/blog/why-a-steady-stream-of-reviews-beats-a-perfect-star-rating-in-googles-local-rankings"
 faq:
   - q: "How many Google reviews does a property management company need?"
-    a: "At least 20 to pass the first trust check, since 47% of consumers skip a business with fewer than 20 (BrightLocal, 2026). To compete locally, aim for the review count of the top 3 managers in your Map Pack."
+    a: "Use 20 as a planning benchmark, since 47% of consumers skip a business with fewer than 20 (BrightLocal, 2026). To compete locally, aim for the review count of the top 3 managers in your Map Pack."
   - q: "Do more reviews beat a higher star rating?"
     a: "Both count. Google says more reviews and positive ratings can help local ranking, and BrightLocal found 31% of consumers only use businesses with 4.5 stars or more."
   - q: "How recent should property management reviews be?"
     a: "Recent. In BrightLocal's 2026 survey, 74% of consumers only care about reviews from the last 3 months, and 44% value a review posted within the last month."
   - q: "Can a property manager pay for reviews or offer a gift for them?"
-    a: "Not for reviews of a set sentiment. The FTC rule at 16 CFR 465.4 bans incentives conditioned on positive or negative reviews, and 465.2 bans fake reviews."
+    a: "Not on Google: its policy bans payment, discounts or free services for any review. The FTC rule at 16 CFR 465.4 bans incentives conditioned on positive or negative reviews, and 465.2 bans fake reviews."
   - q: "Should a property manager reply to every review?"
     a: "Yes. In BrightLocal's 2026 survey, 37% of consumers said they care that the owner replied to a review, and slow or generic replies look like a red flag."
 sources:
+  - label: "Google Maps: Prohibited and restricted content"
+    url: "https://support.google.com/contributionpolicy/answer/7400114"
   - label: "BrightLocal: Local Consumer Review Survey 2026 (2026-02-11)"
     url: "https://www.brightlocal.com/research/local-consumer-review-survey/"
   - label: "Google Business Profile Help: Tips to improve your local ranking on Google"
@@ -35,7 +37,11 @@ sources:
     url: "https://citata.ai/case-studies/fridman-properties"
 ---
 
-BrightLocal asked 1,002 US adults about online reviews for its 2026 survey. 47% said they will not use a business with fewer than 20 reviews. Only 9% will use one with 5 or fewer (BrightLocal, 2026). For a property manager, that sets a clear floor. Below 20 reviews, about half of the people who find you leave before they call.
+BrightLocal asked 1,002 US adults about online reviews for its 2026 survey. 47% said they will not use a business with fewer than 20 reviews. Only 9% will use one with 5 or fewer (BrightLocal, 2026). This survey covers local businesses, not property management alone. It does not measure how many property owners leave before they call.
+
+## Does AI need a fixed review count?
+
+No published review count guarantees an AI recommendation. Google says more reviews and positive ratings can help local ranking, but gives no threshold. Compare the managers that AI names in your city. Record their review counts on Google and the other sites each answer cites. Treat that as a planning benchmark, not a promise.
 
 ## What the 2026 data says
 
@@ -59,7 +65,7 @@ Count and rating work together, and neither wins alone. Google says local result
 
 For owners who compare managers, the rating sets the bar. 31% will only use a business with 4.5 stars or more (BrightLocal, 2026). A 4.9 with 8 reviews fails the 20-review test. A 4.2 with 300 reviews fails the 4.5-star test.
 
-Property managers have a special problem. Tenants review you too, and tenant reviews are often about denied applications, deposits and repairs. Do not try to hide them. Reply to each one with facts and care. Then ask your happy owners and tenants for reviews every month, so the full picture shows.
+Property managers have a special problem. Tenants review you too, and tenant reviews are often about denied applications, deposits and repairs. Do not try to hide them. Reply to each one with facts and care. Ask owners and tenants at the same service milestones, whatever their view of your work. Google bans requests that select only positive reviews.
 
 ## How does review recency matter?
 
@@ -106,11 +112,11 @@ These targets are our planning rule, not study results.
 
 ## How do I ask for reviews the right way?
 
-Ask every client at a good moment, and never pay for a positive review. The FTC published its rule on consumer reviews in August 2024. It bans fake reviews (16 CFR 465.2) and bans incentives conditioned on a review that expresses a set sentiment, positive or negative (16 CFR 465.4). It also bans unfounded legal threats or intimidation to stop or remove a review (16 CFR 465.7).
+Ask every client at the same service milestones. Google bans incentives for any review and requests that select only positive reviews. The FTC published its rule on consumer reviews in August 2024. It bans fake reviews (16 CFR 465.2) and bans incentives conditioned on a review that expresses a set sentiment, positive or negative (16 CFR 465.4). It also bans unfounded legal threats or intimidation to stop or remove a review (16 CFR 465.7).
 
 A safe routine:
 
-- **Ask at a win.** A lease signed, a repair done the same day, a strong year-end statement.
+- **Use set milestones.** A lease signed, a repair closed, or a year-end statement sent, whatever the client thinks of your work.
 - **Send the direct link** to your Google review form by text or email.
 - **Ask everyone,** not only the people you expect to be happy.
 - **Reply to every review** within 2 business days, good or bad.

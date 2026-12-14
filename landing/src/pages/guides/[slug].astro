@@ -3,16 +3,36 @@
 import type { GetStaticPaths } from "astro";
 import { getCollection, render } from "astro:content";
 import Guide from "../../layouts/Guide.astro";
+import { relatedLibraryArticles } from "../../data/library-navigation.ts";
 
 export const getStaticPaths = (async () => {
   const entries = await getCollection("library", (e) => e.data.visible);
-  return entries.map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
+  return entries.map((entry) => ({
+    params: { slug: entry.id },
+    props: { entry, related: relatedLibraryArticles(entries, entry.id) },
+  }));
 }) satisfies GetStaticPaths;
 
-const { entry } = Astro.props;
+const { entry, related } = Astro.props;
 const { Content, headings } = await render(entry);
 ---
 
 <Guide frontmatter={entry.data} url={`/guides/${entry.id}`} headings={headings} about={entry.data.about}>
   <Content />
+  {
+    related.length > 0 && (
+      <nav slot="related" aria-labelledby="related-guides-h" class="mt-12 border-t border-rule pt-8">
+        <h2 id="related-guides-h" class="text-[26px] leading-tight">More on this topic</h2>
+        <ul class="mt-5 grid gap-4 sm:grid-cols-3">
+          {related.map((article) => (
+            <li>
+              <a href={`/guides/${article.id}`} class="link block text-[18px]">
+                {article.data.headline}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+    )
+  }
 </Guide>
