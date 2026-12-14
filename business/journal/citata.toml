@@ -519,3 +519,11 @@ kind = "site"
 title = "llms.txt guide refresh with ClearLead 70-market data and our 30-day crawler log (B042, H07)"
 ref = "landing/src/content/library/llms-txt-template-property-management.md"
 result = "On stage. ClearLead (November 2026): llms.txt on 50% of most-cited vs 53% of never-cited PM homepages. Our log 2026-11-10 to 2026-12-10: 0 of 6,044 crawler fetches went to /llms.txt; robots.txt 767."
+
+[[entry]]
+date = "2026-12-14"
+side = "internal"
+kind = "measure"
+title = "Weekly AI visibility run, 30 prompts (ChatGPT and Claude only: Gemini 403 on CLIProxy)"
+ref = "business/marketing/ai-visibility/2026-12-14/report.md"
+result = "Brand right 8 of 8 (2nd week). Non-brand: ChatGPT 2 of 54 (was 3 of 55), Claude 0 of 56 but cites us in 5. Landlord data 0 of 39. 1,883 AI bot fetches (Anthropic 3, was 717), 4 AI referrals in 7 days."
