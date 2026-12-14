@@ -112,7 +112,7 @@ title = "Check Bing index for every sitemap URL; submit missing ones in Bing Web
 demand = "ChatGPT search and Copilot read the Bing index."
 score = 7
 status = "idea"
-note = "Blocked 2026-10-28: no Bing Webmaster API key or GSC read access for agents (Infisical `citata` has none). Ask for Tao in 2026-W43 report; ticks skip B012 until the key exists."
+note = "Partial unblock 2026-12-14: local GSC read access works through tools/ai-visibility/search_console.py and the existing gsc-sitemap service account. No key file is needed. Bing Webmaster API access and the full sitemap index audit remain open. See docs/ai-traffic.md."
 
 [[item]]
 id = "B013"

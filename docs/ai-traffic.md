@@ -59,3 +59,42 @@ A bot that reads a page again and again is a sign that AI uses the page as a sou
 ## Ahrefs Web Analytics
 
 Script in `landing/src/layouts/Base.astro`, key `ZBFZfEWCf4yVC1R7LkUI3w`, project "Citata" in the Ahrefs workspace. No cookies. It has an AI channel out of the box. The `ahrefs-site-verification` meta tag in the same file proves we own the site; it opens Site Audit for free.
+
+Read actual visits, visitors and pageviews through the Web Analytics API:
+
+```sh
+SPARK_INFISICAL_PROJECT_ID=62010fdb-0173-4156-b434-6f5dd884f359 \
+  spark run -- python3 tools/ai-visibility/ahrefs_traffic.py --project-id <numeric-project-id>
+```
+
+The script needs `AHREFS_API_KEY` at runtime. The Web Analytics project ID is
+numeric; the script key in the page is not that ID. A workspace owner or admin
+creates API keys at <https://app.ahrefs.com/account/api-keys>. The `stats` endpoint
+does not consume API units, per the [API reference](https://docs.ahrefs.com/en/api/reference/web-analytics/get-stats).
+Account access still applies. As of 2026-12-14, the reader is ready, but no Ahrefs
+key or numeric project ID has been supplied or verified. Do not report estimates
+from Site Explorer as measured Web Analytics visits.
+
+## Google Search Console
+
+Local API access works as of 2026-12-14. Older growth reports that say GSC access
+is missing describe the state before this change. Bing access is still separate.
+
+```sh
+python3 tools/ai-visibility/search_console.py
+python3 tools/ai-visibility/search_console.py --inspect https://citata.ai/guides/property-management-fees-chicago
+```
+
+The reader uses the existing local `gcloud` login for `grow@citata.ai`. It obtains
+a short-lived token for `gsc-sitemap@citata-ai-ops.iam.gserviceaccount.com` with
+the `webmasters.readonly` scope. No service-account key file is created. This
+service account already has Full access to `sc-domain:citata.ai` for the CI
+sitemap step. Its IAM policy also lets `grow@citata.ai` use
+`roles/iam.serviceAccountTokenCreator`; the existing GitHub access stays in place.
+The local reader does not change the default gcloud account.
+
+The default report compares two 7-day windows ending 3 days before today, using
+final web-search data. Search Console dates follow Pacific Time. `--end` sets
+the last date, inclusive. URL inspection reads Google's stored index state; it
+does not run a live test or request indexing. A page with no impressions is not
+necessarily absent from the index. Inspect its URL to check.
