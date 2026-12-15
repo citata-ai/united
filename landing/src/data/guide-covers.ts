@@ -892,6 +892,10 @@ export const guideCovers: Record<string, { img: string; alt: string }> = {
     img: "guide-north-carolina-security-deposit-law-v1",
     alt: "A pop engraving under a yellow sky: a landlord in an orange toga unlocks a two-flat with tiled roofs beside a rotary phone on a stone ledge.",
   },
+  "how-many-reviews-property-management-needs": {
+    img: "guide-how-many-reviews-property-management-needs-v1",
+    alt: "A pop engraving under a yellow sky: a Roman property manager in an orange toga holds a modern house key beside small tiled rental houses, comparing laurel-stamped token piles with three neighboring managers as a tenant adds a fresh mint-green token.",
+  },
 };
 
 export const coverSrcset = (img: string) =>
