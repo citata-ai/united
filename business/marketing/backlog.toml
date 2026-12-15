@@ -452,7 +452,7 @@ kind = "data-page"
 title = "Refresh the Section 8 shortfall tracker and payment-standard-cuts-2026 for January 2027: funding after 2026-12-11, LA Emergency Housing Voucher notice, Decatur cuts; add a 'checked on' date and a 2-line answer"
 demand = "The only AI click to a data page: chatgpt to /guides/section-8-rent-limits/payment-standard-cuts-2026 on 2026-12-02. On 2026-12-07 ll-s8-payment-cuts cited cmhanet.com and ocalahousing.org, not us. Search 2026-12-10: federal stopgap ends 2026-12-11; an LA housing authority notice says EHV payments end 2027-01-01 without more HUD money; Decatur Housing Authority cuts 2027 payment standards and rejects landlord rent increases."
 score = 7
-status = "idea"
+status = "staged"
 note = "Scout 2026-12-10. H01 and H11 are invalidated: this is an H07 refresh of a page that already got a click, not new metro pages. Read the primary notices (HUD, the housing authority pages) in the tick; secondary blogs only as leads. No guess about payments that the sources do not state."
 
 [[item]]

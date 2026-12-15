@@ -344,6 +344,14 @@ urls = []
 status = "running"
 
 [[experiment]]
+id = "H07-E8"
+hypothesis = "H07"
+start = "2026-12-15"
+actions = ["B046 (2026-12-15): refresh of the only data page with an AI click (chatgpt, 2026-12-02). The first stopgap (P.L. 119-103) ended 2026-12-11; the second (H.R. 1520) passed the Senate 82-14 on 2026-12-11, was signed 2026-12-12 (White House) and funds HUD at 2026 rates to 2027-03-19 (House Appropriations section-by-section: no Housing Choice Voucher section, only sec. 175 Continuum of Care). Answer first ('Yes, Section 8 keeps paying in January 2027'), visible 'Checked on 2026-12-15', FAQ and January section rewritten; same facts in section-8-funding-2027 (status, dates table). Decatur row was already on the page (2026-11-28). LA EHV '2027-01-01 end' notice not used: the only copy (constantcontactpages.com) gave 403 and has no named publisher; LAist (2026-07-09) says HACLA and LACDA move all EHV families to regular vouchers. Measure: ll-s8-payment-cuts prompt in the next visibility run, AI clicks to the two URLs."]
+urls = ["https://citata.ai/guides/section-8-rent-limits/payment-standard-cuts-2026", "https://citata.ai/guides/section-8-rent-limits/section-8-funding-2027"]
+status = "running"
+
+[[experiment]]
 id = "H12-E1"
 hypothesis = "H12"
 start = "2026-12-07"
