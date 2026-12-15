@@ -125,7 +125,7 @@ Pages that went to stage and then to prod. Rule: `docs/growth-loop.md` "Publish 
 
 ## Tick 2026-12-15 (B046 Section 8 refresh)
 
-- https://citata.ai/guides/section-8-rent-limits/payment-standard-cuts-2026 and https://citata.ai/guides/section-8-rent-limits/section-8-funding-2027. H07 (H07-E8). Second stopgap H.R. 1520 (signed 2026-12-12) funds HUD at 2026 rates to 2027-03-19; answer first, "Checked on 2026-12-15". On stage.
+- https://citata.ai/guides/section-8-rent-limits/payment-standard-cuts-2026 and https://citata.ai/guides/section-8-rent-limits/section-8-funding-2027. H07 (H07-E8). Second stopgap H.R. 1520 (signed 2026-12-12) funds HUD at 2026 rates to 2027-03-19; answer first, "Checked on 2026-12-15". Live 2026-12-15 (merge de5fb77, smoke check 200/301).
 
 ## Asks for Tao (tick 2026-12-15)
 
