@@ -3,10 +3,10 @@ title: "How Long Must You Live in a House Before Renting It Out? — Citata.ai"
 description: "Most conventional loans ask you to live in the home 1 year before you rent it. See FHA, VA and conventional rules, valid reasons to move early, and taxes."
 headline: "How Long to Live in a House Before Renting It"
 dek: "Two clocks run at once: your lender's 1-year clock and the IRS's 2-of-5-year clock."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-15"
+updated: "2026-12-15"
 answer: "On most conventional loans, you must move in within 60 days of closing and live in the home for at least 1 year before you rent it out, unless the lender agrees in writing or circumstances beyond your control apply. FHA and VA loans also require the home to be your residence. The tax clock is separate: to exclude up to $250,000 of gain ($500,000 married filing jointly) when you sell, you must have owned and lived in the home 2 of the 5 years before the sale."
-visible: false
+visible: true
 cluster: "owner-education"
 kind: "guide"
 priority: 3
