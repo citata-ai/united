@@ -3,10 +3,10 @@ title: "How Many Reviews a Property Management Company Needs — Citata.ai"
 description: "Use consumer survey data and local rivals to set a Google review target. No published review count guarantees a Google rank or an AI recommendation."
 headline: "How Many Google Reviews a Property Manager Needs"
 dek: "Use survey data as a guide. Recent reviews and local rivals help set your target."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-15"
+updated: "2026-12-15"
 answer: "There is no fixed review count that every property manager needs: 47% of US consumers will not use a business with fewer than 20, per BrightLocal's 2026 survey. Recency matters as much as count, because 74% only care about reviews from the last 3 months. To compete in the Map Pack, match the review count of the top 3 local managers and add new reviews every month."
-visible: false
+visible: true
 cluster: "pm-marketing"
 kind: "data"
 priority: 3
