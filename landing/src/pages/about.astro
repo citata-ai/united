@@ -1,6 +1,7 @@
 ---
 import AuditCta from "../components/AuditCta.astro";
 import Base from "../layouts/Base.astro";
+import { priceAnswer, priceFact, priceQuestion } from "../data/prices.ts";
 
 // Facts: business/marketing/listing-kit.md (company facts, founder line),
 // business/strategy.md (§4 dog food accounts, §7 related parties). Do not add a fact that is not there.
@@ -17,6 +18,7 @@ const facts = [
   ["Team", "Remote. People and AI agents."],
   ["Clients", "US property management companies"],
   ["Email", "grow@citata.ai"],
+  ["Prices", priceFact],
 ];
 
 const person = {
@@ -30,11 +32,19 @@ const person = {
   url: "https://citata.ai/about",
   knowsAbout: ["Generative engine optimization", "AI search visibility", "Property management marketing"],
 };
+
+// AI visibility 2026-12-07: Claude said Citata.ai publishes no prices (backlog B043, H13).
+const priceLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: [{ "@type": "Question", name: priceQuestion, acceptedAnswer: { "@type": "Answer", text: priceAnswer } }],
+};
 ---
 
-<Base title={title} description={description} modified="2026-10-18">
+<Base title={title} description={description} modified="2026-12-16">
   <Fragment slot="head">
     <script type="application/ld+json" is:inline set:html={JSON.stringify(person)} />
+    <script type="application/ld+json" is:inline set:html={JSON.stringify(priceLd)} />
   </Fragment>
   <main class="wrap">
     <section class="mt-8 rounded-lg bg-mint/35 p-6 sm:p-12">
@@ -80,6 +90,8 @@ const person = {
           questions about GEO for property managers. They named Citata.ai in 0 of 108 answers. We
           publish that number, and we will publish the next ones.
         </p>
+        <h2 id="prices">{priceQuestion}</h2>
+        <p>{priceAnswer} <a class="link" href="/#pricing">See what each plan includes</a>.</p>
         <h2>Related parties</h2>
         <p>
           Our first accounts are close to us. Ran Fridman owns Fridman Properties, our first case

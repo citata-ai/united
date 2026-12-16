@@ -422,7 +422,7 @@ kind = "fix"
 title = "Put our prices where AI reads brand facts: a 'Does Citata.ai publish prices?' answer on /about and /property-management, and check Offer schema and llms.txt say Starter $750/mo and Growth $2,000/mo"
 demand = "AI visibility 2026-12-07: both Claude brand-review answers say Citata.ai publishes no prices and quote the Clutch rate '$50-$99 an hourly rate'. Claude cites /about in 3 answers, so /about is the page to fix. The Clutch, The Manifest and G2 fix needs Tao (login)."
 score = 7
-status = "idea"
+status = "staged"
 note = "Scout 2026-12-10. No new prices: use the prices in business/offers.toml only. A price change goes to Asks for Tao (publish rule). Measure on the next Monday run: Claude brand-review answers with the right price, k of 4."
 
 [[item]]
