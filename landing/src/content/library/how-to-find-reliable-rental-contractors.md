@@ -3,10 +3,10 @@ title: "How to Find and Vet Contractors for Rental Repairs — Citata.ai"
 description: "Build a vendor list: check the state license, proof of insurance, a W-9 and lead-safe status for pre-1978 homes, then compare written quotes line by line."
 headline: "How to Find and Vet Rental Contractors"
 dek: "A short vendor checklist: license, insurance, W-9, lead-safe status and written quotes."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-16"
+updated: "2026-12-16"
 answer: "Find rental contractors through other landlords, local trade groups and reviews, then vet each one before the first job. Check the state license, get proof of insurance, collect a W-9, and for homes built before 1978 confirm EPA lead-safe certification. Get several written quotes with the same scope, and do not pay in full up front."
-visible: false
+visible: true
 cluster: "landlord-ops"
 kind: "how-to"
 priority: 3
