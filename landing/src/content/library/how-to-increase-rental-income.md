@@ -3,10 +3,10 @@ title: "How to Increase Rental Income Without Losing Good Tenants — Citata.ai"
 description: "Ways to earn more from a rental without high turnover: upgrades, fair added fees, renewal increases vs turnover cost, and what state law allows for increases."
 headline: "Ways to Increase Rental Income Without Losing Good Tenants"
 dek: "A good tenant who stays is often worth more than the last $100 of rent."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-16"
+updated: "2026-12-16"
 answer: "You can raise rental income in 4 ways: upgrades tenants will pay for, fair optional fees such as parking or storage, steady renewal increases, and lower vacancy. Before you push a large increase, compare it with the cost of turnover. On a $2,000 home, 3 empty weeks plus a 70.6% leasing fee and make-ready work can cost about $4,000. Check state law: Oregon and Washington cap yearly increases, and both bar increases in the first year of a tenancy."
-visible: false
+visible: true
 cluster: "owner-education"
 kind: "checklist"
 priority: 3
