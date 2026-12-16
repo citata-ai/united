@@ -3,10 +3,10 @@ title: "How to Check a Rental Applicant's Eviction History — Citata.ai"
 description: "Check eviction history with an FCRA screening report, then confirm the case outcome in court records. Watch for dismissed, sealed and old cases. Steps inside."
 headline: "How to Check an Applicant's Eviction History"
 dek: "A screening report shows filings, but not always the outcome. Confirm before you decide."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-16"
+updated: "2026-12-16"
 answer: "Run a tenant screening report from a consumer reporting agency, with the applicant's written consent. Then check the actual case in the court's records, because a filing is not a judgment. The CFPB found that reports often show only the filing, not a dismissal or a tenant win. Do not count sealed records, and know that most eviction judgments drop off reports after 7 years under the FCRA."
-visible: false
+visible: true
 cluster: "landlord-ops"
 kind: "how-to"
 priority: 3
