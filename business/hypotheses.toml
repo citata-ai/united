@@ -370,3 +370,13 @@ urls = []
 result = 0
 learned = "Baseline before the fix. Claude brand-reviews answers state our prices right in 0 of 2 on 2026-12-07 and 0 of 2 on 2026-12-14; both quote the Clutch rate '$50-$99 an hourly rate'. Profiles not changed yet, so the kill rule does not start."
 status = "planned"
+
+[[experiment]]
+id = "H13-E2"
+hypothesis = "H13"
+start = "2026-12-16"
+actions = ["B043: 'Does Citata.ai publish prices?' answer on /about (section, facts row, FAQPage JSON-LD) and /property-management (FAQ, JSON-LD); price paragraph in llms.txt; text built from offers.json, landing/prices.test.ts keeps it equal"]
+urls = ["https://citata.ai/about#prices", "https://citata.ai/property-management", "https://citata.ai/llms.txt"]
+result = 0
+learned = "Site-side fix only; Clutch and G2 still show the hourly rate (H13-E1, needs Tao). Measure on the next Monday run: Claude brand-review answers with the right price, k of 4."
+status = "running"
