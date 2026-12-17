@@ -3,10 +3,10 @@ title: "How Fast to Answer Rental Inquiries, and What to Say First — Citata.ai
 description: "Answer each rental inquiry the same day, with the same facts for every renter: rent, deposit, date, criteria and showing times. Use one script for Fair Housing."
 headline: "How Fast to Answer Rental Inquiries"
 dek: "A same-day reply with one script for every renter wins showings and lowers risk."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-17"
+updated: "2026-12-17"
 answer: "Reply to every rental inquiry the same day, within a few business hours if you can. The first reply should give the same facts to every renter: rent, deposit, move-in date, pet rules, the written screening criteria and the next showing times. Use one script and one order of steps for all, because federal rules bar giving different availability information to different people."
-visible: false
+visible: true
 cluster: "landlord-ops"
 kind: "how-to"
 priority: 3

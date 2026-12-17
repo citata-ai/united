@@ -2,6 +2,7 @@
 import AuditCta from "../components/AuditCta.astro";
 import Base from "../layouts/Base.astro";
 import PromptTester from "../components/PromptTester.astro";
+import { priceAnswer, priceQuestion } from "../data/prices.ts";
 import { auditHref } from "../data/site.ts";
 
 // Facts: business/strategy.md §5 (market facts) and §6 (Section 8 angle).
@@ -10,7 +11,7 @@ const title = "Landlord questions, renter questions and Section 8 in AI search �
 const description =
   "Landlords now ask ChatGPT and Gemini which property manager to hire. Citata.ai works to get your company named and linked in that answer.";
 
-const faqLd = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How is GEO different from SEO?", "acceptedAnswer": {"@type": "Answer", "text": "SEO works to rank your pages in search results. GEO (getting cited by AI answers) works to get your company named and linked inside the answer that ChatGPT, Gemini, Claude or Perplexity writes. Most of the work overlaps: clear pages, exact answers, a fast site, correct listings."}}, {"@type": "Question", "name": "Can you promise that ChatGPT will recommend us?", "acceptedAnswer": {"@type": "Answer", "text": "No. AI answers change by engine, day and account. We do not promise rankings or citations. We track the same questions every week and report what happened, with numbers."}}, {"@type": "Question", "name": "How long until we see a result?", "acceptedAnswer": {"@type": "Answer", "text": "We report every Monday from week 1. In our plan for Fridman Properties, we check the first result at 90 days. We do not have a result to show yet, so we do not claim one."}}, {"@type": "Question", "name": "Do you write the pages with AI?", "acceptedAnswer": {"@type": "Answer", "text": "Agents write drafts. A person checks every page before it goes live, for facts, for Fair Housing rules and for your voice. We do not publish bulk AI text."}}, {"@type": "Question", "name": "Do you work with Section 8 content?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, with care. We write landlord guides about how the voucher program works. A lawyer or the client checks the legal parts first. We do not give legal advice."}}, {"@type": "Question", "name": "What do you need from us?", "acceptedAnswer": {"@type": "Answer", "text": "One sentence with your goal, access to your site or its code, and Google Search Console. A short call is optional."}}]};
+const faqLd = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How is GEO different from SEO?", "acceptedAnswer": {"@type": "Answer", "text": "SEO works to rank your pages in search results. GEO (getting cited by AI answers) works to get your company named and linked inside the answer that ChatGPT, Gemini, Claude or Perplexity writes. Most of the work overlaps: clear pages, exact answers, a fast site, correct listings."}}, {"@type": "Question", "name": "Can you promise that ChatGPT will recommend us?", "acceptedAnswer": {"@type": "Answer", "text": "No. AI answers change by engine, day and account. We do not promise rankings or citations. We track the same questions every week and report what happened, with numbers."}}, {"@type": "Question", "name": "How long until we see a result?", "acceptedAnswer": {"@type": "Answer", "text": "We report every Monday from week 1. In our plan for Fridman Properties, we check the first result at 90 days. We do not have a result to show yet, so we do not claim one."}}, {"@type": "Question", "name": "Do you write the pages with AI?", "acceptedAnswer": {"@type": "Answer", "text": "Agents write drafts. A person checks every page before it goes live, for facts, for Fair Housing rules and for your voice. We do not publish bulk AI text."}}, {"@type": "Question", "name": "Do you work with Section 8 content?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, with care. We write landlord guides about how the voucher program works. A lawyer or the client checks the legal parts first. We do not give legal advice."}}, {"@type": "Question", "name": priceQuestion, "acceptedAnswer": {"@type": "Answer", "text": priceAnswer}}, {"@type": "Question", "name": "What do you need from us?", "acceptedAnswer": {"@type": "Answer", "text": "One sentence with your goal, access to your site or its code, and Google Search Console. A short call is optional."}}]};
 
 const work = [
   {
@@ -189,6 +190,10 @@ const work = [
         <details class="faq-item" name="pmfaq">
           <summary>Do you work with Section 8 content?</summary>
           <p class="max-w-[66ch] pb-6 text-[16px] text-muted">Yes, with care. We write landlord guides about how the voucher program works. A lawyer or the client checks the legal parts first. We do not give legal advice.</p>
+        </details>
+        <details class="faq-item" name="pmfaq">
+          <summary>{priceQuestion}</summary>
+          <p class="max-w-[66ch] pb-6 text-[16px] text-muted">{priceAnswer}</p>
         </details>
         <details class="faq-item" name="pmfaq">
           <summary>What do you need from us?</summary>

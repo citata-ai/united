@@ -3,8 +3,8 @@
 // Add a row only with a housing authority notice, board record or local news report that states it.
 
 export const published = "2026-10-22";
-export const updated = "2026-11-28";
-export const checked = "2026-11-28";
+export const updated = "2026-12-15";
+export const checked = "2026-12-15";
 
 export interface Cut {
   pha: string;
@@ -387,15 +387,30 @@ export const cuts: Cut[] = [
   },
 ];
 
-/** FY2027 federal funding status for the "January" question. Read 2026-11-28. */
+/** FY2027 federal funding status for the "January" question. Read 2026-12-15 (B046). */
 export const stopgap = {
-  end: "2026-12-11",
-  law: "P.L. 119-103",
-  senateDraft: "2026-11-16",
+  /** First stopgap: P.L. 119-103 (H.R. 6500), signed 2026-09-02, ended 2026-12-11. */
+  firstLaw: "P.L. 119-103",
+  firstEnd: "2026-12-11",
+  /** Second stopgap: H.R. 1520, the Further Continuing Appropriations, Legislative Branch, Military Construction
+   * and Veterans Affairs, and Extensions Act, 2027. House 2026-12-09, Senate 82-14 on 2026-12-11, signed 2026-12-12. */
+  bill: "H.R. 1520",
+  signed: "2026-12-12",
+  senateVote: "82-14",
+  end: "2027-03-19",
   source: {
+    label: "White House: Congressional Bill H.R. 1520 signed into law (2026-12-12)",
+    url: "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/",
+  },
+  summary: {
     label:
-      "Government Shutdown Tracker: FY2027 appropriations tracker, status of all 12 bills (checked 2026-11-25)",
-    url: "https://governmentshutdowntracker.com/appropriations-tracker/",
+      "House Appropriations Committee: section-by-section summary of the Further Continuing Appropriations Act, 2027 (December 2026)",
+    url: "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/section-by-section-fy27-cr2-final.pdf",
+  },
+  vote: {
+    label:
+      "Government Executive: Senate passes stopgap 82-14, funding through March 19 (2026-12-11)",
+    url: "https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/",
   },
 };
 

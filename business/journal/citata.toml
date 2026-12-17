@@ -543,3 +543,27 @@ kind = "measure"
 title = "Weekly measure W51: 4 AI referrals in 7 days (record), H09 parked"
 ref = "business/marketing/reports/2026-W51.md"
 result = "9 ChatGPT sessions since 2026-11-18, 9 in the last 30 days (0.9% of 1,000). Bots 1,911 a week. Non-brand share 1.8%. H09 parked (brand right 2 runs), H07 confidence 5 to 4, H12 2 of 10 in window."
+
+[[entry]]
+date = "2026-12-15"
+side = "internal"
+kind = "site"
+title = "Section 8 cuts tracker and funding 2027 guide: second stopgap to 2027-03-19 (B046)"
+ref = "https://citata.ai/guides/section-8-rent-limits/payment-standard-cuts-2026"
+result = "Answer first for 'Will Section 8 pay in January 2027?': yes, H.R. 1520 (signed 2026-12-12) funds HUD at 2026 rates to 2027-03-19. Visible checked-on date. H07-E8."
+
+[[entry]]
+date = "2026-12-16"
+side = "internal"
+kind = "site"
+title = "Prices answer on /about, /property-management and llms.txt (B043)"
+ref = "https://citata.ai/about#prices"
+result = "Claude said Citata.ai publishes no prices (2026-12-07, 2026-12-14). Now /about and /property-management answer 'Does Citata.ai publish prices?' with Starter $750/mo, Growth $2,000/mo ($1,500/mo on 12 months), free audit; monthly, not hourly. H13-E2."
+
+[[entry]]
+date = "2026-12-17"
+side = "internal"
+kind = "site"
+title = "GEO agency guide refresh: prices re-checked, Skyfield Digital and Aergos, AI names 2026-12-14 (B055)"
+ref = "https://citata.ai/guides/geo-agencies-for-property-management"
+result = "9 price pages re-read 2026-12-17, no change since 2026-11-03. Added the 2 names AI gave on 2026-12-14 (Skyfield Digital: general GEO agency; Aergos: self-serve software). New table: ClearLead 4 of 16 agency answers, Goodjuju 3, us 2. H12-E2."

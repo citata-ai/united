@@ -3,10 +3,10 @@ title: "How Long Does It Take to Show Up in ChatGPT and Google AI? — Citata.ai
 description: "Crawl access changes in about a day, listing fixes in days to weeks, and new pages, reviews and mentions take months. A timeline for property managers."
 headline: "How Long It Takes to Show Up in ChatGPT"
 dek: "Some fixes register in a day. Reviews and mentions on other sites take months."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-15"
+updated: "2026-12-15"
 answer: "There is no fixed timeline, and no one can promise one. Some changes register fast: OpenAI says ChatGPT search adjusts to a robots.txt change in about 24 hours, and Google reviews most Business Profile edits in about 10 minutes. New pages need crawling first, which Google says takes a few days to a few weeks. Reviews and mentions on other sites build over months. Measure progress as the share of AI answers that name you, checked monthly."
-visible: false
+visible: true
 cluster: "ai-search"
 kind: "guide"
 priority: 3

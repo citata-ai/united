@@ -3,10 +3,10 @@ title: "How to Deny a Rental Application Legally and Politely — Citata.ai"
 description: "Deny a rental application on written, non-discriminatory criteria. Send an FCRA adverse action notice if you used a report, refund fees as due, keep records."
 headline: "How to Deny a Rental Application the Right Way"
 dek: "Written criteria, the right notice and good records protect you and the applicant."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-16"
+updated: "2026-12-16"
 answer: "Deny an application only for reasons in your written screening criteria, such as income, rental history or an incomplete application, never for a protected class. If a credit or screening report played any part, send an FCRA adverse action notice. Follow your state's rules on reasons and application fee refunds. Keep the application, the criteria and the notice on file for at least 2 years."
-visible: false
+visible: true
 cluster: "landlord-ops"
 kind: "how-to"
 priority: 3

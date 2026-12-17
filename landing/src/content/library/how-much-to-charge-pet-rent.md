@@ -3,10 +3,10 @@ title: "How Much to Charge for Pet Rent: 2025 Averages and Math — Citata.ai"
 description: "Average US pet rent was $35.65 a month in 2025 (RentCafe). See deposit and fee averages, state caps like Colorado's, and the 12-month math for your unit."
 headline: "How Much to Charge for Pet Rent"
 dek: "US pet rent averaged $35.65 a month in 2025. Here is how to set yours."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-15"
+updated: "2026-12-15"
 answer: "Most landlords charge about $35 a month in pet rent. RentCafe's 2025 listing data puts the US average at $35.65, with $34.88 in small cities and $37.14 in large ones. Pet rent pays for wear, not for damage, so many owners also take a refundable pet deposit. Check state caps first: Colorado limits pet rent to the greater of $35 or 1.5% of rent, and assistance animals pay no pet fees."
-visible: false
+visible: true
 cluster: "landlord-ops"
 kind: "data"
 priority: 3
