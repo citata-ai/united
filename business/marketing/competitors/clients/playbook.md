@@ -50,3 +50,10 @@ Moves seen at 2 or more direct competitors since 2026-11-12. Source: sitemaps an
 ## Limits
 
 Small samples. "Named in H03" is correlation, not proof. Door counts are unknown for most clients; 3 PMW clients have more than 500 doors. All expected effects are hypotheses.
+
+## New moves (scout 2026-12-17)
+
+| Move | Who | Our answer |
+|---|---|---|
+| Bulk re-date of most pages in one week | ClearLead 73 lastmod changes (2026-12-10..15), Goodjuju 65 (2026-12-13..16) | Re-date only with a real change and a change note (H07 rule). |
+| Drop weak pages | ClearLead 30 `/ai-answers` (2026-12-10), Goodjuju SEO audit and local SEO checklist (gone 2026-12-17) | B044 merges; B056 for the metro pages. |
