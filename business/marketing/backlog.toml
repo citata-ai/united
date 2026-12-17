@@ -542,7 +542,7 @@ kind = "refresh"
 title = "Refresh /guides/geo-agencies-for-property-management: re-check every price, add Skyfield Digital and Aergos, add the 2026-12-14 counts of who AI names"
 demand = "AI visibility 2026-12-14, action 3: pm-geo-cost 0 of 4 for us (2 of 4 on 2026-11-30); AI cites clearleaddigital.com 4 of 4 and skyfielddigital.com 3 of 4. The guide says 'Updated 2026-11-03'. It got a ChatGPT referral on 2026-11-23 and 15 AI bot fetches in the week to 2026-12-14 (top page)."
 score = 8
-status = "idea"
+status = "building"
 note = "Scout 2026-12-17. H12 window ends 2026-12-30: ship this week. Apply competitors.toml [rule] to Skyfield Digital and Aergos before you list them as PM agencies. Our own entry disclosed, prices from business/offers.toml only."
 
 [[item]]
