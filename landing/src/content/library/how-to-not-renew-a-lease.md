@@ -3,10 +3,10 @@ title: "How to Not Renew a Lease: Notice Periods and Steps — Citata.ai"
 description: "To not renew a lease, send the tenant written notice before the end date. Notice runs 30 to 90 days in many states, and some states require a legal reason."
 headline: "How to Not Renew a Tenant's Lease"
 dek: "Notice periods differ by state, and some states ask for a legal reason first."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-17"
+updated: "2026-12-17"
 answer: "Send the tenant a written non-renewal notice before the lease ends, in the way your state law and the lease require. Notice periods often run 30 to 90 days: New York asks for 30, 60 or 90 days based on how long the tenant has lived there. Some states, such as Washington and Oregon, limit non-renewal to listed causes. Never time a non-renewal to punish a tenant who complained."
-visible: false
+visible: true
 cluster: "landlord-ops"
 kind: "how-to"
 priority: 3
