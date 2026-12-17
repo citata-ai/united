@@ -559,3 +559,11 @@ kind = "site"
 title = "Prices answer on /about, /property-management and llms.txt (B043)"
 ref = "https://citata.ai/about#prices"
 result = "Claude said Citata.ai publishes no prices (2026-12-07, 2026-12-14). Now /about and /property-management answer 'Does Citata.ai publish prices?' with Starter $750/mo, Growth $2,000/mo ($1,500/mo on 12 months), free audit; monthly, not hourly. H13-E2."
+
+[[entry]]
+date = "2026-12-17"
+side = "internal"
+kind = "site"
+title = "GEO agency guide refresh: prices re-checked, Skyfield Digital and Aergos, AI names 2026-12-14 (B055)"
+ref = "https://citata.ai/guides/geo-agencies-for-property-management"
+result = "9 price pages re-read 2026-12-17, no change since 2026-11-03. Added the 2 names AI gave on 2026-12-14 (Skyfield Digital: general GEO agency; Aergos: self-serve software). New table: ClearLead 4 of 16 agency answers, Goodjuju 3, us 2. H12-E2."
