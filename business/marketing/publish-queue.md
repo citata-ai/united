@@ -143,4 +143,4 @@ Pages that went to stage and then to prod. Rule: `docs/growth-loop.md` "Publish 
 
 ## Tick 2026-12-17 (B055 GEO agency guide)
 
-- https://citata.ai/guides/geo-agencies-for-property-management. H12 (H12-E2). Prices re-checked 2026-12-17 (no change), Skyfield Digital and Aergos added, AI names 2026-12-14. On stage.
+- https://citata.ai/guides/geo-agencies-for-property-management. H12 (H12-E2). Prices re-checked 2026-12-17 (no change), Skyfield Digital and Aergos added, AI names 2026-12-14. Live 2026-12-17 (merge b589828, smoke check 200/301).
