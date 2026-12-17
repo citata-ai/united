@@ -1,16 +1,17 @@
 ---
 // Backlog B020, hypothesis H01: will Section 8 keep paying landlords in 2027? FY2027 funding status and shortfall rules.
 // Facts read 2026-10-28 from CRS R49341, HUD Notices PIH 2026-12 (Rev. 2) and PIH 2026-25, the HUD 2026 Budget
-// Management Letter, 24 CFR 982.454 and NAHRO (2026-10-19). Refresh when Congress passes full-year FY2027 THUD funding.
+// Management Letter, 24 CFR 982.454 and NAHRO (2026-10-19). Second stopgap (H.R. 1520) added 2026-12-15 (B046).
+// Refresh when Congress passes full-year FY2027 THUD funding.
 // Rules: answer first, ASD-STE100, sources, no legal advice, Fair Housing (no text about who should rent where).
 import Guide from "../../../layouts/Guide.astro";
 import Section8Cta from "../../../components/Section8Cta.astro";
 import { src } from "../../../data/section8.ts";
-import { hud } from "../../../data/payment-standard-cuts.ts";
+import { hud, stopgap } from "../../../data/payment-standard-cuts.ts";
 
 const path = "/guides/section-8-rent-limits/section-8-funding-2027";
 const published = "2026-10-28";
-const checked = "2026-10-28";
+const checked = "2026-12-15";
 
 const s = {
   crs: {
@@ -46,17 +47,17 @@ const bn = (m: number) => `$${(m / 1000).toFixed(3)} billion`;
 const fm = {
   title: "Will Section 8 Keep Paying Landlords in 2027? — Citata.ai",
   description:
-    "Section 8 funding for FY2027: a stopgap law pays HUD at 2026 rates to 2026-12-11. What a housing authority in shortfall may do, and what it means for HAP payments.",
+    `Section 8 funding for FY2027: a second stopgap law pays HUD at 2026 rates to ${stopgap.end}. What a housing authority in shortfall may do, and what it means for HAP payments.`,
   headline: "Will Section 8 Keep Paying Landlords in 2027?",
   dek: "FY2027 voucher funding is not final. Here is what is in law now, and the rules for a shortfall.",
   published,
-  updated: published,
+  updated: checked,
   answer:
-    "Yes for now, but full-year money for 2027 is not final. A stopgap law (P.L. 119-103, signed 2026-09-02) funds HUD at 2026 rates and conditions through 2026-12-11, so housing authorities keep paying HAP under current contracts. A housing authority can end a HAP contract for lack of money only if it finds the funding insufficient under HUD rules (24 CFR 982.454), and HUD says preventing such terminations is its highest priority. The real risk for landlords is slower: fewer new vouchers and lower payment standards at housing authorities that run short.",
+    `Yes for now, but full-year money for 2027 is not final. A second stopgap law (${stopgap.bill}, signed ${stopgap.signed}) funds HUD at 2026 rates and conditions through ${stopgap.end}, so housing authorities keep paying HAP under current contracts. A housing authority can end a HAP contract for lack of money only if it finds the funding insufficient under HUD rules (24 CFR 982.454), and HUD says preventing such terminations is its highest priority. The real risk for landlords is slower: fewer new vouchers and lower payment standards at housing authorities that run short.`,
   faq: [
     {
       q: "Is Section 8 funded for 2027?",
-      a: "Only in part. As of 2026-10-28, a continuing resolution (P.L. 119-103) funds HUD at FY2026 rates through 2026-12-11. Congress has not passed full-year FY2027 HUD funding; the Senate had no FY2027 THUD bill at the time of the CRS report (2026-09-03).",
+      a: `Only in part. The first continuing resolution (P.L. 119-103) ended on ${stopgap.firstEnd}. A second one (${stopgap.bill}, signed ${stopgap.signed}) funds HUD at FY2026 rates through ${stopgap.end}. Congress has not passed full-year FY2027 HUD funding.`,
     },
     {
       q: "Can a housing authority stop paying my HAP because of a budget shortfall?",
@@ -79,11 +80,11 @@ const fm = {
       a: "It asked for $35.565 billion for voucher renewals, and language to stop reissuing vouchers on turnover except in some cases (CRS R49341). The House committee bill (H.R. 9170) gives $35.453 billion and does not include that limit.",
     },
   ],
-  sources: [s.crs, hud.notice, s.pih25, hud.source, s.cfr454, s.cfr453, src.cfr505, s.nahro],
+  sources: [stopgap.source, stopgap.summary, s.crs, hud.notice, s.pih25, hud.source, s.cfr454, s.cfr453, src.cfr505, s.nahro],
 };
 
 const headings = [
-  { depth: 2, slug: "status", text: "FY2027 Section 8 funding status on 2026-10-28" },
+  { depth: 2, slug: "status", text: "FY2027 Section 8 funding status on 2026-12-15" },
   { depth: 2, slug: "numbers", text: "FY2027 voucher funding: request, House bill, 2026 level" },
   { depth: 2, slug: "hap", text: "Can a housing authority stop HAP payments?" },
   { depth: 2, slug: "shortfall", text: "What a housing authority in shortfall may do" },
@@ -101,16 +102,21 @@ const headings = [
   about={["Section 8 Housing Choice Voucher program", "Housing assistance payment", "United States federal budget"]}
   method={`How we made this page: AI agents read the CRS report, the HUD notices and the regulation linked below, and we quote them. Last checked ${checked}. Congress can change FY2027 funding at any time; we refresh this page when it does. This page is not legal advice.`}
 >
-  <h2 id="status">FY2027 Section 8 funding status on 2026-10-28</h2>
+  <h2 id="status">FY2027 Section 8 funding status on 2026-12-15</h2>
   <p>
     Section 8 funding for FY2027 runs on a stopgap law. The Continuing Appropriations and Extensions Act, 2027 (H.R. 6500,
     P.L. 119-103) became law on 2026-09-02. It funds HUD through 2026-12-11. CRS says it funds HUD programs "at the same
     rate and under the same conditions as in FY2026, with some exceptions".
   </p>
+  <p>
+    On {stopgap.signed} the President signed a second stopgap, {stopgap.bill} (<a href={stopgap.source.url}>White
+    House</a>). It extends the same terms through {stopgap.end}. The <a href={stopgap.summary.url}>House Appropriations
+    Committee summary</a> lists no new section for Housing Choice Vouchers.
+  </p>
   <ul>
     <li><strong>House.</strong> The House Appropriations Committee approved its FY2027 HUD bill, H.R. 9170, on 2026-06-03 (CRS).</li>
     <li><strong>Senate.</strong> At the time of the CRS report (2026-09-03), the Senate Appropriations Committee had no FY2027 HUD bill.</li>
-    <li><strong>Next step.</strong> Congress must act by 2026-12-11: a full-year bill or another stopgap. NAHRO (2026-10-19) calls the final FY2027 decisions "TBD".</li>
+    <li><strong>Next step.</strong> Congress must act by {stopgap.end}: a full-year bill or a third stopgap.</li>
   </ul>
 
   <h2 id="numbers">FY2027 voucher funding: request, House bill, 2026 level</h2>
@@ -199,9 +205,10 @@ const headings = [
       <tr><th>Date</th><th>What happens</th><th>Source</th></tr>
     </thead>
     <tbody>
-      <tr><td>2026-12-11</td><td>The stopgap law ends. Congress passes full-year FY2027 funding or another stopgap.</td><td><a href={s.crs.url}>CRS</a></td></tr>
+      <tr><td>2026-12-12</td><td>Second stopgap ({stopgap.bill}) becomes law. HUD funding continues at 2026 rates.</td><td><a href={stopgap.source.url}>White House</a></td></tr>
       <tr><td>2026-12-31</td><td>Last day for housing authorities to move EHV families to tenant protection vouchers.</td><td><a href={s.pih25.url}>PIH 2026-25</a></td></tr>
       <tr><td>2027-01-29</td><td>Deadline for housing authorities to apply for 2026 shortfall money (Category 1).</td><td><a href={hud.notice.url}>PIH 2026-12</a></td></tr>
+      <tr><td>{stopgap.end}</td><td>Second stopgap ends. Congress passes full-year FY2027 funding or a third stopgap.</td><td><a href={stopgap.summary.url}>House summary</a></td></tr>
     </tbody>
   </table>
 

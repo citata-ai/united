@@ -3,10 +3,10 @@ title: "Holdover Tenant: What a Landlord Can Do After the Lease Ends — Citata.
 description: "A holdover tenant stays after the lease ends. Do not accept rent by mistake, give written notice, and file an eviction if needed. State rules differ a lot."
 headline: "What to Do With a Holdover Tenant"
 dek: "One accepted rent payment can create a new tenancy. Here is how to act first."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-14"
+updated: "2026-12-14"
 answer: "A holdover tenant stays in the unit after the lease ends. First decide if you want the tenant to stay. If not, do not accept rent for a period after the end date, because in many states that creates a new tenancy. Give the written notice your state requires, then file an eviction case in court if the tenant still does not leave. Never change the locks or remove belongings yourself."
-visible: false
+visible: true
 cluster: "landlord-ops"
 kind: "how-to"
 priority: 3

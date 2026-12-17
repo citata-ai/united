@@ -1478,3 +1478,9 @@ file = "img/guide-north-carolina-security-deposit-law-v1-*.webp"
 prompt = "Use the image /tmp/img-north-carolina-security-deposit-law/ref.png as the style reference: same neo-Renaissance pop engraving (crisp engraved line work and cross-hatching like a vintage postage stamp, one flat saturated sky color with no gradient, buildings and objects recolored in a fresh pop palette of pink, coral, lilac, mint, cobalt blue and cream). The sky is one flat sun yellow #F2C230 field, no clouds. Aspect ratio 16:9. No text, no letters, no numbers, no logos, no watermark, no frame, no border. New scene: A man in an orange toga stands before a modest two-flat with small tiled roofs, unlocking a heavy iron key while a rotary phone rests on a stone ledge beside him."
 model = "gemini-3-pro-image via omp (tools/library/covers.sh); Real-ESRGAN x4"
 date = "2026-11-17"
+
+[[image]]
+file = "img/guide-how-many-reviews-property-management-needs-v1-*.webp"
+prompt = "Use the image /tmp/img-how-many-reviews-property-management-needs/ref.png as the style reference: same neo-Renaissance pop engraving (crisp engraved line work and cross-hatching like a vintage postage stamp, one flat saturated sky color with no gradient, buildings and objects recolored in a fresh pop palette of pink, coral, lilac, mint, cobalt blue and cream). The sky is one flat sun yellow #F2C230 field, no clouds. Aspect ratio 16:9. No text, no letters, no numbers, no logos, no watermark, no frame, no border. New scene: In a Roman courtyard beside small tiled rental houses, a property manager in an orange toga compares his growing pile of laurel-stamped clay tokens with three neighboring managers' equally tall piles, while a tenant adds a fresh mint-green token. A single modern metal house key rests in his open hand."
+model = "gemini-3-pro-image via omp (tools/library/covers.sh); Real-ESRGAN x4"
+date = "2026-12-15"

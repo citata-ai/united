@@ -118,3 +118,29 @@ Pages that went to stage and then to prod. Rule: `docs/growth-loop.md` "Publish 
 
 - B012: Bing Webmaster API key (or a login for the agent) to audit and submit sitemap URLs in Bing. GSC read access already works.
 - Still open: B038 ChatGPT Business Hub claim, H13 Clutch and G2 prices, H10 pitches.
+
+## Measure 2026-12-14 (data and docs only, on stage)
+
+- AI visibility run `business/marketing/ai-visibility/2026-12-14/`, report `business/marketing/reports/2026-W51.md`, `hypotheses.toml` (H09 parked, H07 confidence 5 to 4, H12 result 2, H13-E1), journal. No page change. Waits for Tao's "publish" or the next library publisher run.
+
+## Tick 2026-12-15 (B046 Section 8 refresh)
+
+- https://citata.ai/guides/section-8-rent-limits/payment-standard-cuts-2026 and https://citata.ai/guides/section-8-rent-limits/section-8-funding-2027. H07 (H07-E8). Second stopgap H.R. 1520 (signed 2026-12-12) funds HUD at 2026 rates to 2027-03-19; answer first, "Checked on 2026-12-15". Live 2026-12-15 (merge de5fb77, smoke check 200/301).
+
+## Asks for Tao (tick 2026-12-15)
+
+- B045 needs a Google rank source per city (SERP API or Ahrefs/Semrush access) for the "Google rank 1 vs AI" test. Without it only the homepage part can ship.
+- Still open: B012 Bing Webmaster key, B038 ChatGPT Business Hub claim, H13 Clutch and G2 prices, H10 pitches.
+
+## Tick 2026-12-16 (B043 prices answer)
+
+- https://citata.ai/about#prices, https://citata.ai/property-management, https://citata.ai/llms.txt. H13 (H13-E2). "Does Citata.ai publish prices?" answer, facts row and FAQPage JSON-LD, text built from `landing/src/data/offers.json` (no price change). On stage. Not merged to `main` by this run (touches price text: publish rule). The library publisher (`tools/library/publish.sh`) merges `stage` into `main` at 14:00 and 22:00, so it may ride with the next batch; prices are the same as on the home page.
+
+## Asks for Tao (tick 2026-12-16)
+
+- H13: update Clutch (The Manifest copies it) and G2 to Starter $750/mo, Growth $2,000/mo, free audit; remove the $50-$99 hourly rate. Our site now says an hourly rate is out of date.
+- Still open: B045 Google rank source per city, B012 Bing Webmaster key, B038 ChatGPT Business Hub claim, H10 pitches.
+
+## Tick 2026-12-17 (B055 GEO agency guide)
+
+- https://citata.ai/guides/geo-agencies-for-property-management. H12 (H12-E2). Prices re-checked 2026-12-17 (no change), Skyfield Digital and Aergos added, AI names 2026-12-14. Live 2026-12-17 (merge b589828, smoke check 200/301).

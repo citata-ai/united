@@ -422,7 +422,7 @@ kind = "fix"
 title = "Put our prices where AI reads brand facts: a 'Does Citata.ai publish prices?' answer on /about and /property-management, and check Offer schema and llms.txt say Starter $750/mo and Growth $2,000/mo"
 demand = "AI visibility 2026-12-07: both Claude brand-review answers say Citata.ai publishes no prices and quote the Clutch rate '$50-$99 an hourly rate'. Claude cites /about in 3 answers, so /about is the page to fix. The Clutch, The Manifest and G2 fix needs Tao (login)."
 score = 7
-status = "idea"
+status = "staged"
 note = "Scout 2026-12-10. No new prices: use the prices in business/offers.toml only. A price change goes to Asks for Tao (publish rule). Measure on the next Monday run: Claude brand-review answers with the right price, k of 4."
 
 [[item]]
@@ -452,7 +452,7 @@ kind = "data-page"
 title = "Refresh the Section 8 shortfall tracker and payment-standard-cuts-2026 for January 2027: funding after 2026-12-11, LA Emergency Housing Voucher notice, Decatur cuts; add a 'checked on' date and a 2-line answer"
 demand = "The only AI click to a data page: chatgpt to /guides/section-8-rent-limits/payment-standard-cuts-2026 on 2026-12-02. On 2026-12-07 ll-s8-payment-cuts cited cmhanet.com and ocalahousing.org, not us. Search 2026-12-10: federal stopgap ends 2026-12-11; an LA housing authority notice says EHV payments end 2027-01-01 without more HUD money; Decatur Housing Authority cuts 2027 payment standards and rejects landlord rent increases."
 score = 7
-status = "idea"
+status = "live"
 note = "Scout 2026-12-10. H01 and H11 are invalidated: this is an H07 refresh of a page that already got a click, not new metro pages. Read the primary notices (HUD, the housing authority pages) in the tick; secondary blogs only as leads. No guess about payments that the sources do not state."
 
 [[item]]
@@ -473,7 +473,7 @@ title = "Refresh /library/landlord-laws-2027: Illinois HB 3564 fee rules (leases
 demand = "Search 2026-12-10: sf.gov 'New disclosure of rental fees and charges beginning January 1, 2027'; Gould + Ratner on Illinois HB 3564; Washington cap of 10% for 2027. Landlord-laws-2027 holds none of these. Laws pages get AI bot fetches each week."
 score = 6
 status = "idea"
-note = "Scout 2026-12-10. Read sf.gov, ilga.gov (HB 3564) and the Washington Commerce notice in the tick; cite primary text. Missouri HB 2996 is a bill only: leave it out unless passed."
+note = "Scout 2026-12-10. Read sf.gov, ilga.gov (HB 3564) and the Washington Commerce notice in the tick; cite primary text. Missouri HB 2996 is a bill only: leave it out unless passed. Scout 2026-12-17: also add Colorado tenant screening disclosures and eviction-filing redaction (2027-01-01), Tennessee limit on lease bans of lawful firearms (2027-01-01), California AB 2025 label on digitally altered listing photos and AB 747 / AB 2042 eviction service rules, Virginia anti-retaliation and casualty-termination steps (2027-01-01). Read each statute; secondary lists (shukrentals.com, attorneydavid.com, isba.org, search 2026-12-17) are leads only. Ship before 2027-01-01 or drop the urgency line."
 
 [[item]]
 id = "B049"
@@ -494,3 +494,83 @@ demand = "BiggerPockets forum 899, topic 1301942 (about 19 days old on 2026-12-1
 score = 4
 status = "idea"
 note = "Scout 2026-12-10. Needs Tao: post as a person, disclose 'I run Citata.ai', follow the forum's self-promotion rule. Agent drafts the reply only."
+
+[[item]]
+id = "B051"
+hypothesis = "H07"
+kind = "refresh"
+title = "Refresh /guides/why-owner-leads-are-dropping with a dated table of every published 'share of owner leads from AI' number (source, sample, method, date)"
+demand = "AI visibility 2026-12-14: Claude cites this guide in 5 of 56 non-brand answers (pm-leads-decline, pm-owner-search), our most-cited page, but names no company. Published numbers now disagree: Goodjuju 'about 11%' of owner leads from AI across its clients, 'almost 60%' from Google (gogoodjuju.com/chatgpt-business-profile-property-management, 2026-12-14); Fast Company 1.6% tracked, 4-8% adjusted; another vendor 3.4% in the fall; another 'under 6%' (search 2026-12-17)."
+score = 8
+status = "idea"
+note = "Scout 2026-12-17. Read each source page in the tick and quote it with its date and sample size; vendor numbers stay vendor claims. Add one line with our own number (AI referral sessions vs all sessions, Analytics Engine, 30 days). Put a short answer and our name in the first 2 lines, so the cited page can also name us. Also update /library/ai-lead-share-property-management or merge it into the guide (B044 rule)."
+
+[[item]]
+id = "B052"
+hypothesis = "H07"
+kind = "refresh"
+title = "Section 8 funding refresh: stopgap signed 2026-12-12 funds HUD to 2027-03-19; FY2027 Annual Adjustment Factors (Federal Register 2026-25534, 2026-12-16); HOTMA rules from 2027-01-01"
+demand = "/guides/section-8-funding-2027 is 1 of only 6 non-library URLs Google indexes (W51); /guides/section-8-rent-limits/payment-standard-cuts-2026 got a ChatGPT click on 2026-12-02. Our pages still name 2026-12-11 as the stopgap end. NAHRO: CR signed 2026-12-12, HUD funded through 2027-03-19 at about FY2026 rates. HUD FY2027 AAFs published 2026-12-16. HACLA: no EHV money from 2027-01-01. Decatur HA: back to 110% payment standard for 2027."
+score = 8
+status = "idea"
+note = "Scout 2026-12-17. H01 is invalidated: refresh pages that already earn index or clicks, no new metro pages. Read nahro.org, federalregister.gov 2026-25534 and the HACLA notice. Change the 2-line answer, the 'checked on' date and the shortfall tracker rows. HOTMA: say only what the HUD notice says (one source conflicts)."
+
+[[item]]
+id = "B053"
+hypothesis = "H07"
+kind = "research"
+title = "Whose reviews does ChatGPT show for property managers? Open the ChatGPT profile card of each company AI names in our 50-city index and record the review source (Google, Yelp, none), rating and count"
+demand = "Goodjuju checked 23 companies in 6 cities on 2026-12-12: all 23 cards showed Google reviews, 0 Yelp; early non-PM tests showed Yelp and a Yelp 'Get Quote' button (gogoodjuju.com/chatgpt-business-profile-property-management, new 2026-12-14). ClearLead re-dated its 'claim your business in ChatGPT' post 2026-12-12. Our B031 guide (live) has no card data. 50 cities x 3 names = about 150 cards: 6x their sample."
+score = 8
+status = "idea"
+note = "Scout 2026-12-17. Needs a logged-in ChatGPT browser (browser-use, Chrome Agents). Ask as an owner would, same prompt as the H03 index, record the date. Ship as a dated section in the B031 guide plus a CSV under business/marketing/ai-visibility/. Hide no names (all public), but no reviews quoted. If the browser is blocked, put it in Asks for Tao."
+
+[[item]]
+id = "B054"
+hypothesis = "H03"
+kind = "research"
+title = "Lighthouse Agentic Browsing check of property manager websites: pass counts for the companies AI names in our 50-city index vs a sample it does not name"
+demand = "PMW (2026-12-14, /blog/pmw-built-for-ai-search) builds new sites 'to earn a perfect score on the Agentic Browsing check in Google PageSpeed Insights'. Lighthouse docs (developer.chrome.com/docs/lighthouse/agentic-browsing): experimental category, pass counts not 0-100, audits for accessibility tree, layout shift, WebMCP, llms.txt. No public PM data exists. It tests a vendor claim with our own answer data, like B045."
+score = 7
+status = "idea"
+note = "Scout 2026-12-17. Run Lighthouse locally (Chrome 150 or later), --only-categories for agentic browsing; log the Lighthouse version. Report pass counts, not a made-up score. Research page gets a cover (brand/IMAGES.md section 7). Pitch to debugbear.com and the H03 list. Say plainly if named and not-named sites score the same."
+
+[[item]]
+id = "B055"
+hypothesis = "H12"
+kind = "refresh"
+title = "Refresh /guides/geo-agencies-for-property-management: re-check every price, add Skyfield Digital and Aergos, add the 2026-12-14 counts of who AI names"
+demand = "AI visibility 2026-12-14, action 3: pm-geo-cost 0 of 4 for us (2 of 4 on 2026-11-30); AI cites clearleaddigital.com 4 of 4 and skyfielddigital.com 3 of 4. The guide says 'Updated 2026-11-03'. It got a ChatGPT referral on 2026-11-23 and 15 AI bot fetches in the week to 2026-12-14 (top page)."
+score = 8
+status = "live"
+note = "Scout 2026-12-17. H12 window ends 2026-12-30: ship this week. Apply competitors.toml [rule] to Skyfield Digital and Aergos before you list them as PM agencies. Our own entry disclosed, prices from business/offers.toml only."
+
+[[item]]
+id = "B056"
+hypothesis = "H04"
+kind = "fix"
+title = "Indexing triage for the 50 Section 8 metro pages: keep the pages with unique local data indexable, fold the rest into one metro table page (301), and give each kept page 3 local facts the others lack"
+demand = "W51 report: 49 of 50 metro pages 'crawled, not indexed'; they share 90-91% of their text (boston vs orange-county-ca 0.90). Whole sitemap: 24 of 459 URLs indexed (5.2%). The metro pages brought all 33 GSC clicks before 2026-10-30."
+score = 7
+status = "idea"
+note = "Scout 2026-12-17. A URL change on a live page: list the 301s in the tick log and keep the old URLs in the sitemap diff for 30 days. Measure: indexed count of kept metro pages in GSC URL Inspection after 14 days. Library pace (8 a day) is Tao's call: Asks for Tao, not this item."
+
+[[item]]
+id = "B057"
+hypothesis = "H08"
+kind = "syndication"
+title = "Republish the refreshed why-owner-leads-are-dropping guide (after B051) on LinkedIn and Medium with a canonical link"
+demand = "Our most-cited page (Claude 5 of 56 non-brand answers, 2026-12-14). H08 has 0 republished pieces; ICE priority 192 (2nd with H03)."
+score = 5
+status = "idea"
+note = "Scout 2026-12-17. After B051 ships. LinkedIn post as Tao needs Tao (Asks for Tao); Medium can use the Citata account if one exists in business/accounts.toml. Count referral sessions from medium.com and linkedin.com for 30 days."
+
+[[item]]
+id = "B058"
+hypothesis = "H05"
+kind = "ugc"
+title = "Disclosed BiggerPockets reply: 'What repair limit should my property manager have without asking me?' with a link to our agreement review page"
+demand = "BiggerPockets forum 899 (Rental Property Management), owner thread on repair approval limits, a reply cites about $500 without owner consent (search 2026-12-17). Our /library/property-management-agreement-owner-review covers repair limits."
+score = 4
+status = "idea"
+note = "Scout 2026-12-17. Needs Tao: post as a person, disclose 'I run Citata.ai', follow the forum rule. Agent drafts only. Pairs with B050."

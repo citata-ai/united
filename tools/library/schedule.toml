@@ -12,7 +12,13 @@ days = 21
 per_day = 8
 
 [[phase]]
-per_day = 16 # until the drafts run out
+days = 27 # 2026-11-17 to 2026-12-13
+per_day = 16
+
+# Tao, 2026-12-14: 4 a day. Google indexes 0 of the library articles published in Nov-Dec
+# (GSC audit 2026-12-14, business/marketing/reports/2026-12-14-library-index.md).
+[[phase]]
+per_day = 4 # until the drafts run out
 
 [covers]
 per_run = 4      # covers.sh runs every 2 hours
