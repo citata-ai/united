@@ -3,10 +3,10 @@ title: "HUD-VASH for Landlords: Renting to Veterans With VA Support — Citata.a
 description: "A HUD-VASH voucher works like a regular Housing Choice Voucher for the landlord, plus a VA case manager. Here are the rule changes, inspections and how to list a unit."
 headline: "HUD-VASH Vouchers: A Landlord's Guide"
 dek: "Same HAP contract and inspection, plus a VA case manager you can call."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-17"
+updated: "2026-12-17"
 answer: "For the landlord, a HUD-VASH voucher is a Housing Choice Voucher: the PHA inspects the unit, signs the HAP contract and pays its part of the rent to you. The VA adds a case manager who supports the veteran and can help you solve tenancy problems. HUD's 2024 HUD-VASH notice also allows leases shorter than 1 year, pre-inspected units, and PHA exception payment standards up to 120% of the FMR."
-visible: false
+visible: true
 cluster: "section-8"
 kind: "guide"
 priority: 3
