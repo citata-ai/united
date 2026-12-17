@@ -362,6 +362,16 @@ learned = "Measure 2026-12-07: AI sessions to comparison pages since 2026-11-18:
 status = "running"
 
 [[experiment]]
+id = "H12-E2"
+hypothesis = "H12"
+start = "2026-12-17"
+actions = ["B055 (2026-12-17): refresh of /guides/geo-agencies-for-property-management (ChatGPT click 2026-11-23, 15 AI bot fetches in the week to 2026-12-14). Re-read 9 price pages on 2026-12-17: no price changed since 2026-11-03 (ClearLead $1,199/$1,699/$2,299, now 'no setup fee'; Goodjuju $1,185-$7,930, 15 days' notice; PMW $99, bundles $145-$1,995; Fourandhalf $349/$699/$1,199 plus setup; Teramok $8K-$25K, SEO and AI search from $3,000; Digible SEO $450-$1,200; FirstIndex $2,000 or $1,500 on 12 months). Added Skyfield Digital (general GEO agency, PM is 1 of 143 industry pages, 0 PM case studies, $1,500-$10,000/mo; competitors.toml rule: not direct) and Aergos (self-serve software, $99/$299/$499/mo; not an agency). New table: names in the 16 pm-geo agency answers of 2026-12-14 (ChatGPT, Claude; first 5 names per answer): ClearLead 4, Goodjuju 3, Fourandhalf, Upkeep, ApartmentSEO, PMW, Aergos, Citata.ai 2 each. New FAQ on Skyfield and Aergos, answer and description dated 2026-12-17."]
+urls = ["https://citata.ai/guides/geo-agencies-for-property-management"]
+result = 0
+learned = "Measure: AI sessions to this URL to 2026-12-30 (H12 window), pm-geo-cost and pm-geo-small mentions and cites in the 2026-12-21 and 2026-12-28 visibility runs."
+status = "running"
+
+[[experiment]]
 id = "H13-E1"
 hypothesis = "H13"
 start = "2026-12-07"
