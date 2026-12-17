@@ -28,8 +28,11 @@ Steps:
 Reply only with the image path."
   timeout -k 10 600 omp -p --no-session --config /tmp/omp-img.yml --auto-approve --max-time 8m --model gemini-3-flash "$ask" > "$d/log.txt" 2>&1
   if [ ! -s "$d/$slug.png" ] || [ ! -s "$d/alt.txt" ]; then
-    fails=$((fails + 1)); log "FAIL $slug ($(grep -oE '429|RESOURCE_EXHAUSTED|quota' "$d/log.txt" | head -1))"
-    [ $fails -ge 2 ] && { log "2 fails in a row, stop (quota?)"; break; }
+    # Log known rejection reasons only; never copy account links or raw responses.
+    reason=$(grep -oE 'TOS_VIOLATION|Account verification required|Verify your account|unknown provider for model default|403|429|RESOURCE_EXHAUSTED|quota' "$d/log.txt" | awk '!seen[$0]++' | paste -sd ';' -)
+    [ -n "$reason" ] || reason="image or alt missing; see $d/log.txt"
+    fails=$((fails + 1)); log "FAIL $slug ($reason)"
+    [ $fails -ge 2 ] && { log "2 fails in a row, stop"; break; }
     continue
   fi
   fails=0
