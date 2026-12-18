@@ -3,10 +3,10 @@ title: "Illinois Rent Increase Notice Rules: 30 Days, No Rent Control — Citata
 description: "Illinois bans local rent control under 50 ILCS 825 and sets no state cap. A month-to-month tenancy ends with 30 days' written notice under 735 ILCS 5/9-207."
 headline: "Illinois Rent Increase and Notice Rules for Landlords"
 dek: "The Rent Control Preemption Act and the Eviction Act notice rules, read on ilga.gov on 2026-10-20."
-published: "2026-10-19"
-updated: "2026-10-20"
+published: "2026-12-18"
+updated: "2026-12-18"
 answer: "Illinois sets no state cap on rent increases, and the Rent Control Preemption Act (50 ILCS 825) bars every local government, home rule cities included, from controlling the amount of rent. State statutes set no separate rent increase notice. A landlord ends a month-to-month tenancy with 30 days' written notice (735 ILCS 5/9-207(b)), so most landlords use that window to change rent. In a fixed-term lease, rent stays as written unless the lease allows a change. Chicago adds its own ordinance."
-visible: false
+visible: true
 cluster: "state-law"
 kind: "data"
 priority: 3
@@ -23,12 +23,12 @@ faq:
   - q: "Can Chicago cap rent increases?"
     a: "No. The Rent Control Preemption Act bars home rule units from regulating the amount of rent (50 ILCS 825/10). Chicago can still set other landlord-tenant rules in its Residential Landlord and Tenant Ordinance."
 sources:
-  - label: "Illinois General Assembly: 50 ILCS 825/5 Rent control prohibited (read 2026-10-20)"
-    url: "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=005008250K5"
+  - label: "Illinois General Assembly: 50 ILCS 825/5 Rent control prohibited (rechecked 2026-12-16)"
+    url: "https://www.ilga.gov/Documents/legislation/ilcs/documents/005008250K5.htm"
   - label: "Illinois General Assembly: 50 ILCS 825/10 Home rule preemption (read 2026-10-20)"
     url: "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=005008250K10"
-  - label: "Illinois General Assembly: 735 ILCS 5/9-207 Notice to terminate tenancy for less than a year (read 2026-10-20)"
-    url: "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=073500050K9-207"
+  - label: "Illinois General Assembly: 735 ILCS 5/9-207 Notice to terminate tenancy for less than a year (rechecked 2026-12-16)"
+    url: "https://www.ilga.gov/Documents/legislation/ilcs/documents/073500050K9-207.htm"
   - label: "Illinois General Assembly: 735 ILCS 5/9-205 Notice to terminate tenancy from year to year (read 2026-10-20)"
     url: "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=073500050K9-205"
   - label: "Illinois General Assembly: 735 ILCS 5/9-207.5 Termination of bona fide leases in foreclosure (read 2026-10-20)"

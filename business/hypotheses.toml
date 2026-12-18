@@ -352,6 +352,14 @@ urls = ["https://citata.ai/guides/section-8-rent-limits/payment-standard-cuts-20
 status = "running"
 
 [[experiment]]
+id = "H07-E9"
+hypothesis = "H07"
+start = "2026-12-18"
+actions = ["B052 (2026-12-18): refresh of /guides/section-8-rent-limits/section-8-funding-2027 (1 of 6 non-library URLs Google indexes, W51). Read 2026-12-18: Federal Register 2026-25534 (FY2027 AAFs, effective 2026-12-16; not used for tenant-based or project-based vouchers; 2027 Renewal Funding Inflation Factors come after FY27 HUD appropriations), Federal Register 2026-25220 (2027 OCAFs, anniversaries from 2027-02-11), NAHRO 2026-12-14 (H.R. 1520 to 2027-03-19, 120th Congress meets 2027-01-03), NAHRO 2026-12-08 (December HAP in housing agency accounts). New section 'rent factors' with a table, 2 FAQs, 3 rows in the dates table, checked date 2026-12-18, llms.txt line rewritten (was still 2026-12-11). Not used: HOTMA (the NAHRO 2026-12-14 delay covers CPD programs only, no HCV source read), HACLA EHV (no primary notice found this run). Measure: AI clicks and Google impressions to the URL, ll-s8 prompts in the next visibility run."]
+urls = ["https://citata.ai/guides/section-8-rent-limits/section-8-funding-2027"]
+status = "running"
+
+[[experiment]]
 id = "H12-E1"
 hypothesis = "H12"
 start = "2026-12-07"
@@ -359,6 +367,16 @@ actions = ["B041 (2026-12-07): refreshed and published the draft /guides/propert
 urls = ["https://citata.ai/guides/property-management-website-vendors-compared"]
 result = 2
 learned = "Measure 2026-12-07: AI sessions to comparison pages since 2026-11-18: 4, all ChatGPT (property-management-marketing-agencies 2026-11-22, 11-26, 12-03; geo-agencies-for-property-management 2026-11-23). In the H12 window (30 days to 2026-12-30): 1 so far (2026-12-03), 23 days left; kill line is under 3. pm-geo prompts: ChatGPT names us in 3 of 24 answers and cites geo-agencies-for-property-management in 3. Measure 2026-12-14: 2 AI sessions to comparison pages in the H12 window (2026-12-03, 2026-12-09, both property-management-marketing-agencies, ChatGPT); 16 days left, kill line under 3. Other ChatGPT sessions this week went to non-comparison pages (doors-per-employee-benchmark 1, property-management-fees-chicago 2) and do not count for H12."
+status = "running"
+
+[[experiment]]
+id = "H12-E2"
+hypothesis = "H12"
+start = "2026-12-17"
+actions = ["B055 (2026-12-17): refresh of /guides/geo-agencies-for-property-management (ChatGPT click 2026-11-23, 15 AI bot fetches in the week to 2026-12-14). Re-read 9 price pages on 2026-12-17: no price changed since 2026-11-03 (ClearLead $1,199/$1,699/$2,299, now 'no setup fee'; Goodjuju $1,185-$7,930, 15 days' notice; PMW $99, bundles $145-$1,995; Fourandhalf $349/$699/$1,199 plus setup; Teramok $8K-$25K, SEO and AI search from $3,000; Digible SEO $450-$1,200; FirstIndex $2,000 or $1,500 on 12 months). Added Skyfield Digital (general GEO agency, PM is 1 of 143 industry pages, 0 PM case studies, $1,500-$10,000/mo; competitors.toml rule: not direct) and Aergos (self-serve software, $99/$299/$499/mo; not an agency). New table: names in the 16 pm-geo agency answers of 2026-12-14 (ChatGPT, Claude; first 5 names per answer): ClearLead 4, Goodjuju 3, Fourandhalf, Upkeep, ApartmentSEO, PMW, Aergos, Citata.ai 2 each. New FAQ on Skyfield and Aergos, answer and description dated 2026-12-17."]
+urls = ["https://citata.ai/guides/geo-agencies-for-property-management"]
+result = 0
+learned = "Measure: AI sessions to this URL to 2026-12-30 (H12 window), pm-geo-cost and pm-geo-small mentions and cites in the 2026-12-21 and 2026-12-28 visibility runs."
 status = "running"
 
 [[experiment]]
@@ -370,3 +388,13 @@ urls = []
 result = 0
 learned = "Baseline before the fix. Claude brand-reviews answers state our prices right in 0 of 2 on 2026-12-07 and 0 of 2 on 2026-12-14; both quote the Clutch rate '$50-$99 an hourly rate'. Profiles not changed yet, so the kill rule does not start."
 status = "planned"
+
+[[experiment]]
+id = "H13-E2"
+hypothesis = "H13"
+start = "2026-12-16"
+actions = ["B043: 'Does Citata.ai publish prices?' answer on /about (section, facts row, FAQPage JSON-LD) and /property-management (FAQ, JSON-LD); price paragraph in llms.txt; text built from offers.json, landing/prices.test.ts keeps it equal"]
+urls = ["https://citata.ai/about#prices", "https://citata.ai/property-management", "https://citata.ai/llms.txt"]
+result = 0
+learned = "Site-side fix only; Clutch and G2 still show the hourly rate (H13-E1, needs Tao). Measure on the next Monday run: Claude brand-review answers with the right price, k of 4."
+status = "running"

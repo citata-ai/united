@@ -3,10 +3,10 @@ title: "In-House Maintenance vs Outside Vendors for PM Companies — Citata.ai"
 description: "When does an in-house maintenance tech pay off for a property management company? Tech cost from BLS data, a break-even door count, insurance, licenses and conflicts."
 headline: "In-House Maintenance Team or Outside Vendors?"
 dek: "One technician costs more than the wage. The door count decides if the hire pays."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-18"
+updated: "2026-12-18"
 answer: "An in-house technician pays off when you have enough routine, non-licensed work to fill most of the tech's paid hours. The BLS median wage for general maintenance and repair workers was $49,590 in May 2025, and benefits add about 30% of total cost for the average private employer. In our worked example, one tech breaks even against a $95-an-hour vendor at about 340 doors. Keep licensed trades with outside vendors and disclose any profit to owners."
-visible: false
+visible: true
 cluster: "pm-business"
 kind: "comparison"
 priority: 3

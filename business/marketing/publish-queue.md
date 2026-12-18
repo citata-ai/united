@@ -131,3 +131,24 @@ Pages that went to stage and then to prod. Rule: `docs/growth-loop.md` "Publish 
 
 - B045 needs a Google rank source per city (SERP API or Ahrefs/Semrush access) for the "Google rank 1 vs AI" test. Without it only the homepage part can ship.
 - Still open: B012 Bing Webmaster key, B038 ChatGPT Business Hub claim, H13 Clutch and G2 prices, H10 pitches.
+
+## Tick 2026-12-16 (B043 prices answer)
+
+- https://citata.ai/about#prices, https://citata.ai/property-management, https://citata.ai/llms.txt. H13 (H13-E2). "Does Citata.ai publish prices?" answer, facts row and FAQPage JSON-LD, text built from `landing/src/data/offers.json` (no price change). On stage. Not merged to `main` by this run (touches price text: publish rule). The library publisher (`tools/library/publish.sh`) merges `stage` into `main` at 14:00 and 22:00, so it may ride with the next batch; prices are the same as on the home page.
+
+## Asks for Tao (tick 2026-12-16)
+
+- H13: update Clutch (The Manifest copies it) and G2 to Starter $750/mo, Growth $2,000/mo, free audit; remove the $50-$99 hourly rate. Our site now says an hourly rate is out of date.
+- Still open: B045 Google rank source per city, B012 Bing Webmaster key, B038 ChatGPT Business Hub claim, H10 pitches.
+
+## Tick 2026-12-17 (B055 GEO agency guide)
+
+- https://citata.ai/guides/geo-agencies-for-property-management. H12 (H12-E2). Prices re-checked 2026-12-17 (no change), Skyfield Digital and Aergos added, AI names 2026-12-14. Live 2026-12-17 (merge b589828, smoke check 200/301).
+
+## Tick 2026-12-18 (B052 Section 8 funding refresh)
+
+- https://citata.ai/guides/section-8-rent-limits/section-8-funding-2027 and https://citata.ai/llms.txt. H07 (H07-E9). New "2027 rent factors" section (AAF FR 2026-25534, OCAF FR 2026-25220, renewal factor after FY27 funding), December HAP status, 120th Congress date, 2 FAQs, checked 2026-12-18.
+
+## Asks for Tao (tick 2026-12-18)
+
+- No new ask. Still open: H13 Clutch and G2 prices, B045 Google rank source per city, B012 Bing Webmaster key, B038 ChatGPT Business Hub claim, H10 pitches.
