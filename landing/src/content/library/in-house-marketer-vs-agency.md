@@ -3,10 +3,10 @@ title: "In-House Marketer or Agency for a Property Management Company? — Citat
 description: "A marketing specialist costs about $112,500 a year with benefits at the BLS median; agency plans cost $14,000–$54,000. Compare tasks, hybrids and door counts."
 headline: "In-House Marketer or Agency for a PM Company"
 dek: "Compare the full cost of a hire with an agency plan, then split the tasks."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-18"
+updated: "2026-12-18"
 answer: "For most property management companies under a few hundred doors, an agency or a part-time specialist costs less than a full-time marketer. The BLS median wage for marketing specialists was $78,760 in May 2025; with benefits at 30% of pay, that is about $112,500 a year. Agency SEO plans we checked cost $14,220 to $53,520 a year. A hybrid works well: one in-house person owns reviews, content facts and lead follow-up, and an agency handles technical SEO and ads."
-visible: false
+visible: true
 cluster: "pm-marketing"
 kind: "comparison"
 priority: 3
