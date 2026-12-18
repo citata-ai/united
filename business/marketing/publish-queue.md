@@ -147,7 +147,7 @@ Pages that went to stage and then to prod. Rule: `docs/growth-loop.md` "Publish 
 
 ## Tick 2026-12-18 (B052 Section 8 funding refresh)
 
-- https://citata.ai/guides/section-8-rent-limits/section-8-funding-2027 and https://citata.ai/llms.txt. H07 (H07-E9). New "2027 rent factors" section (AAF FR 2026-25534, OCAF FR 2026-25220, renewal factor after FY27 funding), December HAP status, 120th Congress date, 2 FAQs, checked 2026-12-18.
+- https://citata.ai/guides/section-8-rent-limits/section-8-funding-2027 and https://citata.ai/llms.txt. H07 (H07-E9). New "2027 rent factors" section (AAF FR 2026-25534, OCAF FR 2026-25220, renewal factor after FY27 funding), December HAP status, 120th Congress date, 2 FAQs, checked 2026-12-18. Live 2026-12-18 (merge 355828f, smoke check 200/301).
 
 ## Asks for Tao (tick 2026-12-18)
 
