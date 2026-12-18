@@ -83,6 +83,7 @@ Each weekly run also appends one `measure` entry to `business/journal/citata.tom
 | 2026-12-15 | Guides /guides/section-8-rent-limits/payment-standard-cuts-2026 and /section-8-funding-2027 (B046, H07-E8): second stopgap H.R. 1520 (signed 2026-12-12, HUD at 2026 rates to 2027-03-19), answer first, visible checked-on date; live 2026-12-15 | refresh |
 | 2026-12-16 | Prices answer (B043, H13-E2): "Does Citata.ai publish prices?" on /about (section, facts row, FAQPage JSON-LD) and /property-management (FAQ, JSON-LD), price paragraph in llms.txt, all from offers.json; on stage | fix |
 | 2026-12-17 | Guide /guides/geo-agencies-for-property-management (B055, H12-E2): 9 price pages re-checked (no change since 2026-11-03), Skyfield Digital and Aergos added with the competitor rule, table of who ChatGPT and Claude name in 16 agency answers on 2026-12-14; live 2026-12-17 | refresh |
+| 2026-12-18 | Guide /guides/section-8-rent-limits/section-8-funding-2027 (B052, H07-E9): FY2027 AAFs (FR 2026-25534, not for vouchers), 2027 OCAFs (FR 2026-25220, from 2027-02-11), renewal factor waits for FY27 funding, December HAP status (NAHRO), 120th Congress date; llms.txt line refreshed; on stage | refresh |
 
 Technical score after the deploy: 58 → 72/100. Open items from the audit: page dates and author in markup, About page, WebSite schema, Wikidata / LinkedIn / Crunchbase in `sameAs`.
 
