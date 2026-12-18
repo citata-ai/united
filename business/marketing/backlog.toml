@@ -512,7 +512,7 @@ kind = "refresh"
 title = "Section 8 funding refresh: stopgap signed 2026-12-12 funds HUD to 2027-03-19; FY2027 Annual Adjustment Factors (Federal Register 2026-25534, 2026-12-16); HOTMA rules from 2027-01-01"
 demand = "/guides/section-8-funding-2027 is 1 of only 6 non-library URLs Google indexes (W51); /guides/section-8-rent-limits/payment-standard-cuts-2026 got a ChatGPT click on 2026-12-02. Our pages still name 2026-12-11 as the stopgap end. NAHRO: CR signed 2026-12-12, HUD funded through 2027-03-19 at about FY2026 rates. HUD FY2027 AAFs published 2026-12-16. HACLA: no EHV money from 2027-01-01. Decatur HA: back to 110% payment standard for 2027."
 score = 8
-status = "idea"
+status = "staged"
 note = "Scout 2026-12-17. H01 is invalidated: refresh pages that already earn index or clicks, no new metro pages. Read nahro.org, federalregister.gov 2026-25534 and the HACLA notice. Change the 2-line answer, the 'checked on' date and the shortfall tracker rows. HOTMA: say only what the HUD notice says (one source conflicts)."
 
 [[item]]

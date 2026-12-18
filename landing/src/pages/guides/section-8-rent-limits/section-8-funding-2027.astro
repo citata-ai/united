@@ -2,6 +2,7 @@
 // Backlog B020, hypothesis H01: will Section 8 keep paying landlords in 2027? FY2027 funding status and shortfall rules.
 // Facts read 2026-10-28 from CRS R49341, HUD Notices PIH 2026-12 (Rev. 2) and PIH 2026-25, the HUD 2026 Budget
 // Management Letter, 24 CFR 982.454 and NAHRO (2026-10-19). Second stopgap (H.R. 1520) added 2026-12-15 (B046).
+// B052 (2026-12-18): FY2027 AAFs (FR 2026-25534), 2027 OCAFs (FR 2026-25220), December HAP status and CR read from NAHRO.
 // Refresh when Congress passes full-year FY2027 THUD funding.
 // Rules: answer first, ASD-STE100, sources, no legal advice, Fair Housing (no text about who should rent where).
 import Guide from "../../../layouts/Guide.astro";
@@ -11,7 +12,7 @@ import { hud, stopgap } from "../../../data/payment-standard-cuts.ts";
 
 const path = "/guides/section-8-rent-limits/section-8-funding-2027";
 const published = "2026-10-28";
-const checked = "2026-12-15";
+const checked = "2026-12-18";
 
 const s = {
   crs: {
@@ -29,6 +30,22 @@ const s = {
   cfr454: {
     label: "eCFR: 24 CFR 982.454, termination of HAP contract: insufficient funding",
     url: "https://www.ecfr.gov/current/title-24/subtitle-B/chapter-IX/part-982/subpart-H/section-982.454",
+  },
+  nahroCr: {
+    label: "NAHRO: CR extends HUD funding through March as court pauses eligibility rule (2026-12-14)",
+    url: "https://www.nahro.org/news/cr-extends-hud-funding-through-march-as-court-pauses-eligibility-rule/",
+  },
+  nahroHap: {
+    label: "NAHRO: HUD December HCV Housing Assistance Payments status (2026-12-08)",
+    url: "https://www.nahro.org/news/hud-december-hcv-housing-assistance-payments-status/",
+  },
+  aaf: {
+    label: "Federal Register: Section 8 HAP Program, Annual Adjustment Factors, FY2027 (2026-25534, 2026-12-16)",
+    url: "https://www.federalregister.gov/documents/2026/12/16/2026-25534/section-8-housing-assistance-payments-program-annual-adjustment-factors-fiscal-year-2027",
+  },
+  ocaf: {
+    label: "Federal Register: Notice of Certain Operating Cost Adjustment Factors for 2027 (2026-25220, 2026-12-11)",
+    url: "https://www.federalregister.gov/documents/2026/12/11/2026-25220/notice-of-certain-operating-cost-adjustment-factors-for-2027",
   },
   nahro: {
     label: "NAHRO: Congress faces year-end HUD funding decisions as key PHA deadlines approach (2026-10-19)",
@@ -60,6 +77,14 @@ const fm = {
       a: `Only in part. The first continuing resolution (P.L. 119-103) ended on ${stopgap.firstEnd}. A second one (${stopgap.bill}, signed ${stopgap.signed}) funds HUD at FY2026 rates through ${stopgap.end}. Congress has not passed full-year FY2027 HUD funding.`,
     },
     {
+      q: "Did housing authorities get December 2026 HAP money?",
+      a: "Yes, in most cases. HUD told NAHRO that all December HAP \"should be in housing agency accounts\", with exceptions where a shortfall came up recently or where a housing authority disputes the amount (NAHRO, 2026-12-08).",
+    },
+    {
+      q: "Do the FY2027 Annual Adjustment Factors raise my voucher rent?",
+      a: "No. The FY2027 AAFs (effective 2026-12-16) adjust contract rents only for older Section 8 contracts: New Construction, Substantial Rehabilitation, Moderate Rehabilitation, Loan Management Set-Aside and Property Disposition. HUD says AAFs \"are not used to adjust rents in the Tenant-Based or the Project-Based Voucher programs\" (Federal Register 2026-25534).",
+    },
+    {
       q: "Can a housing authority stop paying my HAP because of a budget shortfall?",
       a: "A housing authority may terminate a HAP contract if it determines, under HUD requirements, that its funding is insufficient (24 CFR 982.454). HUD Notice PIH 2026-12 says preventing terminations is HUD's highest priority and that HUD would approve terminations only in \"extremely rare circumstances\". HUD also says it cannot guarantee funds for all shortfalls.",
     },
@@ -80,12 +105,13 @@ const fm = {
       a: "It asked for $35.565 billion for voucher renewals, and language to stop reissuing vouchers on turnover except in some cases (CRS R49341). The House committee bill (H.R. 9170) gives $35.453 billion and does not include that limit.",
     },
   ],
-  sources: [stopgap.source, stopgap.summary, s.crs, hud.notice, s.pih25, hud.source, s.cfr454, s.cfr453, src.cfr505, s.nahro],
+  sources: [stopgap.source, stopgap.summary, s.nahroCr, s.nahroHap, s.aaf, s.ocaf, s.crs, hud.notice, s.pih25, hud.source, s.cfr454, s.cfr453, src.cfr505, s.nahro],
 };
 
 const headings = [
-  { depth: 2, slug: "status", text: "FY2027 Section 8 funding status on 2026-12-15" },
+  { depth: 2, slug: "status", text: `FY2027 Section 8 funding status on ${checked}` },
   { depth: 2, slug: "numbers", text: "FY2027 voucher funding: request, House bill, 2026 level" },
+  { depth: 2, slug: "factors", text: "2027 rent factors: AAF, OCAF and the renewal factor" },
   { depth: 2, slug: "hap", text: "Can a housing authority stop HAP payments?" },
   { depth: 2, slug: "shortfall", text: "What a housing authority in shortfall may do" },
   { depth: 2, slug: "ehv", text: "Emergency Housing Vouchers end on 2026-12-31" },
@@ -100,22 +126,29 @@ const headings = [
   headings={headings}
   section={{ name: "Section 8 rent limits", href: "/guides/section-8-rent-limits", note: "HUD FY2027 data for landlords" }}
   about={["Section 8 Housing Choice Voucher program", "Housing assistance payment", "United States federal budget"]}
-  method={`How we made this page: AI agents read the CRS report, the HUD notices and the regulation linked below, and we quote them. Last checked ${checked}. Congress can change FY2027 funding at any time; we refresh this page when it does. This page is not legal advice.`}
+  method={`How we made this page: AI agents read the CRS report, the HUD and Federal Register notices, NAHRO and the regulation linked below, and we quote them. Last checked ${checked}. Congress can change FY2027 funding at any time; we refresh this page when it does. This page is not legal advice.`}
 >
-  <h2 id="status">FY2027 Section 8 funding status on 2026-12-15</h2>
+  <h2 id="status">FY2027 Section 8 funding status on {checked}</h2>
   <p>
     Section 8 funding for FY2027 runs on a stopgap law. The Continuing Appropriations and Extensions Act, 2027 (H.R. 6500,
-    P.L. 119-103) became law on 2026-09-02. It funds HUD through 2026-12-11. CRS says it funds HUD programs "at the same
+    P.L. 119-103) became law on 2026-09-02. It funded HUD through 2026-12-11. CRS says it funds HUD programs "at the same
     rate and under the same conditions as in FY2026, with some exceptions".
   </p>
   <p>
     On {stopgap.signed} the President signed a second stopgap, {stopgap.bill} (<a href={stopgap.source.url}>White
     House</a>). It extends the same terms through {stopgap.end}. The <a href={stopgap.summary.url}>House Appropriations
-    Committee summary</a> lists no new section for Housing Choice Vouchers.
+    Committee summary</a> lists no new section for Housing Choice Vouchers. NAHRO (<a href={s.nahroCr.url}>2026-12-14</a>)
+    says the law gives "greater near-term stability" but "does not resolve final HUD funding levels".
+  </p>
+  <p>
+    December payments went out. HUD told NAHRO that all December 2026 HAP "should be in housing agency accounts". The
+    exceptions: a housing authority with a recent shortfall, or one that disputes the amount (<a href={s.nahroHap.url}>NAHRO,
+    2026-12-08</a>).
   </p>
   <ul>
     <li><strong>House.</strong> The House Appropriations Committee approved its FY2027 HUD bill, H.R. 9170, on 2026-06-03 (CRS).</li>
     <li><strong>Senate.</strong> At the time of the CRS report (2026-09-03), the Senate Appropriations Committee had no FY2027 HUD bill.</li>
+    <li><strong>New Congress.</strong> The 119th Congress ends in early January. The 120th Congress meets on 2027-01-03 and must finish FY2027 HUD funding (NAHRO).</li>
     <li><strong>Next step.</strong> Congress must act by {stopgap.end}: a full-year bill or a third stopgap.</li>
   </ul>
 
@@ -146,6 +179,27 @@ const headings = [
     <li><strong>Administrative fees.</strong> The House bill gives $536 million less than FY2026.</li>
     <li><strong>Turnover.</strong> The budget asked that housing authorities stop reissuing vouchers when a family leaves, except in some cases. The House bill does not include this (CRS).</li>
     <li><strong>HUD as a whole.</strong> The budget asked for $64.9 billion in net new HUD funding, 16.0% less than FY2026 (CRS).</li>
+  </ul>
+
+  <h2 id="factors">2027 rent factors: AAF, OCAF and the renewal factor</h2>
+  <p>
+    HUD published two 2027 rent factors in December 2026. Neither one changes the rent on a tenant-based voucher. The factor
+    that sets 2027 voucher budgets waits for Congress.
+  </p>
+  <table>
+    <thead>
+      <tr><th>Factor</th><th>Applies to</th><th>Date</th><th>Source</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Annual Adjustment Factors (AAF), FY2027</td><td>Contract rents in the first term of older Section 8 contracts: New Construction, Substantial Rehabilitation, Moderate Rehabilitation, Loan Management Set-Aside, Property Disposition. Not vouchers.</td><td>Effective 2026-12-16</td><td><a href={s.aaf.url}>FR 2026-25534</a></td></tr>
+      <tr><td>Operating Cost Adjustment Factors (OCAF), 2027</td><td>Project-based contracts renewed under MAHRA, and some project-based voucher contracts.</td><td>Contract anniversaries from 2027-02-11</td><td><a href={s.ocaf.url}>FR 2026-25220</a></td></tr>
+      <tr><td>Renewal Funding Inflation Factors, 2027</td><td>How much renewal money each housing authority gets for vouchers.</td><td>After Congress passes FY2027 HUD funding</td><td><a href={s.aaf.url}>FR 2026-25534</a></td></tr>
+    </tbody>
+  </table>
+  <ul>
+    <li><strong>Voucher landlords.</strong> HUD says AAFs "are not used to adjust rents in the Tenant-Based or the Project-Based Voucher programs". Your rent still goes through the housing authority's rent reasonableness check and payment standard.</li>
+    <li><strong>Project-based owners.</strong> Check which factor your HAP contract uses. AAFs apply at the contract anniversary in the months after 2026-12-16. OCAFs apply to anniversaries on or after 2027-02-11.</li>
+    <li><strong>2027 voucher budgets.</strong> HUD will publish the 2027 Renewal Funding Inflation Factors in a separate notice "following the passage of the FY27 HUD appropriations". Until then, housing authorities do not know their full 2027 renewal amount.</li>
   </ul>
 
   <h2 id="hap">Can a housing authority stop HAP payments?</h2>
@@ -206,8 +260,11 @@ const headings = [
     </thead>
     <tbody>
       <tr><td>2026-12-12</td><td>Second stopgap ({stopgap.bill}) becomes law. HUD funding continues at 2026 rates.</td><td><a href={stopgap.source.url}>White House</a></td></tr>
+      <tr><td>2026-12-16</td><td>FY2027 Annual Adjustment Factors take effect (older Section 8 contracts, not vouchers).</td><td><a href={s.aaf.url}>FR 2026-25534</a></td></tr>
       <tr><td>2026-12-31</td><td>Last day for housing authorities to move EHV families to tenant protection vouchers.</td><td><a href={s.pih25.url}>PIH 2026-25</a></td></tr>
+      <tr><td>2027-01-03</td><td>The 120th Congress meets. FY2027 HUD funding is still open.</td><td><a href={s.nahroCr.url}>NAHRO</a></td></tr>
       <tr><td>2027-01-29</td><td>Deadline for housing authorities to apply for 2026 shortfall money (Category 1).</td><td><a href={hud.notice.url}>PIH 2026-12</a></td></tr>
+      <tr><td>2027-02-11</td><td>2027 OCAFs apply to contract anniversaries on or after this date (project-based contracts).</td><td><a href={s.ocaf.url}>FR 2026-25220</a></td></tr>
       <tr><td>{stopgap.end}</td><td>Second stopgap ends. Congress passes full-year FY2027 funding or a third stopgap.</td><td><a href={stopgap.summary.url}>House summary</a></td></tr>
     </tbody>
   </table>
