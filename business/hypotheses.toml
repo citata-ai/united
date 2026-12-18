@@ -352,6 +352,14 @@ urls = ["https://citata.ai/guides/section-8-rent-limits/payment-standard-cuts-20
 status = "running"
 
 [[experiment]]
+id = "H07-E9"
+hypothesis = "H07"
+start = "2026-12-18"
+actions = ["B052 (2026-12-18): refresh of /guides/section-8-rent-limits/section-8-funding-2027 (1 of 6 non-library URLs Google indexes, W51). Read 2026-12-18: Federal Register 2026-25534 (FY2027 AAFs, effective 2026-12-16; not used for tenant-based or project-based vouchers; 2027 Renewal Funding Inflation Factors come after FY27 HUD appropriations), Federal Register 2026-25220 (2027 OCAFs, anniversaries from 2027-02-11), NAHRO 2026-12-14 (H.R. 1520 to 2027-03-19, 120th Congress meets 2027-01-03), NAHRO 2026-12-08 (December HAP in housing agency accounts). New section 'rent factors' with a table, 2 FAQs, 3 rows in the dates table, checked date 2026-12-18, llms.txt line rewritten (was still 2026-12-11). Not used: HOTMA (the NAHRO 2026-12-14 delay covers CPD programs only, no HCV source read), HACLA EHV (no primary notice found this run). Measure: AI clicks and Google impressions to the URL, ll-s8 prompts in the next visibility run."]
+urls = ["https://citata.ai/guides/section-8-rent-limits/section-8-funding-2027"]
+status = "running"
+
+[[experiment]]
 id = "H12-E1"
 hypothesis = "H12"
 start = "2026-12-07"
