@@ -152,3 +152,11 @@ Pages that went to stage and then to prod. Rule: `docs/growth-loop.md` "Publish 
 ## Asks for Tao (tick 2026-12-18)
 
 - No new ask. Still open: H13 Clutch and G2 prices, B045 Google rank source per city, B012 Bing Webmaster key, B038 ChatGPT Business Hub claim, H10 pitches.
+
+## Tick 2026-12-19 (B051 AI share of owner leads)
+
+- https://citata.ai/guides/why-owner-leads-are-dropping and https://citata.ai/guides/ai-lead-share-property-management. H07 (H07-E10). Dated table of published AI lead-share numbers (1.6% to about 11%, all from one agency), own count (11 AI visits in 30 days), Citata.ai named in the short answer. On stage.
+
+## Asks for Tao (tick 2026-12-19)
+
+- No new ask. Still open: H13 Clutch and G2 prices, B045 Google rank source per city, B012 Bing Webmaster key, B038 ChatGPT Business Hub claim, H10 pitches.
