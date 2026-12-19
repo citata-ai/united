@@ -3,10 +3,10 @@ title: "How to Integrate Doors After You Buy a PM Company — Citata.ai"
 description: "Get owner consent, tell owners first and tenants next, move trust funds with a per-tenant accounting, then migrate data on one cutover date. A 90-day plan."
 headline: "How to Integrate Doors From an Acquired Company"
 dek: "A 90-day plan for owners, tenants, trust funds and software after you close."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-19"
+updated: "2026-12-19"
 answer: "Start with the contracts: in some states you need each owner's written consent to take over a management agreement. Tell owners first, in a call or letter from a named person, and tenants next, before the next rent due date. Move trust funds and deposits with a per-tenant accounting and a signed receipt, and move all data to your software on one cutover date. Plan for some owners to leave, and track each one."
-visible: false
+visible: true
 cluster: "pm-business"
 kind: "how-to"
 priority: 3
