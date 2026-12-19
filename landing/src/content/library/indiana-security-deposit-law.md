@@ -3,10 +3,10 @@ title: "Indiana Security Deposit Law: 45-Day Return, Itemized List — Citata.ai
 description: "Indiana sets no deposit cap. Landlords mail an itemized damage list and the balance within 45 days after move-out, once the tenant gives an address. IC 32-31-3."
 headline: "Indiana Security Deposit Law for Landlords"
 dek: "IC 32-31-3-12 to -16 set a 45-day clock, 4 lawful uses and a full-refund penalty."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-18"
+updated: "2026-12-18"
 answer: "Indiana sets no cap on a security deposit in IC 32-31-3. Within 45 days after the rental agreement ends and the tenant gives back possession, the landlord delivers a written, itemized notice of deductions with the balance. The landlord is not liable until the tenant gives a mailing address in writing. If the landlord does not send the itemized list, the law treats it as agreement that no damages are due, and the full deposit must be returned, plus attorney fees and costs."
-visible: false
+visible: true
 cluster: "state-law"
 kind: "data"
 priority: 3
