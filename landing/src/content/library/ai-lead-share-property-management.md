@@ -4,7 +4,7 @@ description: "AI tools gave 3.4% of owner leads in a 35-company study (fall 2026
 headline: "What Share of Owner Leads Come From AI Search"
 dek: "One 35-company study puts AI at 3.4% of owner leads, and the share grew in 6 months."
 published: "2026-11-07"
-updated: "2026-11-07"
+updated: "2026-12-19"
 answer: "AI tools such as ChatGPT gave 3.4% of owner leads in the largest public property management study we found (Goodjuju Marketing, 35 companies, July to October 2026). That is up from 2.1% in the spring window. Google Search and Maps plus direct visits still gave 86.2% of owner leads. GA4 also misses part of the AI leads, so the true AI share is likely higher than the report shows."
 visible: true
 cluster: "ai-search"
@@ -25,6 +25,8 @@ faq:
 sources:
   - label: "Goodjuju Marketing: Property management owner lead source studies 2026 (read 2026-10-19)"
     url: "https://gogoodjuju.com/property-management-lead-source-report-2026/"
+  - label: "Goodjuju Marketing: ChatGPT business profile for property management (December 2026, read 2026-12-19)"
+    url: "https://gogoodjuju.com/chatgpt-business-profile-property-management/"
   - label: "Ahrefs: AI search traffic conversions at Ahrefs (2025-06-16)"
     url: "https://ahrefs.com/blog/ai-search-traffic-conversions-ahrefs/"
   - label: "citata.ai: AI visibility run, 50 cities x 3 engines (our data, 2026-10-19)"
@@ -67,6 +69,8 @@ AI lead share numbers differ because each study measures a different set of site
 - **Lost referrers.** Some AI apps do not pass a referrer. GA4 then files the visit as direct.
 
 The Goodjuju spring study first counted "(data not available)" as AI traffic. The fall update fixed that: it gave zero owner leads in both windows. So the spring AI share in the first report (1.6%) and the re-pulled spring share (2.1%) are not the same number. Compare like with like.
+
+A newer number needs the same care. In December 2026, Goodjuju wrote that "about 11%" of owner leads across its clients now come from AI. That page gives no sample size, dates or method, and it counts Google's AI too. So do not read 3.4% to 11% as growth. Our guide on [why owner leads are dropping](/guides/why-owner-leads-are-dropping) has a dated table of every published number we could check.
 
 ## How much AI traffic does GA4 miss?
 
