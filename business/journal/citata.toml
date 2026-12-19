@@ -575,3 +575,11 @@ kind = "site"
 title = "Section 8 funding guide refresh: 2027 AAFs, OCAFs, December HAP (B052)"
 ref = "https://citata.ai/guides/section-8-rent-limits/section-8-funding-2027"
 result = "Read FR 2026-25534 and 2026-25220 and 2 NAHRO notes on 2026-12-18. New section: FY2027 AAFs do not change voucher rents; 2027 OCAFs apply from 2027-02-11; the 2027 renewal factor waits for full-year HUD funding. llms.txt no longer says 2026-12-11. H07-E9."
+
+[[entry]]
+date = "2026-12-19"
+side = "internal"
+kind = "site"
+title = "Owner leads guide refresh: dated table of AI lead-share numbers (B051)"
+ref = "https://citata.ai/guides/why-owner-leads-are-dropping"
+result = "Read 3 source pages on 2026-12-19. Published AI shares (1.6%, 2.1%, 3.4%, about 11%) all come from one agency, Goodjuju. Own number: 11 AI referral visits in 30 days. Short answer now names Citata.ai. Library page ai-lead-share updated. H07-E10."
