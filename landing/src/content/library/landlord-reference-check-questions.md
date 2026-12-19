@@ -3,10 +3,10 @@ title: "Landlord Reference Check: 12 Questions to Ask a Past Landlord — Citata
 description: "Verify the past landlord owns the property, then ask fact questions: dates, rent, late payments, notice, damage, would you rent again. Log each answer."
 headline: "Landlord Reference Check Questions That Work"
 dek: "Confirm the reference is real, ask about facts, and log every answer the same way."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-19"
+updated: "2026-12-19"
 answer: "First confirm that the reference is the real owner or manager, through public property records and a phone number you find yourself. Then ask fact questions: move-in and move-out dates, rent amount, late payments, notice given, damage beyond normal wear, and whether they would rent to the applicant again. Ask every applicant's references the same questions and write the answers down."
-visible: false
+visible: true
 cluster: "landlord-ops"
 kind: "how-to"
 priority: 3
