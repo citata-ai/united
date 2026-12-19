@@ -502,7 +502,7 @@ kind = "refresh"
 title = "Refresh /guides/why-owner-leads-are-dropping with a dated table of every published 'share of owner leads from AI' number (source, sample, method, date)"
 demand = "AI visibility 2026-12-14: Claude cites this guide in 5 of 56 non-brand answers (pm-leads-decline, pm-owner-search), our most-cited page, but names no company. Published numbers now disagree: Goodjuju 'about 11%' of owner leads from AI across its clients, 'almost 60%' from Google (gogoodjuju.com/chatgpt-business-profile-property-management, 2026-12-14); Fast Company 1.6% tracked, 4-8% adjusted; another vendor 3.4% in the fall; another 'under 6%' (search 2026-12-17)."
 score = 8
-status = "idea"
+status = "building"
 note = "Scout 2026-12-17. Read each source page in the tick and quote it with its date and sample size; vendor numbers stay vendor claims. Add one line with our own number (AI referral sessions vs all sessions, Analytics Engine, 30 days). Put a short answer and our name in the first 2 lines, so the cited page can also name us. Also update /library/ai-lead-share-property-management or merge it into the guide (B044 rule)."
 
 [[item]]
