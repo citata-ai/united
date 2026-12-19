@@ -3,10 +3,10 @@ title: "Is Rental Income Passive? Work, Time and Tax Rules \u2014 Citata.ai"
 description: "Rental income can be passive for tax purposes while the work stays active. Track your tasks, plan for turnover, and compare the time a manager can save you."
 headline: "How Much Work Does Rental Ownership Take?"
 dek: "A quiet rental still needs oversight, cash reserves, and a local response plan."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-19"
+updated: "2026-12-19"
 answer: "Owning a rental takes work even when the IRS treats the income as passive. No sound national hour estimate fits every house. Track routine tasks, repairs, and turnover separately, then decide which work you can delegate."
-visible: false
+visible: true
 cluster: "owner-education"
 kind: "guide"
 priority: 3
