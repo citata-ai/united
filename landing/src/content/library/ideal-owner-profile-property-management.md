@@ -3,10 +3,10 @@ title: "How to Define Your Ideal Owner Client as a PM Company — Citata.ai"
 description: "An ideal owner profile names the owners you serve well and profitably, and the ones you turn down. Fit traits, churn signals, a template and website filters."
 headline: "How to Define Your Ideal Owner Client"
 dek: "Write down who you serve best, then let your website say no to the rest."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-17"
+updated: "2026-12-17"
 answer: "A property management company should market to owners whose homes, goals and budget match what it does well and profitably. Good-fit owners want hands-off management, own homes in your service area that rent at or above your minimum, and accept your fee and repair standards. Owners who micromanage, refuse repairs or want you to break Fair Housing rules predict churn and risk. Write the profile down and use your fee page, minimums and lead form to filter."
-visible: false
+visible: true
 cluster: "pm-marketing"
 kind: "guide"
 priority: 3

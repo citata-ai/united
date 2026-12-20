@@ -3,10 +3,10 @@ title: "Lease Renewal Fee: Should Property Managers Charge It? — Citata.ai"
 description: "Published renewal fees run from $0 to about $300 flat. See what the work includes, flat vs percent, how owners react, and the revenue math per 100 doors."
 headline: "Should You Charge a Lease Renewal Fee?"
 dek: "Real published fees from 8 managers, the work behind a renewal, and the revenue math."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-20"
+updated: "2026-12-20"
 answer: "Yes, a renewal fee is fair when you show the work behind it: a rent check, a talk with the tenant, a new lease or addendum and often an inspection. Published fees we read on 2026-10-19 run from $0 (included in a top plan) to $299 flat, with $150 to $250 common. A flat fee is easier for owners to accept than a percent of rent, and including it in a premium plan is a strong selling point."
-visible: false
+visible: true
 cluster: "pm-business"
 kind: "guide"
 priority: 3

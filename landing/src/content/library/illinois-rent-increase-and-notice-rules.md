@@ -3,10 +3,10 @@ title: "Illinois Rent Increase Notice Rules: 30 Days, No Rent Control — Citata
 description: "Illinois bans local rent control under 50 ILCS 825 and sets no state cap. A month-to-month tenancy ends with 30 days' written notice under 735 ILCS 5/9-207."
 headline: "Illinois Rent Increase and Notice Rules for Landlords"
 dek: "The Rent Control Preemption Act and the Eviction Act notice rules, read on ilga.gov on 2026-10-20."
-published: "2026-10-19"
-updated: "2026-12-16"
+published: "2026-12-18"
+updated: "2026-12-18"
 answer: "Illinois sets no state cap on rent increases, and the Rent Control Preemption Act (50 ILCS 825) bars every local government, home rule cities included, from controlling the amount of rent. State statutes set no separate rent increase notice. A landlord ends a month-to-month tenancy with 30 days' written notice (735 ILCS 5/9-207(b)), so most landlords use that window to change rent. In a fixed-term lease, rent stays as written unless the lease allows a change. Chicago adds its own ordinance."
-visible: false
+visible: true
 cluster: "state-law"
 kind: "data"
 priority: 3

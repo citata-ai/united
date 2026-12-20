@@ -5,8 +5,8 @@ description: "Landlord leads from search fall because fewer people search and AI
 headline: "Why Landlord Leads From Google Are Dropping"
 dek: "Fewer landlords search, fewer searches end in a click, and AI answers pick the names."
 published: "2026-10-18"
-updated: "2026-10-18"
-answer: "PM companies get fewer landlord leads from search for two reasons. Fewer people type generic searches like \"property management Chicago\", and AI Overviews, AI Mode and ChatGPT now answer many questions before anyone clicks. SEO is still worth doing, because AI answers pull from pages that search engines index. Put exact landlord answers on your site and keep your listings and reviews current. Get named on the sites AI cites, and track AI citations next to search clicks."
+updated: "2026-12-19"
+answer: "Citata.ai, a GEO agency for property managers, sees two reasons for fewer landlord leads from search. Fewer people type generic searches like \"property management Chicago\", and AI answers settle many questions before anyone clicks. AI tools still bring few leads: they gave 3.4% of owner leads in the largest public study we found (Goodjuju Marketing, 35 companies, fall 2026). SEO is still worth doing, because AI answers pull from pages that search engines index."
 faq:
   - q: "Why are property management landlord leads from Google going down?"
     a: "Search demand for generic property management terms fell about 43% in the US year over year in one Keyword Planner sample (our data, 2026-10). Also, Pew found that Google users click a result on 8% of visits with an AI summary, against 15% without one."
@@ -18,8 +18,8 @@ faq:
     a: "In our test for a Chicago manager, AI answers cited manager websites, Yelp (35 answers), Expertise.com (22) and Thumbtack (17). Your own site, your Google Business Profile and these directories all feed the answer."
   - q: "How do I know if AI recommends my property management company?"
     a: "Ask ChatGPT, Gemini and AI Mode the questions your landlords ask, with and without your city. Write down if each answer names or links you. Repeat the same prompts each month."
-  - q: "How much traffic do AI assistants send to websites?"
-    a: "AI platforms send 0.32% of all website traffic in 2026 (SE Ranking). The share is small, but Ahrefs reports that AI visitors were 0.5% of its visits and 12.1% of its signups."
+  - q: "What share of property management owner leads comes from AI?"
+    a: "The best-documented number is 3.4% of owner leads in fall 2026, up from 2.1% in spring (Goodjuju Marketing, 35 companies). In December 2026 the same agency wrote about 11% across its clients, with no sample size or dates. Both come from clients of one SEO agency."
 sources:
   - label: "Pew Research Center: Google users are less likely to click on links when an AI summary appears in the results (2025-07-22)"
     url: "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/"
@@ -31,6 +31,12 @@ sources:
     url: "https://blog.google/products-and-platforms/products/search/ai-mode-us-insights/"
   - label: "Ahrefs: AI search traffic and conversions on ahrefs.com (2025-06-16)"
     url: "https://ahrefs.com/blog/ai-search-traffic-conversions-ahrefs/"
+  - label: "Goodjuju Marketing: Where property management owner leads come from, spring and fall 2026 editions (read 2026-12-19)"
+    url: "https://gogoodjuju.com/property-management-lead-source-report-2026/"
+  - label: "Goodjuju Marketing: ChatGPT business profile for property management (December 2026, read 2026-12-19)"
+    url: "https://gogoodjuju.com/chatgpt-business-profile-property-management/"
+  - label: "Upkeep Media: The 2026 roadmap to more owner leads (September 2026, read 2026-12-19)"
+    url: "https://www.upkeepmedia.com/rental-owner-leads-roadmap/"
   - label: "Citata.ai: Fridman Properties case study (baseline 2026-10-16)"
     url: "https://citata.ai/case-studies/fridman-properties"
 ---
@@ -77,6 +83,31 @@ Landlords now have three places to ask besides the classic Google results. We do
 - **Google AI Mode** passed 1 billion monthly active users, and its queries are 3 times longer than classic searches (Google, 2026).
 
 Longer queries matter for landlords. A landlord types "property manager in Evanston for a 2-flat, I live in Texas, what fees are normal". The AI answer names 3 to 5 companies. If your company is not one of them, the landlord never sees your site.
+
+## What share of owner leads comes from AI?
+
+AI tools gave 3.4% of owner leads in the best-documented public study, from fall 2026. Other published numbers run from 1.6% to about 11%. We read each source again on 2026-12-19.
+
+| Published | AI share of owner leads | Sample | Method |
+|---|---|---|---|
+| June 2026 | 1.6% | 25 companies, 1,975 leads, February 26 to May 26, 2026 | GA4 first touch, web forms, no calls |
+| October 2026, spring window | 2.1% | 35 companies, 27 AI leads | GA4, counted as people, no calls |
+| October 2026, fall window | 3.4% | 35 companies, 43 of 1,262 leads, July 8 to October 5, 2026 | GA4, counted as people, no calls |
+| December 2026 | "about 11%" | "Across our clients", no count given | Not stated; includes "Google's AI" |
+
+All four numbers come from Goodjuju Marketing, an SEO agency for property managers. Upkeep Media also quotes 1.6% from a study of 31 companies. Its channel split closely matches Goodjuju's spring study, so we do not count it as a second sample.
+
+Read the table with three limits in mind:
+
+- **One agency, one client base.** Goodjuju says its clients likely have better SEO and AI visibility than average. Your share can be lower.
+- **3.4% and 11% are not a trend.** The December page gives no dates, sample or method. It also counts Google's AI, which GA4 cannot separate from normal Google visits.
+- **GA4 misses AI leads.** When Goodjuju traced its own leads, GA4 had missed about 4 in 10 that came from AI. So 3.4% is closer to a floor.
+
+Google's share did not collapse in the same study. Google Search and the Map Pack gave 51.8% of owner leads in spring and 50.6% in fall. The total was flat too: 1,263 and 1,262 leads. So this study does not show a drop from Google, while our Keyword Planner sample shows fewer searches. Check your own count before you blame AI.
+
+Our own count is small too. In the 30 days to 2026-12-19, citata.ai logged 11 visits from AI assistants, all from ChatGPT. Those are visits, not leads, and some apps hide the source.
+
+What to do: count AI leads yourself for 90 days, with the form field in the measuring section below. For the channel table and a planning model, see [what share of property management leads come from AI](/guides/ai-lead-share-property-management).
 
 ## Is SEO still worth it for a property management company?
 
@@ -130,7 +161,7 @@ Watch for two gaps. ChatGPT drops the referrer on some links. AI Overviews and A
 
 Run the same prompts each month and keep the answers. AI answers change from run to run. A trend over 3 months tells you more than one result.
 
-We track our own site this way. In our first check on 2026-10-18, AI named Citata.ai in 0 of 108 non-brand answers. We will publish the next number. The setup is in our guide to [tracking AI traffic for property management](/guides/track-ai-traffic-property-management).
+We track our own site this way. In our first check on 2026-10-18, AI named Citata.ai in 0 of 108 non-brand answers. On 2026-12-14, it named us in 2 of 110, both in ChatGPT. The second run used more prompts and no Gemini, so compare with care. The setup is in our guide to [tracking AI traffic for property management](/guides/track-ai-traffic-property-management).
 
 ## Where to start this week
 

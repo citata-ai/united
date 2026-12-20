@@ -3,10 +3,10 @@ title: "How to Handle a Lease Violation: Notices, Cure Periods, Records — Cita
 description: "When a tenant breaks a lease rule, document it, send a written notice that names the rule and a cure date, and follow your state's notice law before you file."
 headline: "How to Handle a Lease Violation Step by Step"
 dek: "Cure periods run from 3 to 30 days, so check your state before you send notice."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-20"
+updated: "2026-12-20"
 answer: "Write down the facts, then send the tenant a written notice that names the broken lease rule, what the tenant must do, and the date to fix it. Many states set the form and the cure period: Florida gives 7 days to cure, Washington 10 days, and Oregon a 30-day notice with a cure date. Repeat violations can lose the right to cure. Keep a dated record of every notice and reply."
-visible: false
+visible: true
 cluster: "landlord-ops"
 kind: "how-to"
 priority: 3

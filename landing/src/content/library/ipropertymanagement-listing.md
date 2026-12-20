@@ -3,10 +3,10 @@ title: "How to Get Listed on iPropertyManagement as a Property Manager — Citat
 description: "iPropertyManagement city lists are editorial, with no paid ads and no claim form. AI cited it in 50 of 150 answers. How to get on a list and fix wrong data."
 headline: "How to Get Listed on iPropertyManagement"
 dek: "AI cited iPropertyManagement in 50 of 150 answers about the best manager in a city."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-19"
+updated: "2026-12-19"
 answer: "iPropertyManagement.com picks the companies on its city lists itself. It says it takes no paid ads or sponsorships, and its site shows no claim form or paid listing. To get on a list, make your fees, services, door count and reviews easy to check on your own site, and use the site's contact form to suggest your company or a new city. To fix wrong data, use its Corrections process. It matters for AI: in our test, AI cited iPropertyManagement in 50 of 150 answers."
-visible: false
+visible: true
 cluster: "ai-search"
 kind: "how-to"
 priority: 3
