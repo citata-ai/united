@@ -3,10 +3,10 @@ title: "Keep a Low-Rate House as a Rental? Run the Numbers \u2014 Citata.ai"
 description: "A low mortgage rate can help rental cash flow, but it does not settle the choice. Compare full costs, repair risk, sale proceeds, and the equity you would keep."
 headline: "Should You Keep Your Low-Rate Home?"
 dek: "A cheap loan helps, but the rental must cover costs and reward your equity."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-20"
+updated: "2026-12-20"
 answer: "A low mortgage rate can improve cash flow, but it is not enough reason to keep a house as a rental. Compare realistic rent with every property cost and the value of selling. Include your tied-up equity, repair risk, and possible home sale tax treatment."
-visible: false
+visible: true
 cluster: "owner-education"
 kind: "guide"
 priority: 3
