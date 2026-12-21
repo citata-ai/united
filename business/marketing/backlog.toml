@@ -552,7 +552,7 @@ kind = "fix"
 title = "Indexing triage for the 50 Section 8 metro pages: keep the pages with unique local data indexable, fold the rest into one metro table page (301), and give each kept page 3 local facts the others lack"
 demand = "W51 report: 49 of 50 metro pages 'crawled, not indexed'; they share 90-91% of their text (boston vs orange-county-ca 0.90). Whole sitemap: 24 of 459 URLs indexed (5.2%). The metro pages brought all 33 GSC clicks before 2026-10-30."
 score = 7
-status = "idea"
+status = "building"
 note = "Scout 2026-12-17. A URL change on a live page: list the 301s in the tick log and keep the old URLs in the sitemap diff for 30 days. Measure: indexed count of kept metro pages in GSC URL Inspection after 14 days. Library pace (8 a day) is Tao's call: Asks for Tao, not this item."
 
 [[item]]
