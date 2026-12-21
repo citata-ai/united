@@ -168,3 +168,7 @@ Pages that went to stage and then to prod. Rule: `docs/growth-loop.md` "Publish 
 ## Asks for Tao (tick 2026-12-21)
 
 - B053: log in to ChatGPT in the Ardia space «Агенти» (chatgpt.com shows the login screen), so the next tick can read the ChatGPT profile cards. Still open: H13 Clutch and G2 prices, B045 Google rank source per city, B012 Bing Webmaster key, B038 ChatGPT Business Hub claim, H10 pitches.
+
+## Measure 2026-12-21 (data and docs only, on stage)
+
+- No URL change. AI visibility run 2026-12-21, `business/hypotheses.toml` (H07 confidence 4 to 3, H07-E10, H12-E1, H12-E2, H13-E1, H13-E2 learned), report `business/marketing/reports/2026-W52.md`. On stage. Not merged to `main` by this run (no "publish" from Tao); the library publisher carries it with the next batch.

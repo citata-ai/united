@@ -121,7 +121,7 @@ baseline = 0
 target = 10
 due = "2026-11-18"
 kill_if = "Refreshed pages show no gain over not-yet-refreshed pages after 2 weekly runs."
-ice = { impact = 5, confidence = 4, ease = 9 }
+ice = { impact = 5, confidence = 3, ease = 9 }
 status = "running"
 
 [[hypothesis]]
@@ -365,6 +365,8 @@ hypothesis = "H07"
 start = "2026-12-19"
 actions = ["B051 (2026-12-19): first refresh since 2026-10-18 of /guides/why-owner-leads-are-dropping, our most-cited page (Claude 5 of 56 non-brand answers on 2026-12-14, named 0). Citata.ai now in the first words of the short answer. New section 'What share of owner leads comes from AI?': dated table 1.6%, 2.1%, 3.4%, about 11%. Finding: all four come from one agency (Goodjuju Marketing); Upkeep Media quotes a 31-company study with the same 1.6%. Own number: 11 AI referral visits in 30 days (Analytics Engine, read 2026-12-19), no share of all sessions because Worker and Ahrefs scopes differ. 1 FAQ swapped. /guides/ai-lead-share-property-management updated with the 11% caveat and a link. Not used: Fast Company (HTTP 403, page not read), SubscribePR (404). Measure: Claude and ChatGPT name us in pm-leads-decline and pm-owner-search in the next weekly runs."]
 urls = ["https://citata.ai/guides/why-owner-leads-are-dropping", "https://citata.ai/guides/ai-lead-share-property-management"]
+result = 0
+learned = "Measure 2026-12-21 (2 days after the refresh): pm-leads group names us in 0 of 20 answers; why-owner-leads-are-dropping is cited in 3 answers (Claude cited our site in 5 of 56 non-brand answers on 2026-12-14, 3 of 56 now). No gain yet; re-check 2026-12-28."
 status = "running"
 
 [[experiment]]
@@ -374,7 +376,7 @@ start = "2026-12-07"
 actions = ["B041 (2026-12-07): refreshed and published the draft /guides/property-management-website-vendors-compared (PMW, Fourandhalf, Goodjuju, ClearLead). Re-read 9 vendor pages on 2026-12-07: no list price changed since 2026-10-19; added ClearLead $3,600 up-front website option, Enterprise tier, Market Authority 4 articles and 150 keywords, Goodjuju Dominate SEO $4,460 (9 blogs), Fourandhalf Scale 2,500-word posts. New section 'Which vendor does AI name most?' from run 2026-11-30 (42 answers on pm-geo and pm-leads prompts): ClearLead 7, Goodjuju 5, PMW 4, Fourandhalf 4; pm-geo-cost holds 10 of the 19 mentions. 1 new FAQ. Other H12 pages already live: property-management-marketing-agencies, geo-agencies-for-property-management, ai-visibility-tools-property-management."]
 urls = ["https://citata.ai/guides/property-management-website-vendors-compared"]
 result = 2
-learned = "Measure 2026-12-07: AI sessions to comparison pages since 2026-11-18: 4, all ChatGPT (property-management-marketing-agencies 2026-11-22, 11-26, 12-03; geo-agencies-for-property-management 2026-11-23). In the H12 window (30 days to 2026-12-30): 1 so far (2026-12-03), 23 days left; kill line is under 3. pm-geo prompts: ChatGPT names us in 3 of 24 answers and cites geo-agencies-for-property-management in 3. Measure 2026-12-14: 2 AI sessions to comparison pages in the H12 window (2026-12-03, 2026-12-09, both property-management-marketing-agencies, ChatGPT); 16 days left, kill line under 3. Other ChatGPT sessions this week went to non-comparison pages (doors-per-employee-benchmark 1, property-management-fees-chicago 2) and do not count for H12."
+learned = "Measure 2026-12-07: AI sessions to comparison pages since 2026-11-18: 4, all ChatGPT (property-management-marketing-agencies 2026-11-22, 11-26, 12-03; geo-agencies-for-property-management 2026-11-23). In the H12 window (30 days to 2026-12-30): 1 so far (2026-12-03), 23 days left; kill line is under 3. pm-geo prompts: ChatGPT names us in 3 of 24 answers and cites geo-agencies-for-property-management in 3. Measure 2026-12-14: 2 AI sessions to comparison pages in the H12 window (2026-12-03, 2026-12-09, both property-management-marketing-agencies, ChatGPT); 16 days left, kill line under 3. Other ChatGPT sessions this week went to non-comparison pages (doors-per-employee-benchmark 1, property-management-fees-chicago 2) and do not count for H12. Measure 2026-12-21: still 2 in the H12 window; the 2 new ChatGPT sessions (2026-12-14 where-chatgpt-gets-local-business-data, 2026-12-16 how-to-get-recommended-by-chatgpt-property-management) are not comparison pages. 9 days left; 1 more session to a comparison page by 2026-12-30 clears the kill line, 8 more meet the target."
 status = "running"
 
 [[experiment]]
@@ -384,7 +386,7 @@ start = "2026-12-17"
 actions = ["B055 (2026-12-17): refresh of /guides/geo-agencies-for-property-management (ChatGPT click 2026-11-23, 15 AI bot fetches in the week to 2026-12-14). Re-read 9 price pages on 2026-12-17: no price changed since 2026-11-03 (ClearLead $1,199/$1,699/$2,299, now 'no setup fee'; Goodjuju $1,185-$7,930, 15 days' notice; PMW $99, bundles $145-$1,995; Fourandhalf $349/$699/$1,199 plus setup; Teramok $8K-$25K, SEO and AI search from $3,000; Digible SEO $450-$1,200; FirstIndex $2,000 or $1,500 on 12 months). Added Skyfield Digital (general GEO agency, PM is 1 of 143 industry pages, 0 PM case studies, $1,500-$10,000/mo; competitors.toml rule: not direct) and Aergos (self-serve software, $99/$299/$499/mo; not an agency). New table: names in the 16 pm-geo agency answers of 2026-12-14 (ChatGPT, Claude; first 5 names per answer): ClearLead 4, Goodjuju 3, Fourandhalf, Upkeep, ApartmentSEO, PMW, Aergos, Citata.ai 2 each. New FAQ on Skyfield and Aergos, answer and description dated 2026-12-17."]
 urls = ["https://citata.ai/guides/geo-agencies-for-property-management"]
 result = 0
-learned = "Measure: AI sessions to this URL to 2026-12-30 (H12 window), pm-geo-cost and pm-geo-small mentions and cites in the 2026-12-21 and 2026-12-28 visibility runs."
+learned = "Measure: AI sessions to this URL to 2026-12-30 (H12 window), pm-geo-cost and pm-geo-small mentions and cites in the 2026-12-21 and 2026-12-28 visibility runs. Measure 2026-12-21 (4 days after the refresh): 0 AI sessions to this URL; pm-geo group names us in 1 of 24 answers (ChatGPT pm-geo-small, rank 1) and cites us in 1 (was 2 named on 2026-12-14). Too early to judge; re-check 2026-12-28."
 status = "running"
 
 [[experiment]]
@@ -394,7 +396,7 @@ start = "2026-12-07"
 actions = ["Update Clutch (and so The Manifest) and G2 pricing to Starter $750/mo, Growth $2,000/mo, free audit (needs Tao's login)"]
 urls = []
 result = 0
-learned = "Baseline before the fix. Claude brand-reviews answers state our prices right in 0 of 2 on 2026-12-07 and 0 of 2 on 2026-12-14; both quote the Clutch rate '$50-$99 an hourly rate'. Profiles not changed yet, so the kill rule does not start."
+learned = "Baseline before the fix. Claude brand-reviews answers state our prices right in 0 of 2 on 2026-12-07 and 0 of 2 on 2026-12-14; both quote the Clutch rate '$50-$99 an hourly rate'. Profiles not changed yet, so the kill rule does not start. 2026-12-21: Claude 0 of 2 again (3rd week), both quote '$50-$99'; ChatGPT 2 of 2 give $750 and $2,000. Profiles still not changed."
 status = "planned"
 
 [[experiment]]
@@ -404,7 +406,7 @@ start = "2026-12-16"
 actions = ["B043: 'Does Citata.ai publish prices?' answer on /about (section, facts row, FAQPage JSON-LD) and /property-management (FAQ, JSON-LD); price paragraph in llms.txt; text built from offers.json, landing/prices.test.ts keeps it equal"]
 urls = ["https://citata.ai/about#prices", "https://citata.ai/property-management", "https://citata.ai/llms.txt"]
 result = 0
-learned = "Site-side fix only; Clutch and G2 still show the hourly rate (H13-E1, needs Tao). Measure on the next Monday run: Claude brand-review answers with the right price, k of 4."
+learned = "Site-side fix only; Clutch and G2 still show the hourly rate (H13-E1, needs Tao). Measure on the next Monday run: Claude brand-review answers with the right price, k of 4. Measure 2026-12-21: Claude 0 of 2 brand-reviews answers give the right price (both quote the Clutch '$50-$99' and say we publish no prices); ChatGPT 2 of 2 right. The site fix alone did not change Claude."
 status = "running"
 
 [[experiment]]
