@@ -85,6 +85,7 @@ Each weekly run also appends one `measure` entry to `business/journal/citata.tom
 | 2026-12-17 | Guide /guides/geo-agencies-for-property-management (B055, H12-E2): 9 price pages re-checked (no change since 2026-11-03), Skyfield Digital and Aergos added with the competitor rule, table of who ChatGPT and Claude name in 16 agency answers on 2026-12-14; live 2026-12-17 | refresh |
 | 2026-12-18 | Guide /guides/section-8-rent-limits/section-8-funding-2027 (B052, H07-E9): FY2027 AAFs (FR 2026-25534, not for vouchers), 2027 OCAFs (FR 2026-25220, from 2027-02-11), renewal factor waits for FY27 funding, December HAP status (NAHRO), 120th Congress date; llms.txt line refreshed; live 2026-12-18 | refresh |
 | 2026-12-19 | Guide /guides/why-owner-leads-are-dropping (B051, H07-E10): dated table of published AI shares of owner leads (1.6%, 2.1%, 3.4%, about 11%; all Goodjuju), own count, Citata.ai in the short answer, 1 FAQ swapped; /guides/ai-lead-share-property-management caveat and link; on stage | refresh |
+| 2026-12-21 | Section 8 hub /guides/section-8-rent-limits (B056, H04-E3): GSC showed 0 impressions for all 50 metro pages since 2026-11-20 ("crawled, not indexed"); 11 pages with local payment standard data kept, 39 folded into hub rows with 301 to #<slug>, new counties and PHA section, 47 internal links moved; on stage | fix |
 
 Technical score after the deploy: 58 → 72/100. Open items from the audit: page dates and author in markup, About page, WebSite schema, Wikidata / LinkedIn / Crunchbase in `sameAs`.
 
