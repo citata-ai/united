@@ -3,10 +3,10 @@ title: "Do Property Management Guarantees Help Win Owners? — Citata.ai"
 description: "Guarantees like cancel-anytime, leasing, pet and eviction guarantees lower an owner's risk. What PM firms offer, what each costs to back, and how to word them."
 headline: "Do Property Management Guarantees Help Win Owners?"
 dek: "A guarantee helps when it is specific, funded and written with every condition in plain view."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-21"
+updated: "2026-12-21"
 answer: "Guarantees can help a property manager win owners, because they move part of the risk from the owner to the manager. Common ones are cancel-anytime, leasing time, tenant stay, pet damage, eviction cost and on-time payout guarantees. Each one has a real cost, so price it before you publish it. FTC guides say an ad that mentions a guarantee should state its material conditions, and you must honor it promptly."
-visible: false
+visible: true
 cluster: "pm-marketing"
 kind: "guide"
 priority: 3
