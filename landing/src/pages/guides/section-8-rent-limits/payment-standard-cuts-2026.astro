@@ -4,7 +4,7 @@
 // Rules: answer first, ASD-STE100, sources, no legal advice, Fair Housing (no text about who should rent where).
 import Guide from "../../../layouts/Guide.astro";
 import Section8Cta from "../../../components/Section8Cta.astro";
-import { bySlug, metroPath, src } from "../../../data/section8.ts";
+import { bySlug, metroHref, src } from "../../../data/section8.ts";
 import { checked, cuts, hud, published, stopgap, updated } from "../../../data/payment-standard-cuts.ts";
 
 const path = "/guides/section-8-rent-limits/payment-standard-cuts-2026";
@@ -92,7 +92,7 @@ const headings = [
             <td>
               {c.pha},{" "}
               <span class="text-muted">
-                {c.metro ? <a href={metroPath(c.metro)}>{c.place}</a> : c.place}
+                {c.metro ? <a href={metroHref(c.metro)}>{c.place}</a> : c.place}
               </span>
             </td>
             <td>{c.action}</td>

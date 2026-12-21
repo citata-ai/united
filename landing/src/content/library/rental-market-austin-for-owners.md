@@ -57,7 +57,7 @@ HUD's fair market rent for a 2-bedroom in Austin fell 1.9% for FY2027, from $1,8
 
 Source: HUD FY2027 and FY2026 FMR files. Every size fell.
 
-What this means for you: if you rent to a voucher holder, the housing authority's payment standard may fall too. Check the full table and the local housing authority on the [Austin fair market rent 2027 page](/guides/section-8-rent-limits/austin-fair-market-rent-2027).
+What this means for you: if you rent to a voucher holder, the housing authority's payment standard may fall too. Check the full table and the local housing authority on the [Austin fair market rent 2027 page](/guides/section-8-rent-limits#austin).
 
 ## Are Austin rents rising or falling?
 

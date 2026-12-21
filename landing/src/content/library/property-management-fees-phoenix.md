@@ -121,7 +121,7 @@ Two Arizona rules changed the cost picture for Phoenix owners:
 - **No more city rental tax.** From 2025-01-01, owners no longer collect or pay city transaction privilege tax on residential rentals of 30 days or more (Arizona Department of Revenue). That line on a long-term lease budget is now $0.
 - **County registration still applies.** ARS 33-1902 requires owners to keep owner and property data on file with the Maricopa County Assessor. Skipping it can cost $150 a day, or $1,000 plus $100 a month for a newly bought rental, unless you comply within 10 days of notice. RPM Phoenix Valley lists this registration among its included services.
 
-Rents are the other side of the budget. HUD's FY2027 fair market rent for a Phoenix-area 2-bedroom fell 5.7%, from $1,839 to $1,734. A percent fee falls with rent, a flat fee does not. See [Phoenix fair market rent 2027](/guides/section-8-rent-limits/phoenix-fair-market-rent-2027).
+Rents are the other side of the budget. HUD's FY2027 fair market rent for a Phoenix-area 2-bedroom fell 5.7%, from $1,839 to $1,734. A percent fee falls with rent, a flat fee does not. See [Phoenix fair market rent 2027](/guides/section-8-rent-limits#phoenix).
 
 This is general information, not legal or tax advice. Check the current law, or ask a local attorney or tax professional.
 

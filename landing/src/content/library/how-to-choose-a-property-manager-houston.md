@@ -71,7 +71,7 @@ A good Houston manager knows the Texas Property Code rules that cost owners mone
 
 The flood rule matters most in Houston. Under 92.0135(f), if you skip the notice and the tenant suffers a substantial flood loss, the tenant may end the lease. Ask the manager to show you the flood notice they use.
 
-Worked example: a Houston two-bedroom at $1,497 a month, HUD's FY2027 Fair Market Rent for the metro. In a fourplex, a reasonable late fee under 92.019 is up to 12%, or $179.64. In a 20-unit building, the cap is 10%, or $149.70. A wrong late fee costs $100 plus 3 times the fee, plus attorney's fees (92.019(c)). See the [Houston Fair Market Rent 2027 page](/guides/section-8-rent-limits/houston-fair-market-rent-2027) for other sizes.
+Worked example: a Houston two-bedroom at $1,497 a month, HUD's FY2027 Fair Market Rent for the metro. In a fourplex, a reasonable late fee under 92.019 is up to 12%, or $179.64. In a 20-unit building, the cap is 10%, or $149.70. A wrong late fee costs $100 plus 3 times the fee, plus attorney's fees (92.019(c)). See the [Houston Fair Market Rent 2027 page](/guides/section-8-rent-limits#houston) for other sizes.
 
 Texas cities also may not cap rent outside a declared disaster (Local Government Code 214.902), so a Houston manager sets rent by the market.
 

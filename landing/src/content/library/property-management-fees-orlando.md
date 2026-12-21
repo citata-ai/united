@@ -101,7 +101,7 @@ Other fees on the pages: HomeRiver lists $89 for each optional inspection and $1
 
 ## What does an Orlando manager cost per year? A worked example
 
-An Orlando manager costs about $2,900 to $3,350 in year 1 on a typical 2-bedroom, by our math. We used the HUD FY2027 fair market rent for a 2-bedroom in the Orlando metro: $1,959 a month, down 0.7% from $1,972 (HUD FY2027 FMR). See the [Orlando fair market rent 2027 page](/guides/section-8-rent-limits/orlando-fair-market-rent-2027).
+An Orlando manager costs about $2,900 to $3,350 in year 1 on a typical 2-bedroom, by our math. We used the HUD FY2027 fair market rent for a 2-bedroom in the Orlando metro: $1,959 a month, down 0.7% from $1,972 (HUD FY2027 FMR). See the [Orlando fair market rent 2027 page](/guides/section-8-rent-limits#orlando).
 
 | Cost line, year 1 | 8% with 50% leasing (Evernest prices) | 8% with 75% leasing (JAG Silver prices) | Flat $150 (Ziprent prices) |
 |---|---|---|---|

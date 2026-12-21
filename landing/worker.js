@@ -6,6 +6,7 @@
  * old interim path.
  */
 import { classify, isTracked } from "./ai-traffic.js";
+import { foldedMetros } from "./section8-folded.js";
 
 /**
  * @typedef {{ writeDataPoint(p: { blobs?: string[], doubles?: number[], indexes?: string[] }): void }} AnalyticsEngine
@@ -22,8 +23,10 @@ export default {
     }
     const moved = movedPath(url.pathname);
     if (moved) {
-      url.pathname = moved;
-      return Response.redirect(url.toString(), 301);
+      // moved can hold a #fragment (a row of the hub table), so build the URL from it.
+      const to = new URL(moved, url);
+      to.search = url.search;
+      return Response.redirect(to.toString(), 301);
     }
     const response = wantsMarkdown(request, url)
       ? await markdown(request, url, env)
@@ -45,13 +48,25 @@ export default {
 };
 
 /**
- * Old URLs that moved (2026-10-19: Section 8 pages went under /guides). Returns the new path or null.
+ * Old URLs that moved. Returns the new path (it can end in a #fragment) or null.
+ * 2026-10-19: Section 8 pages went under /guides.
+ * 2026-12-21 (B056): most metro pages folded into the hub table, one row each (section8-folded.js).
  * @param {string} path
  */
 export function movedPath(path) {
   const m = /^\/section-8(\/[^/]+)?(\.md|\.html)?\/?$/.exec(path);
+  const hub = "/guides/section-8-rent-limits";
+  const page = m
+    ? { sub: m[1]?.slice(1) ?? null, md: m[2] === ".md" }
+    : (() => {
+        const g = /^\/guides\/section-8-rent-limits\/([^/]+?)(\.md|\.html)?\/?$/.exec(path);
+        return g ? { sub: g[1] ?? null, md: g[2] === ".md" } : null;
+      })();
+  if (!page) return null;
+  const folded = /^(.+)-fair-market-rent-2027$/.exec(page.sub ?? "");
+  if (folded && foldedMetros.has(folded[1])) return page.md ? `${hub}.md` : `${hub}#${folded[1]}`;
   if (!m) return null;
-  return `/guides/section-8-rent-limits${m[1] ?? ""}${m[2] === ".md" ? ".md" : ""}`;
+  return `${hub}${page.sub ? `/${page.sub}` : ""}${page.md ? ".md" : ""}`;
 }
 
 /** Security headers on every response (HSTS, no framing, no MIME sniffing, strict referrer). */

@@ -406,3 +406,13 @@ urls = ["https://citata.ai/about#prices", "https://citata.ai/property-management
 result = 0
 learned = "Site-side fix only; Clutch and G2 still show the hourly rate (H13-E1, needs Tao). Measure on the next Monday run: Claude brand-review answers with the right price, k of 4."
 status = "running"
+
+[[experiment]]
+id = "H04-E3"
+hypothesis = "H04"
+start = "2026-12-21"
+actions = ["B056 (2026-12-21): GSC 2026-09-20 to 2026-12-18 for the 50 metro pages: 31 clicks and 996 impressions to 2026-10-29, 2 impressions 2026-10-30 to 2026-11-19, 0 from 2026-11-20 to 2026-12-18. URL Inspection 2026-12-21 (orange-county-ca, boston, chicago, dallas): 'Crawled - currently not indexed', last crawl 2026-11-05 to 2026-11-10. Kept 11 metro pages with local payment standard data from the cuts tracker (chicago, columbus-oh, denver, los-angeles, miami, minneapolis-st-paul, new-york, oakland, portland-or, san-diego, washington-dc). Folded 39 into the hub table: each old URL (and its /section-8/ form) answers 301 to /guides/section-8-rent-limits#<slug>, .md to the hub .md (landing/section8-folded.js, test in landing/worker.test.ts). Hub rows got ids, a new section lists counties, HUD code and one PHA per metro. 47 internal links and llms.txt now point to the row anchors. Folded slugs: houston, philadelphia, atlanta, dallas, phoenix, riverside-san-bernardino, detroit, boston, tampa, orange-county-ca, seattle, nassau-suffolk, baltimore, orlando, st-louis, fort-worth, san-antonio, austin, las-vegas, pittsburgh, sacramento, kansas-city, cincinnati, charlotte, newark, cleveland, indianapolis, fort-lauderdale, san-jose, nashville, san-francisco, virginia-beach-norfolk, jacksonville, san-juan-pr, milwaukee, west-palm-beach, raleigh, bergen-passaic, oklahoma-city."]
+urls = ["https://citata.ai/guides/section-8-rent-limits"]
+result = 0
+learned = "Measure on 2027-01-04 (14 days): GSC URL Inspection coverage of the hub and the 11 kept pages; impressions for the hub and kept pages vs 0 now. Not done in this tick: 3 new local facts for each kept page (new backlog item B059)."
+status = "running"

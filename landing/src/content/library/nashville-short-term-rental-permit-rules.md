@@ -114,7 +114,7 @@ Compare the two models with a simple check:
 | Turnover | High | Lower |
 | Ownership change | Cancels the permit | No STRP permit to lose |
 
-For a long-term lease baseline, HUD's FY2027 fair market rent for a 2-bedroom in the Nashville area is $1,798 a month, up 3.9%. See the [Nashville fair market rent 2027 page](/guides/section-8-rent-limits/nashville-fair-market-rent-2027). A mid-term furnished rental should earn more than that to cover furniture, utilities and gaps between stays.
+For a long-term lease baseline, HUD's FY2027 fair market rent for a 2-bedroom in the Nashville area is $1,798 a month, up 3.9%. See the [Nashville fair market rent 2027 page](/guides/section-8-rent-limits#nashville). A mid-term furnished rental should earn more than that to cover furniture, utilities and gaps between stays.
 
 Checklist before you choose:
 

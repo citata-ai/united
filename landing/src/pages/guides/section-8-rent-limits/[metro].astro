@@ -13,8 +13,9 @@ import {
   datasetSchema,
   delta,
   fmr,
+  metroHref,
   metroPath,
-  metros,
+  pageMetros,
   pct,
   published,
   src,
@@ -25,7 +26,7 @@ import {
 import { cuts } from "../../../data/payment-standard-cuts.ts";
 
 export const getStaticPaths = (() =>
-  metros.map((m) => ({ params: { metro: `${m.slug}-fair-market-rent-2027` }, props: { m } }))) satisfies GetStaticPaths;
+  pageMetros.map((m) => ({ params: { metro: `${m.slug}-fair-market-rent-2027` }, props: { m } }))) satisfies GetStaticPaths;
 
 const { m } = Astro.props as { m: Metro };
 const [s0, s1, s2, s3, s4] = m.fmr2027 as [number, number, number, number, number];
@@ -216,7 +217,7 @@ const dataset = datasetSchema({
     {
       nearby.map((n) => (
         <li>
-          <a href={metroPath(n)}>{n.short} Section 8 rent limits 2027</a>: 2-bedroom FMR {usd(n.fmr2027[2] ?? 0)}
+          <a href={metroHref(n)}>{n.short} Section 8 rent limits 2027</a>: 2-bedroom FMR {usd(n.fmr2027[2] ?? 0)}
         </li>
       ))
     }

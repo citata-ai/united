@@ -62,7 +62,7 @@ How to compute the cap, step by step:
 4. **Apply the ceiling:** if the change is above 4%, use 4%.
 5. **Check limits:** no more than that percentage in any 12 months, even if tenants or owners change.
 
-A worked example: a 2-bedroom rents for $2,233, the HUD FY2027 fair market rent for the Newark area. If the CPI change is 3%, the most you can add is $66.99. If the CPI change is 5%, the 4% ceiling applies, so the most is $89.32. See the [Newark fair market rent 2027 page](/guides/section-8-rent-limits/newark-fair-market-rent-2027) for other sizes.
+A worked example: a 2-bedroom rents for $2,233, the HUD FY2027 fair market rent for the Newark area. If the CPI change is 3%, the most you can add is $66.99. If the CPI change is 5%, the 4% ceiling applies, so the most is $89.32. See the [Newark fair market rent 2027 page](/guides/section-8-rent-limits#newark) for other sizes.
 
 Before you raise rent, three conditions must hold:
 

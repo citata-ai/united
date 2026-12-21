@@ -67,7 +67,7 @@ Worked examples:
 - **RRIO fee:** a 4-unit building pays $126 + 3 x $31.50 = $220.50 for 2 years. SDCI's own examples: $126 for a single-family home, $409.50 for 10 units.
 - **City inspector:** if you hire a City inspector, SDCI lists $241.50 per property including the first unit, plus $52.50 per extra unit.
 - **Rent notice:** for a June 1 increase, the tenant must receive notice by December 2, per Renting in Seattle.
-- **Cap:** at the HUD FY2027 2-bedroom fair market rent of $2,549 for the Seattle-Bellevue area, a 10% maximum increase is $254.90. See the [Seattle fair market rent 2027 page](/guides/section-8-rent-limits/seattle-fair-market-rent-2027).
+- **Cap:** at the HUD FY2027 2-bedroom fair market rent of $2,549 for the Seattle-Bellevue area, a 10% maximum increase is $254.90. See the [Seattle fair market rent 2027 page](/guides/section-8-rent-limits#seattle).
 
 Increases of 10% or more in 12 months may also trigger Economic Displacement Relocation Assistance (EDRA), Renting in Seattle notes. Ask the manager how they check this.
 

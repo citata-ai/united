@@ -59,7 +59,7 @@ HUD's fair market rent for a 2-bedroom in San Jose fell 6.1% for FY2027, from $3
 
 Source: HUD FY2027 and FY2026 FMR files. Every size fell.
 
-What this means for you: under 24 CFR 982.503, a housing authority can set its payment standard at 90% to 110% of the FMR without HUD approval. At 110%, the 2-bedroom ceiling would be $3,599.20, still below Zillow's typical asking rent. Check the Santa Clara County Housing Authority's current standard on the [San Jose fair market rent 2027 page](/guides/section-8-rent-limits/san-jose-fair-market-rent-2027).
+What this means for you: under 24 CFR 982.503, a housing authority can set its payment standard at 90% to 110% of the FMR without HUD approval. At 110%, the 2-bedroom ceiling would be $3,599.20, still below Zillow's typical asking rent. Check the Santa Clara County Housing Authority's current standard on the [San Jose fair market rent 2027 page](/guides/section-8-rent-limits#san-jose).
 
 ## Are San Jose rents rising or falling?
 

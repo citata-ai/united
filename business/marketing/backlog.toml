@@ -502,7 +502,7 @@ kind = "refresh"
 title = "Refresh /guides/why-owner-leads-are-dropping with a dated table of every published 'share of owner leads from AI' number (source, sample, method, date)"
 demand = "AI visibility 2026-12-14: Claude cites this guide in 5 of 56 non-brand answers (pm-leads-decline, pm-owner-search), our most-cited page, but names no company. Published numbers now disagree: Goodjuju 'about 11%' of owner leads from AI across its clients, 'almost 60%' from Google (gogoodjuju.com/chatgpt-business-profile-property-management, 2026-12-14); Fast Company 1.6% tracked, 4-8% adjusted; another vendor 3.4% in the fall; another 'under 6%' (search 2026-12-17)."
 score = 8
-status = "staged"
+status = "live"
 note = "Scout 2026-12-17. Read each source page in the tick and quote it with its date and sample size; vendor numbers stay vendor claims. Add one line with our own number (AI referral sessions vs all sessions, Analytics Engine, 30 days). Put a short answer and our name in the first 2 lines, so the cited page can also name us. Also update /library/ai-lead-share-property-management or merge it into the guide (B044 rule)."
 
 [[item]]
@@ -523,7 +523,7 @@ title = "Whose reviews does ChatGPT show for property managers? Open the ChatGPT
 demand = "Goodjuju checked 23 companies in 6 cities on 2026-12-12: all 23 cards showed Google reviews, 0 Yelp; early non-PM tests showed Yelp and a Yelp 'Get Quote' button (gogoodjuju.com/chatgpt-business-profile-property-management, new 2026-12-14). ClearLead re-dated its 'claim your business in ChatGPT' post 2026-12-12. Our B031 guide (live) has no card data. 50 cities x 3 names = about 150 cards: 6x their sample."
 score = 8
 status = "idea"
-note = "Scout 2026-12-17. Needs a logged-in ChatGPT browser (browser-use, Chrome Agents). Ask as an owner would, same prompt as the H03 index, record the date. Ship as a dated section in the B031 guide plus a CSV under business/marketing/ai-visibility/. Hide no names (all public), but no reviews quoted. If the browser is blocked, put it in Asks for Tao."
+note = "Scout 2026-12-17. Needs a logged-in ChatGPT browser (browser-use, Chrome Agents). Ask as an owner would, same prompt as the H03 index, record the date. Ship as a dated section in the B031 guide plus a CSV under business/marketing/ai-visibility/. Hide no names (all public), but no reviews quoted. If the browser is blocked, put it in Asks for Tao. Tick 2026-12-21: chatgpt.com in the Ardia agent space shows the login screen; skipped. Needs a ChatGPT login (Asks for Tao)."
 
 [[item]]
 id = "B054"
@@ -552,7 +552,7 @@ kind = "fix"
 title = "Indexing triage for the 50 Section 8 metro pages: keep the pages with unique local data indexable, fold the rest into one metro table page (301), and give each kept page 3 local facts the others lack"
 demand = "W51 report: 49 of 50 metro pages 'crawled, not indexed'; they share 90-91% of their text (boston vs orange-county-ca 0.90). Whole sitemap: 24 of 459 URLs indexed (5.2%). The metro pages brought all 33 GSC clicks before 2026-10-30."
 score = 7
-status = "idea"
+status = "staged"
 note = "Scout 2026-12-17. A URL change on a live page: list the 301s in the tick log and keep the old URLs in the sitemap diff for 30 days. Measure: indexed count of kept metro pages in GSC URL Inspection after 14 days. Library pace (8 a day) is Tao's call: Asks for Tao, not this item."
 
 [[item]]
@@ -574,3 +574,13 @@ demand = "BiggerPockets forum 899 (Rental Property Management), owner thread on 
 score = 4
 status = "idea"
 note = "Scout 2026-12-17. Needs Tao: post as a person, disclose 'I run Citata.ai', follow the forum rule. Agent drafts only. Pairs with B050."
+
+[[item]]
+id = "B059"
+hypothesis = "H04"
+kind = "refresh"
+title = "Give each of the 11 kept Section 8 metro pages 3 local facts the others lack (local PHA payment standard table, waitlist status, local landlord incentive), each with a dated source"
+demand = "B056 (2026-12-21) kept 11 metro pages for their local payment standard news. Google dropped all 50 metro pages on 2026-10-30 for near-duplicate text; the kept pages still share the HUD template text."
+score = 6
+status = "idea"
+note = "Tick 2026-12-21. Read each PHA page in the tick; no number without a source. Check GSC coverage of the kept pages on 2027-01-04 first (H04-E3)."

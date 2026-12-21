@@ -130,7 +130,7 @@ Note that some large metros must use Small Area FMRs (rents by ZIP code) instead
 
 ## Where can I see the FMR for my metro?
 
-You can see each bedroom size, the change from FY2026 and the local housing authority for all 50 metros on our [Section 8 rent limits](/guides/section-8-rent-limits) pages. For example: [Kansas City](/guides/section-8-rent-limits/kansas-city-fair-market-rent-2027) (+13.8%) and Dallas (-6.4%).
+You can see each bedroom size, the change from FY2026 and the local housing authority for all 50 metros on our [Section 8 rent limits](/guides/section-8-rent-limits) pages. For example: [Kansas City](/guides/section-8-rent-limits#kansas-city) (+13.8%) and Dallas (-6.4%).
 
 To estimate what a voucher tenant pays and what the PHA pays, use the [Section 8 rent calculator](/tools/section-8-rent-calculator).
 

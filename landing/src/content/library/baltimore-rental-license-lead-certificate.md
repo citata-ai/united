@@ -121,6 +121,6 @@ The Strengthening Renters' Safety Act took effect on January 1, 2026. DHCD lists
 
 The Act also targets buildings with 20 or more units and a record of violations. DHCD calls them "priority dwellings" and inspects the worst ones at least twice a year.
 
-Rents in the Baltimore metro rose fast this year. HUD's FY2027 two-bedroom Fair Market Rent is $2,006, up 8.0% from $1,857. See the [Baltimore Fair Market Rent 2027 page](/guides/section-8-rent-limits/baltimore-fair-market-rent-2027) for all bedroom sizes. If you want a manager to run the license cycle for you, start at our [property management page](/property-management).
+Rents in the Baltimore metro rose fast this year. HUD's FY2027 two-bedroom Fair Market Rent is $2,006, up 8.0% from $1,857. See the [Baltimore Fair Market Rent 2027 page](/guides/section-8-rent-limits#baltimore) for all bedroom sizes. If you want a manager to run the license cycle for you, start at our [property management page](/property-management).
 
 This is general information, not legal advice. Check the current law or ask a local attorney.

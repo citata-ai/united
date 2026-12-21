@@ -107,7 +107,7 @@ Nevada law sets a few limits that change what a manager can collect for you. Thr
 
 Ask each manager who keeps the late fee. Some managers keep it as income, and that is a fee to you in all but name.
 
-Rents also matter. HUD's FY2027 fair market rent for a 2-bedroom in the Las Vegas-Henderson-North Las Vegas area fell 2.8%, from $1,735 to $1,686. A lower rent makes a percentage fee smaller in dollars, but a flat fee stays the same. See the full table on the [Las Vegas fair market rent 2027 page](/guides/section-8-rent-limits/las-vegas-fair-market-rent-2027).
+Rents also matter. HUD's FY2027 fair market rent for a 2-bedroom in the Las Vegas-Henderson-North Las Vegas area fell 2.8%, from $1,735 to $1,686. A lower rent makes a percentage fee smaller in dollars, but a flat fee stays the same. See the full table on the [Las Vegas fair market rent 2027 page](/guides/section-8-rent-limits#las-vegas).
 
 This is general information, not legal advice. Check the current law or ask a local attorney.
 

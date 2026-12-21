@@ -89,7 +89,7 @@ An Atlanta management agreement should spell out money, authority and exit terms
 - [ ] **Tenant ownership:** whether you owe a fee if you keep the tenant after you cancel.
 - [ ] **Reports:** monthly statements and a year-end 1099.
 
-Rents set the stakes. HUD's FY2027 fair market rent for a 2-bedroom in the Atlanta-Sandy Springs-Roswell area is $1,762, down 3.2% from $1,820. At 8%, a manager would earn $140.96 a month on that rent. See the [Atlanta fair market rent 2027 page](/guides/section-8-rent-limits/atlanta-fair-market-rent-2027), and test other rates with the [property management fee calculator](/tools/property-management-fee-calculator).
+Rents set the stakes. HUD's FY2027 fair market rent for a 2-bedroom in the Atlanta-Sandy Springs-Roswell area is $1,762, down 3.2% from $1,820. At 8%, a manager would earn $140.96 a month on that rent. See the [Atlanta fair market rent 2027 page](/guides/section-8-rent-limits#atlanta), and test other rates with the [property management fee calculator](/tools/property-management-fee-calculator).
 
 ## Which questions should I ask an Atlanta manager before I sign?
 

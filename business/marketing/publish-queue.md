@@ -160,3 +160,11 @@ Pages that went to stage and then to prod. Rule: `docs/growth-loop.md` "Publish 
 ## Asks for Tao (tick 2026-12-19)
 
 - No new ask. Still open: H13 Clutch and G2 prices, B045 Google rank source per city, B012 Bing Webmaster key, B038 ChatGPT Business Hub claim, H10 pitches.
+
+## Tick 2026-12-21 (B056 Section 8 metro index triage)
+
+- https://citata.ai/guides/section-8-rent-limits. H04 (H04-E3). 39 near-duplicate metro pages (0 Google impressions since 2026-11-20) now answer 301 to their row in the hub table; 11 metro pages with local payment standard data stay. On stage.
+
+## Asks for Tao (tick 2026-12-21)
+
+- B053: log in to ChatGPT in the Ardia space «Агенти» (chatgpt.com shows the login screen), so the next tick can read the ChatGPT profile cards. Still open: H13 Clutch and G2 prices, B045 Google rank source per city, B012 Bing Webmaster key, B038 ChatGPT Business Hub claim, H10 pitches.

@@ -5,7 +5,7 @@ import Base from "../../layouts/Base.astro";
 import type { GuideFrontmatter } from "../../layouts/Guide.astro";
 import { coverSrcset, guideCovers } from "../../data/guide-covers.ts";
 import { tools } from "../../data/tools.ts";
-import { metroPath, metros, usd } from "../../data/section8.ts";
+import { metroHref, metros, usd } from "../../data/section8.ts";
 
 const title = "Guides: AI search for property management companies — Citata.ai";
 const description =
@@ -90,8 +90,8 @@ const s8 = [...metros].sort((a, b) => a.short.localeCompare(b.short));
         <a href="/guides/section-8-rent-limits" class="hover:text-minium">Section 8 Rent Limits 2027 by Metro</a>
       </h2>
       <p class="mt-2 max-w-[66ch] text-[16px] text-muted">
-        HUD Fair Market Rents for the 50 largest US metro areas, 0 to 4 bedrooms, with the change from 2026. One page per
-        metro. Then estimate the tenant share and the housing authority payment with the
+        HUD Fair Market Rents for the 50 largest US metro areas, 0 to 4 bedrooms, with the change from 2026, in one table.
+        Metros with local payment standard news have their own page. Then estimate the tenant share and the housing authority payment with the
         <a href="/tools/section-8-rent-calculator" class="link">Section 8 rent calculator</a>. Did your housing
         authority cut its payment standard? See the
         <a href="/guides/section-8-rent-limits/payment-standard-cuts-2026" class="link">payment standard cuts tracker</a>.
@@ -102,7 +102,7 @@ const s8 = [...metros].sort((a, b) => a.short.localeCompare(b.short));
         {
           s8.map((m) => (
             <li>
-              <a href={metroPath(m)} class="block rounded-full bg-page px-3 py-1 text-[14px] hover:text-minium">
+              <a href={metroHref(m)} class="block rounded-full bg-page px-3 py-1 text-[14px] hover:text-minium">
                 {m.short} <span class="text-muted">{usd(m.fmr2027[2] ?? 0)}</span>
               </a>
             </li>

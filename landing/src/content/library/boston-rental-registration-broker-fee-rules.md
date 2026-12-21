@@ -92,7 +92,7 @@ What the EOHLC FAQ says for landlords:
 
 A tenant still pays a broker that the tenant hired to work only for the tenant. The broker must give a written fee disclosure before the lease is signed, stating who hired the broker, who pays and how much.
 
-What this means for your budget: a Boston leasing fee is now an owner cost, like a manager's leasing fee. Use HUD's FY2027 two-bedroom Fair Market Rent for the Boston metro, $3,008, as a test rent. A fee of one month's rent is $3,008 on your books, not the tenant's. See the [Boston Fair Market Rent 2027 page](/guides/section-8-rent-limits/boston-fair-market-rent-2027) for other sizes, and test the cost with our [property management fee calculator](/tools/property-management-fee-calculator).
+What this means for your budget: a Boston leasing fee is now an owner cost, like a manager's leasing fee. Use HUD's FY2027 two-bedroom Fair Market Rent for the Boston metro, $3,008, as a test rent. A fee of one month's rent is $3,008 on your books, not the tenant's. See the [Boston Fair Market Rent 2027 page](/guides/section-8-rent-limits#boston) for other sizes, and test the cost with our [property management fee calculator](/tools/property-management-fee-calculator).
 
 ## What are Massachusetts security deposit rules?
 
