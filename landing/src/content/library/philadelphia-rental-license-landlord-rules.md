@@ -139,7 +139,7 @@ The same section bans a rent rise or a notice to vacate in response to a code ci
 
 ## How do these rules fit your rent plan?
 
-Rents in the Philadelphia metro moved little this year. HUD's FY2027 fair market rent for a 2-bedroom is $1,860, up 2.8% from $1,810. See our [Philadelphia fair market rent 2027 page](/guides/section-8-rent-limits/philadelphia-fair-market-rent-2027).
+Rents in the Philadelphia metro moved little this year. HUD's FY2027 fair market rent for a 2-bedroom is $1,860, up 2.8% from $1,810. See our [Philadelphia fair market rent 2027 page](/guides/section-8-rent-limits#philadelphia).
 
 Add the city costs to your budget: $69 per unit, a lead test for older stock, and the time to pull a certificate for each lease. To compare that with a manager's fee, use our [property management fee calculator](/tools/property-management-fee-calculator).
 

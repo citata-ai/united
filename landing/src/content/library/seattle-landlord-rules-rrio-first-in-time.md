@@ -112,7 +112,7 @@ Commerce shows its 2026 math: (364.344 − 354.824) ÷ 354.824 + 0.07 = 9.683%. 
 
 Worked example, 2027: on a $2,549 rent (HUD's FY2027 fair market rent for a Seattle-area 2-bedroom), the most you can add is 10%, or $254.90. But a 10% increase also triggers Seattle's EDRA notice, next.
 
-Seattle also limits one more gap: a month-to-month rent can be at most 5% above the rent for a lease (Renting in Seattle). For more on Seattle-area rents, see [Seattle fair market rent 2027](/guides/section-8-rent-limits/seattle-fair-market-rent-2027).
+Seattle also limits one more gap: a month-to-month rent can be at most 5% above the rent for a lease (Renting in Seattle). For more on Seattle-area rents, see [Seattle fair market rent 2027](/guides/section-8-rent-limits#seattle).
 
 ## When does a Seattle owner pay economic displacement relocation help?
 

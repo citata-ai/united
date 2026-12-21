@@ -61,7 +61,7 @@ HUD's fair market rent for a 2-bedroom in St. Louis rose 10.8% for FY2027, from 
 
 Source: HUD FY2027 and FY2026 FMR files. Every size rose by more than 10%.
 
-What this means for you: under 24 CFR 982.503, a housing authority can set its payment standard at 90% to 110% of the FMR without HUD approval. A higher FMR gives the authority room to pay more for a voucher unit. Ask the St. Louis Housing Authority or the county authority for its current payment standard. See all sizes on the [St. Louis fair market rent 2027 page](/guides/section-8-rent-limits/st-louis-fair-market-rent-2027).
+What this means for you: under 24 CFR 982.503, a housing authority can set its payment standard at 90% to 110% of the FMR without HUD approval. A higher FMR gives the authority room to pay more for a voucher unit. Ask the St. Louis Housing Authority or the county authority for its current payment standard. See all sizes on the [St. Louis fair market rent 2027 page](/guides/section-8-rent-limits#st-louis).
 
 ## Are St. Louis rents rising or falling?
 

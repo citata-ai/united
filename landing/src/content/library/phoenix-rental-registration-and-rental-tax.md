@@ -83,7 +83,7 @@ This is general information, not tax advice. Ask a tax professional about your p
 
 No. ARS 33-1329 states that rent control on private homes is a matter of statewide concern and is preempted by the state. Cities and towns, including charter cities, "shall not have the power to control rents". The ban does not apply to housing owned, financed, insured or subsidized by a state agency, city or town.
 
-So in Phoenix, the rent is what the lease says. The market sets it. Here is where the market stands on HUD's numbers: the FY2027 fair market rent for a Phoenix-area 2-bedroom is $1,734, down 5.7% from $1,839. That was one of the 4 biggest drops among the 50 largest metro areas. See [Phoenix fair market rent 2027](/guides/section-8-rent-limits/phoenix-fair-market-rent-2027) for each size.
+So in Phoenix, the rent is what the lease says. The market sets it. Here is where the market stands on HUD's numbers: the FY2027 fair market rent for a Phoenix-area 2-bedroom is $1,734, down 5.7% from $1,839. That was one of the 4 biggest drops among the 50 largest metro areas. See [Phoenix fair market rent 2027](/guides/section-8-rent-limits#phoenix) for each size.
 
 ## What does the Arizona Residential Landlord and Tenant Act require on deposits?
 

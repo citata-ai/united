@@ -86,7 +86,7 @@ Fee rules that change the bill:
 - **No refunds.** PLI does not refund fees, except fees it collected in error.
 - **Late renewal.** Renew at least 30 days before the permit expires, or pay a late fee.
 
-The permit fee is small next to the rent. The HUD fair market rent for a 2-bedroom in the Pittsburgh metro is $1,389 a month for FY2027, up 6.9% from $1,299 (HUD FY2027 FMR). See the [Pittsburgh fair market rent 2027 page](/guides/section-8-rent-limits/pittsburgh-fair-market-rent-2027) for all bedroom sizes.
+The permit fee is small next to the rent. The HUD fair market rent for a 2-bedroom in the Pittsburgh metro is $1,389 a month for FY2027, up 6.9% from $1,299 (HUD FY2027 FMR). See the [Pittsburgh fair market rent 2027 page](/guides/section-8-rent-limits#pittsburgh) for all bedroom sizes.
 
 ## How does the Pittsburgh permit process work?
 

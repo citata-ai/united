@@ -71,7 +71,7 @@ Worked example:
 | 12 houses, 1 owner | 1 | $5 |
 | 3 owners, 1 manager files for all | 3 | $15 |
 
-The registry is small next to the rent. HUD's FY2027 fair market rent for a 2-bedroom in the Indianapolis-Carmel metro is $1,536 a month, up 4.3% from $1,473. See all sizes on the [Indianapolis fair market rent 2027 page](/guides/section-8-rent-limits/indianapolis-fair-market-rent-2027).
+The registry is small next to the rent. HUD's FY2027 fair market rent for a 2-bedroom in the Indianapolis-Carmel metro is $1,536 a month, up 4.3% from $1,473. See all sizes on the [Indianapolis fair market rent 2027 page](/guides/section-8-rent-limits#indianapolis).
 
 ## How big is the Indianapolis registry, and is it enforced?
 

@@ -131,6 +131,6 @@ St. Louis County rules differ because the County is a separate government. In un
 
 If the property is inside a town, ask the town whether it runs its own permit or contracts with the County.
 
-Missouri law limits both governments. RSMo 441.043 bars any city or county from regulating the amount of rent, and since 2025-08-28 from limiting security deposits. For HUD rents in the metro, see the [St. Louis fair market rent 2027 page](/guides/section-8-rent-limits/st-louis-fair-market-rent-2027).
+Missouri law limits both governments. RSMo 441.043 bars any city or county from regulating the amount of rent, and since 2025-08-28 from limiting security deposits. For HUD rents in the metro, see the [St. Louis fair market rent 2027 page](/guides/section-8-rent-limits#st-louis).
 
 This is general information, not legal advice. Check the current law or ask a local attorney.

@@ -129,6 +129,6 @@ Penalties start at $400. The BSEED guide lists tickets from $400, liens on the p
 
 Repeat problems bring more visits. Properties with repeat violations face more frequent inspections.
 
-Rents in the Detroit metro rose slightly this year. HUD's FY2027 two-bedroom Fair Market Rent is $1,459, up 3.4% from $1,411. One $195 inspection over a 3-year certificate is about $5.42 a month per unit. See the [Detroit Fair Market Rent 2027 page](/guides/section-8-rent-limits/detroit-fair-market-rent-2027) for all sizes. For help to manage the process, see our [property management page](/property-management).
+Rents in the Detroit metro rose slightly this year. HUD's FY2027 two-bedroom Fair Market Rent is $1,459, up 3.4% from $1,411. One $195 inspection over a 3-year certificate is about $5.42 a month per unit. See the [Detroit Fair Market Rent 2027 page](/guides/section-8-rent-limits#detroit) for all sizes. For help to manage the process, see our [property management page](/property-management).
 
 This is general information, not legal advice. Check the current law or ask a local attorney.

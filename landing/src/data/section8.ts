@@ -1,6 +1,7 @@
 // HUD FY2027 Fair Market Rents for the Section 8 pages (src/pages/guides/section-8-rent-limits/).
 // The JSON comes from tools/section8/build.py. Do not edit it by hand: every number is HUD's.
 import data from "./fmr-fy2027.json";
+import { foldedMetros } from "../../section8-folded.js";
 
 export interface Metro {
   rank: number;
@@ -32,6 +33,16 @@ export const bedrooms = ["Studio (0 BR)", "1 bedroom", "2 bedrooms", "3 bedrooms
 
 export const metroPath = (m: Metro) =>
   `/guides/section-8-rent-limits/${m.slug}-fair-market-rent-2027`;
+
+/**
+ * B056 (2026-12-21): only metros with local payment standard data keep their own page. The rest
+ * live as a row in the hub table; their old URLs answer 301 (landing/section8-folded.js).
+ */
+export const hasOwnPage = (m: Metro) => !foldedMetros.has(m.slug);
+export const pageMetros = metros.filter(hasOwnPage);
+/** Link to a metro: its own page, or its row in the hub table. */
+export const metroHref = (m: Metro) =>
+  hasOwnPage(m) ? metroPath(m) : `/guides/section-8-rent-limits#${m.slug}`;
 export const bySlug = (slug: string) => metros.find((m) => m.slug === slug);
 
 export const usd = (n: number) => `$${n.toLocaleString("en-US")}`;

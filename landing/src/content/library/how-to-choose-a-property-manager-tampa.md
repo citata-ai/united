@@ -68,7 +68,7 @@ The rules that most often cost Tampa owners money are the state deposit rules in
 
 The deposit notice rule applies to a manager who rents your units if the landlord side has 5 or more units. Ask the manager to show you the notice template they use, with the exact disclosure text from 83.49(2)(d).
 
-Worked example: a Tampa two-bedroom at $1,917 a month, HUD's FY2027 Fair Market Rent for the metro, down 3.0% from FY2026. With a deposit of one month's rent in an account where the landlord elects 5% simple interest, the tenant earns $1,917 × 5% = $95.85 a year. See the [Tampa Fair Market Rent 2027 page](/guides/section-8-rent-limits/tampa-fair-market-rent-2027) for other sizes.
+Worked example: a Tampa two-bedroom at $1,917 a month, HUD's FY2027 Fair Market Rent for the metro, down 3.0% from FY2026. With a deposit of one month's rent in an account where the landlord elects 5% simple interest, the tenant earns $1,917 × 5% = $95.85 a year. See the [Tampa Fair Market Rent 2027 page](/guides/section-8-rent-limits#tampa) for other sizes.
 
 ## What should a Tampa management agreement say?
 

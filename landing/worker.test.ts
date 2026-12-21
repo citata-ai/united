@@ -1,5 +1,8 @@
 import { describe, expect, it } from "vitest";
 import { cacheControl, movedPath, noTransform } from "./worker.js";
+import { foldedMetros } from "./section8-folded.js";
+import fmrData from "./src/data/fmr-fy2027.json";
+import { cuts } from "./src/data/payment-standard-cuts.ts";
 
 describe("cacheControl", () => {
   it("caches fonts for a year and images for 30 days", () => {
@@ -30,6 +33,28 @@ describe("movedPath", () => {
     );
     expect(movedPath("/guides")).toBeNull();
     expect(movedPath("/section-80")).toBeNull();
+  });
+  it("sends folded metro pages to their row in the hub table, in one hop", () => {
+    expect(movedPath("/guides/section-8-rent-limits/boston-fair-market-rent-2027")).toBe(
+      "/guides/section-8-rent-limits#boston",
+    );
+    expect(movedPath("/guides/section-8-rent-limits/boston-fair-market-rent-2027/")).toBe(
+      "/guides/section-8-rent-limits#boston",
+    );
+    expect(movedPath("/section-8/boston-fair-market-rent-2027")).toBe(
+      "/guides/section-8-rent-limits#boston",
+    );
+    expect(movedPath("/guides/section-8-rent-limits/boston-fair-market-rent-2027.md")).toBe(
+      "/guides/section-8-rent-limits.md",
+    );
+    expect(movedPath("/guides/section-8-rent-limits/chicago-fair-market-rent-2027")).toBeNull();
+    expect(movedPath("/guides/section-8-rent-limits/payment-standard-cuts-2026")).toBeNull();
+    expect(movedPath("/guides/section-8-rent-limits")).toBeNull();
+  });
+  it("folds exactly the metros with no local payment standard data", () => {
+    const local = new Set(cuts.map((c) => c.metroSlug).filter(Boolean));
+    const expected = fmrData.metros.map((m) => m.slug).filter((s) => !local.has(s));
+    expect([...foldedMetros].sort()).toEqual(expected.sort());
   });
 });
 

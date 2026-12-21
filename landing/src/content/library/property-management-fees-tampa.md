@@ -121,7 +121,7 @@ The deposit rule is where mistakes cost money. Under Florida Statutes 83.49:
 
 Ask each manager who sends this notice and how. A missed notice can cost you the right to keep part of the deposit.
 
-Rents matter for fees too. HUD's FY2027 fair market rent for a 2-bedroom in the Tampa metro fell 3.0%, from $1,977 to $1,917. A lower rent shrinks a percentage fee in dollars. A flat fee stays the same. See all bedroom sizes on the [Tampa fair market rent 2027 page](/guides/section-8-rent-limits/tampa-fair-market-rent-2027).
+Rents matter for fees too. HUD's FY2027 fair market rent for a 2-bedroom in the Tampa metro fell 3.0%, from $1,977 to $1,917. A lower rent shrinks a percentage fee in dollars. A flat fee stays the same. See all bedroom sizes on the [Tampa fair market rent 2027 page](/guides/section-8-rent-limits#tampa).
 
 This is general information, not legal advice. Check the current law or ask a local attorney.
 

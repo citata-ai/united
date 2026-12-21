@@ -3,7 +3,7 @@
 // Every number comes from src/data/fmr-fy2027.json (tools/section8/build.py).
 import Guide from "../../../layouts/Guide.astro";
 import Section8Cta from "../../../components/Section8Cta.astro";
-import { datasetSchema, fmr, metroPath, metros, pct, published, src, updated, usd } from "../../../data/section8.ts";
+import { datasetSchema, fmr, hasOwnPage, metroPath, metros, pct, published, src, updated, usd } from "../../../data/section8.ts";
 
 const two = (i: number) => (m: (typeof metros)[number]) => m.fmr2027[i] ?? 0;
 type M = (typeof metros)[number];
@@ -47,6 +47,7 @@ const fm = {
 
 const headings = [
   { depth: 2, slug: "table", text: "FY2027 Fair Market Rents, 50 metros" },
+  { depth: 2, slug: "areas", text: "Counties and housing authorities by metro" },
   { depth: 2, slug: "how-to-read", text: "How to read this table" },
 ];
 
@@ -66,7 +67,7 @@ const dataset = datasetSchema({
   method={`How we made this page: a script read every number from HUD's FY2027 and FY2026 FMR files (fetched ${fmr.fetched}). We check sample pages against the HUD files by hand. This page is not legal advice.`}
 >
   <h2 id="table">FY2027 Fair Market Rents, 50 metros</h2>
-  <p>Monthly FMR in dollars by unit size. Select a column title to sort. Select a metro for its full page.</p>
+  <p>Monthly FMR in dollars by unit size. Select a column title to sort. Metros with local payment standard news link to their own page.</p>
   <table id="fmr-hub">
     <thead>
       <tr>
@@ -83,8 +84,8 @@ const dataset = datasetSchema({
     <tbody>
       {
         metros.map((m) => (
-          <tr>
-            <td data-v={m.short}><a href={metroPath(m)}>{m.short}</a></td>
+          <tr id={m.slug}>
+            <td data-v={m.short}>{hasOwnPage(m) ? <a href={metroPath(m)}>{m.short}</a> : m.short}</td>
             <td data-v={m.states.join("-")}>{m.states.join("-")}</td>
             {m.fmr2027.map((v) => (
               <td data-v={v}>{usd(v)}</td>
@@ -99,6 +100,27 @@ const dataset = datasetSchema({
     Source: <a href={fmr.fy2027Url}>HUD FY2027 FMRs</a> and <a href={fmr.fy2026Url}>HUD revised FY2026 FMRs</a>. Rows
     are in order of population (HUD pop2024).
   </p>
+
+  <h2 id="areas">Counties and housing authorities by metro</h2>
+  <p>
+    Each HUD metro FMR area covers all or part of these counties (HUD FY2027 file). One large housing authority is
+    named for each area. Other PHAs in the same area can set different payment standards.
+  </p>
+  <ul>
+    {
+      metros.map((m) => (
+        <li>
+          <strong>{m.short}</strong> ({m.hudName}, HUD code {m.hudAreaCode}): {m.counties.join("; ")}.
+          {m.pha.name ? (
+            <>
+              {" "}
+              {m.pha.url ? <a href={m.pha.url}>{m.pha.name}</a> : m.pha.name}.
+            </>
+          ) : null}
+        </li>
+      ))
+    }
+  </ul>
 
   <h2 id="how-to-read">How to read this table</h2>
   <p>

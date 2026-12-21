@@ -79,7 +79,7 @@ Rules that apply to every increase:
 - **Written notice.** Give tenants written notice of the ordinance and their rights at the start of a lease and with any rent increase notice, in the language you used to negotiate the lease.
 - **Petitions.** You can file a Fair Return Petition for more than the cap, or a Capital Improvement Petition for a pass-through. A hearing officer decides each one.
 
-For HUD rents by size in the same market, see the [Orange County fair market rent 2027 page](/guides/section-8-rent-limits/orange-county-ca-fair-market-rent-2027).
+For HUD rents by size in the same market, see the [Orange County fair market rent 2027 page](/guides/section-8-rent-limits#orange-county-ca).
 
 ## Must Santa Ana owners register units?
 

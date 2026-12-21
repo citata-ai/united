@@ -75,7 +75,7 @@ The San Jose ARO allows an Annual General Increase of no more than 5% of the mon
 | $3,272 | $163.60 | $3,435.60 |
 | $4,000 | $200.00 | $4,200.00 |
 
-$3,272 is HUD's FY2027 2-bedroom fair market rent for the San Jose metro, down 6.1% from $3,483. See the [San Jose fair market rent 2027 page](/guides/section-8-rent-limits/san-jose-fair-market-rent-2027).
+$3,272 is HUD's FY2027 2-bedroom fair market rent for the San Jose metro, down 6.1% from $3,483. See the [San Jose fair market rent 2027 page](/guides/section-8-rent-limits#san-jose).
 
 Rules that change the math:
 
