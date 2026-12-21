@@ -163,7 +163,7 @@ Pages that went to stage and then to prod. Rule: `docs/growth-loop.md` "Publish 
 
 ## Tick 2026-12-21 (B056 Section 8 metro index triage)
 
-- https://citata.ai/guides/section-8-rent-limits. H04 (H04-E3). 39 near-duplicate metro pages (0 Google impressions since 2026-11-20) now answer 301 to their row in the hub table; 11 metro pages with local payment standard data stay. On stage.
+- https://citata.ai/guides/section-8-rent-limits. H04 (H04-E3). 39 near-duplicate metro pages (0 Google impressions since 2026-11-20) now answer 301 to their row in the hub table; 11 metro pages with local payment standard data stay. Live 2026-12-21 (prod deploy by site-cd from the pre-push hook; smoke: /, /property-management, /case-studies/fridman-properties 200, www 301, boston URL 301 to #boston).
 
 ## Asks for Tao (tick 2026-12-21)
 
