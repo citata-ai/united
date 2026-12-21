@@ -3,10 +3,10 @@ title: "Maintenance Request Policy Template for Tenants — Citata.ai"
 description: "A free maintenance request policy template: emergency list, how tenants submit requests, response times, tenant duties and entry rules, with state law notes."
 headline: "Maintenance Request Policy Template for Rentals"
 dek: "One page that tells tenants what an emergency is, how to report it, and when you respond."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-21"
+updated: "2026-12-21"
 answer: "A maintenance request policy tells tenants 5 things: what counts as an emergency, how to submit a request, how fast you respond, which repairs are the tenant's job, and when you may enter to repair. Keep it to one page, attach it to the lease, and match the response times to your state's repair law. A full template is below."
-visible: false
+visible: true
 cluster: "glossary-templates"
 kind: "template"
 priority: 3

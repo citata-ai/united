@@ -3,10 +3,10 @@ title: "Maintenance as a Revenue Center for Property Managers — Citata.ai"
 description: "Maintenance can earn money for a property management company if owners see every fee. The revenue models, a margin check, disclosure rules and trust risks."
 headline: "Maintenance as a Revenue Center Without Losing Owner Trust"
 dek: "Markups, coordination fees and in-house labor can all work. Hidden profit cannot."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-21"
+updated: "2026-12-21"
 answer: "Yes, maintenance can be a profit center, if the owner agreed to each fee in writing and sees it on the statement. The common models are a markup on vendor invoices, a flat coordination fee, in-house labor billed at a set rate, and add-on services like seasonal and preventive work. The NARPM Code of Ethics bars members from taking any profit or rebate not fully disclosed to and approved by the client."
-visible: false
+visible: true
 cluster: "pm-business"
 kind: "guide"
 priority: 3
