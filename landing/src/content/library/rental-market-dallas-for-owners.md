@@ -57,7 +57,7 @@ HUD's fair market rent for a Dallas-area 2-bedroom fell 6.4% for FY2027, from $1
 
 Source: HUD FY2027 and revised FY2026 FMR files for the Dallas, TX HUD Metro FMR Area (Dallas, Collin, Denton, Ellis, Kaufman, Rockwall and other counties).
 
-What it means for a voucher owner: the payment standard range (90% to 110% of FMR) for a 2-bedroom moved from $1,738–$2,124 to $1,626–$1,988. But a housing authority cannot cut a current family's payment standard sooner than 2 years after the decrease takes effect, and the family must get 12 months' notice (24 CFR 982.505(c)(3)). The full table is on our [Dallas fair market rent 2027](/guides/section-8-rent-limits/dallas-fair-market-rent-2027) page.
+What it means for a voucher owner: the payment standard range (90% to 110% of FMR) for a 2-bedroom moved from $1,738–$2,124 to $1,626–$1,988. But a housing authority cannot cut a current family's payment standard sooner than 2 years after the decrease takes effect, and the family must get 12 months' notice (24 CFR 982.505(c)(3)). The full table is on our [Dallas fair market rent 2027](/guides/section-8-rent-limits#dallas) page.
 
 ## Are Dallas rents rising or falling?
 

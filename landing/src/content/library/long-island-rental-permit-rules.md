@@ -95,7 +95,7 @@ HCR notes that Order 58 (2023-24) applied only to the Village of Hempstead.
 
 Which buildings ETPA covers: section 5 of the act exempts buildings with fewer than six dwelling units, and buildings completed or substantially rehabilitated on or after January 1, 1974. So a single-family rental or a 4-unit building is outside ETPA, but it still needs the town or village permit.
 
-A worked example: a stabilized unit at $2,689, the HUD FY2027 2-bedroom fair market rent for Nassau-Suffolk, renews for one year from October 2026. The increase is at most 1.50%, or $40.34. See the [Nassau-Suffolk fair market rent 2027 page](/guides/section-8-rent-limits/nassau-suffolk-fair-market-rent-2027).
+A worked example: a stabilized unit at $2,689, the HUD FY2027 2-bedroom fair market rent for Nassau-Suffolk, renews for one year from October 2026. The increase is at most 1.50%, or $40.34. See the [Nassau-Suffolk fair market rent 2027 page](/guides/section-8-rent-limits#nassau-suffolk).
 
 ## What happens if a Long Island owner rents without a permit?
 

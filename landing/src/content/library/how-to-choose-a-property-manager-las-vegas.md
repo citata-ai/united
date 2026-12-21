@@ -66,7 +66,7 @@ A Las Vegas manager must know Nevada's landlord-tenant limits, because state law
 | Deposit return | Return the remainder within 30 days, or owe the full deposit plus up to the same amount (NRS 118A.242) | Risk up to $10,116 on a full deposit |
 | Late fee cap | No more than 5% of the periodic rent, and no increase based on a prior late fee (NRS 118A.210) | Up to $84.30 |
 
-The example rent is $1,686, the HUD FY2027 fair market rent for a 2-bedroom in the Las Vegas-Henderson-North Las Vegas area. See the [Las Vegas fair market rent 2027 page](/guides/section-8-rent-limits/las-vegas-fair-market-rent-2027).
+The example rent is $1,686, the HUD FY2027 fair market rent for a 2-bedroom in the Las Vegas-Henderson-North Las Vegas area. See the [Las Vegas fair market rent 2027 page](/guides/section-8-rent-limits#las-vegas).
 
 Many Las Vegas Valley homes sit in HOA communities. Ask how the manager handles HOA rules, violation letters and tenant registration with the HOA. A missed HOA notice can turn into a fine on your account.
 

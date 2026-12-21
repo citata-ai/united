@@ -61,7 +61,7 @@ The cap switches from $50 to 5% at a rent of $1,000.
 | $1,442 | $72.10 | $72.10 |
 | $1,900 | $95.00 | $95.00 |
 
-$1,442 is HUD's FY2027 fair market rent for a 2-bedroom in the Cincinnati metro, up 6.6% from $1,353. See all sizes on the [Cincinnati fair market rent 2027 page](/guides/section-8-rent-limits/cincinnati-fair-market-rent-2027).
+$1,442 is HUD's FY2027 fair market rent for a 2-bedroom in the Cincinnati metro, up 6.6% from $1,353. See all sizes on the [Cincinnati fair market rent 2027 page](/guides/section-8-rent-limits#cincinnati).
 
 Watch for: a "daily" late fee breaks the once-per-payment rule. Charge one fee, once, within the cap.
 

@@ -59,7 +59,7 @@ HUD's fair market rent for a Kansas City-area 2-bedroom rose 13.8% for FY2027, f
 
 Source: HUD FY2027 and revised FY2026 FMR files for the Kansas City, MO-KS HUD Metro FMR Area. It covers both states, including Jackson, Clay, Cass and Platte counties in Missouri and Johnson and Wyandotte counties in Kansas.
 
-What it means for a voucher owner: the 2-bedroom basic range (90% to 110% of FMR, 24 CFR 982.503) moved from $1,222–$1,494 to $1,391–$1,701. Each housing authority picks its own payment standard inside that range. The full table is on our [Kansas City fair market rent 2027](/guides/section-8-rent-limits/kansas-city-fair-market-rent-2027) page.
+What it means for a voucher owner: the 2-bedroom basic range (90% to 110% of FMR, 24 CFR 982.503) moved from $1,222–$1,494 to $1,391–$1,701. Each housing authority picks its own payment standard inside that range. The full table is on our [Kansas City fair market rent 2027](/guides/section-8-rent-limits#kansas-city) page.
 
 Note the gap: the FY2027 2-bedroom FMR ($1,546) is now $145 above Apartment List's Kansas City, Missouri 2-bedroom median ($1,401). The two measure different things. The FMR is a 40th percentile gross rent, which includes utilities. The Apartment List median is a rent without utilities. Still, the gap suggests voucher rents can compete with market rents in much of the metro.
 

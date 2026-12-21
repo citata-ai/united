@@ -64,7 +64,7 @@ Worked example from the city's own page: a first-year owner of a 10-unit buildin
 
 Now scale it to a mixed portfolio: 6 single-family homes and a 24-unit building, all new to the program. Year one is $25 application fee + 30 × $25 = $775, if you file one application. Year two is 30 × $25 = $750. Ask the program whether each building needs its own application fee.
 
-Put the fee next to rent. HUD's FY2027 two-bedroom Fair Market Rent for the Kansas City metro is $1,546, up 13.8% from $1,358. That is the largest two-bedroom rise of the 50 metros in our HUD data. The $25 permit is about 1.6% of one month's rent. See the [Kansas City Fair Market Rent 2027 page](/guides/section-8-rent-limits/kansas-city-fair-market-rent-2027) for all sizes.
+Put the fee next to rent. HUD's FY2027 two-bedroom Fair Market Rent for the Kansas City metro is $1,546, up 13.8% from $1,358. That is the largest two-bedroom rise of the 50 metros in our HUD data. The $25 permit is about 1.6% of one month's rent. See the [Kansas City Fair Market Rent 2027 page](/guides/section-8-rent-limits#kansas-city) for all sizes.
 
 ## What triggers a Healthy Homes inspection?
 

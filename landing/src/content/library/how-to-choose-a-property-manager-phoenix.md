@@ -68,7 +68,7 @@ A good Phoenix manager knows the Arizona statutes that set your duties as an own
 
 ARS 33-1902(F) gives some relief: if you comply within 10 days of the complaint, the court must dismiss it. In Maricopa County, the Assessor runs the registration online.
 
-Worked example: a Phoenix two-bedroom at $1,734 a month, HUD's FY2027 Fair Market Rent for the metro, down 5.7% from FY2026. The deposit cap is 1.5 × $1,734 = $2,601. A 30-day late registration on a newly bought rental can cost $1,000 plus $100. See the [Phoenix Fair Market Rent 2027 page](/guides/section-8-rent-limits/phoenix-fair-market-rent-2027) for all sizes.
+Worked example: a Phoenix two-bedroom at $1,734 a month, HUD's FY2027 Fair Market Rent for the metro, down 5.7% from FY2026. The deposit cap is 1.5 × $1,734 = $2,601. A 30-day late registration on a newly bought rental can cost $1,000 plus $100. See the [Phoenix Fair Market Rent 2027 page](/guides/section-8-rent-limits#phoenix) for all sizes.
 
 ## What should a Phoenix management agreement say?
 

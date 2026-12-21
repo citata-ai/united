@@ -116,6 +116,6 @@ Missing registration or a missing Lead Safe Certificate is a first-degree misdem
 
 Building and Housing adds that renting without a Certificate Approving Rental Occupancy may lead to civil or criminal action against the owner or the Local Agent in Charge. A court can also order you to pay inspection fees for violations you did not fix.
 
-Plan the cost against rent. HUD's FY2027 two-bedroom Fair Market Rent for the Cleveland metro is $1,274, down 0.4% from FY2026. The $70 fee is about 5.5% of one month's rent at that level. See the [Cleveland Fair Market Rent 2027 page](/guides/section-8-rent-limits/cleveland-fair-market-rent-2027) for all sizes. If you want a manager to track the dates for you, see our [property management page](/property-management).
+Plan the cost against rent. HUD's FY2027 two-bedroom Fair Market Rent for the Cleveland metro is $1,274, down 0.4% from FY2026. The $70 fee is about 5.5% of one month's rent at that level. See the [Cleveland Fair Market Rent 2027 page](/guides/section-8-rent-limits#cleveland) for all sizes. If you want a manager to track the dates for you, see our [property management page](/property-management).
 
 This is general information, not legal advice. Check the current law or ask a local attorney.

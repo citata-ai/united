@@ -98,7 +98,7 @@ Renewal fees on the 10 pages:
 
 ## What does a San Antonio manager cost per year? A worked example
 
-A San Antonio manager costs about $2,200 to $3,300 in year 1 on a typical 2-bedroom, by our math. We used the HUD FY2027 fair market rent for a 2-bedroom in the San Antonio metro: $1,441 a month, up 1.1% from $1,426 (HUD FY2027 FMR). See the [San Antonio fair market rent 2027 page](/guides/section-8-rent-limits/san-antonio-fair-market-rent-2027).
+A San Antonio manager costs about $2,200 to $3,300 in year 1 on a typical 2-bedroom, by our math. We used the HUD FY2027 fair market rent for a 2-bedroom in the San Antonio metro: $1,441 a month, up 1.1% from $1,426 (HUD FY2027 FMR). See the [San Antonio fair market rent 2027 page](/guides/section-8-rent-limits#san-antonio).
 
 | Cost line, year 1 | 7% with 70% leasing (Stone Oak prices) | 10% with 50% leasing (Pyramis prices) | Flat $150 (Ziprent prices) |
 |---|---|---|---|

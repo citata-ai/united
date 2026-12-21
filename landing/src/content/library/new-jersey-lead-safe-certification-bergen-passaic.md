@@ -101,7 +101,7 @@ Paterson exempts owner-occupied single-family homes and premises built after 198
 
 Other towns in both counties may have similar rules. Search your town's code on eCode360, or call the building or housing office before you sign a new lease.
 
-Rent context: HUD's FY2027 fair market rent for a 2-bedroom in the Bergen-Passaic area is $2,282 a month, down 1.8%. A $380 inspection is about 17% of one month's rent. See the [Bergen-Passaic fair market rent 2027 page](/guides/section-8-rent-limits/bergen-passaic-fair-market-rent-2027).
+Rent context: HUD's FY2027 fair market rent for a 2-bedroom in the Bergen-Passaic area is $2,282 a month, down 1.8%. A $380 inspection is about 17% of one month's rent. See the [Bergen-Passaic fair market rent 2027 page](/guides/section-8-rent-limits#bergen-passaic).
 
 Turnover checklist for a Bergen or Passaic owner:
 

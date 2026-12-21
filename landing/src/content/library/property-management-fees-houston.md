@@ -109,7 +109,7 @@ Other cost drivers to price in:
 - **Make-ready work.** Texas Lone Star charges $100 for make-ready management on its lower plans.
 - **Maintenance fees.** Flat Fee Landlord adds a 10% maintenance coordination fee to vendor bills. TexasRenters says it does not mark up maintenance.
 - **Eviction work.** RPM Prestige lists $275 plus cost on its base plan. Several firms sell eviction protection.
-- **Falling rents.** HUD's FY2027 fair market rent for a Houston-area 2-bedroom fell 4.8%, from $1,573 to $1,497. A percent fee falls with the rent. A flat fee does not. See [Houston fair market rent 2027](/guides/section-8-rent-limits/houston-fair-market-rent-2027).
+- **Falling rents.** HUD's FY2027 fair market rent for a Houston-area 2-bedroom fell 4.8%, from $1,573 to $1,497. A percent fee falls with the rent. A flat fee does not. See [Houston fair market rent 2027](/guides/section-8-rent-limits#houston).
 
 This is general information, not legal advice. Check the current law or ask a local attorney.
 

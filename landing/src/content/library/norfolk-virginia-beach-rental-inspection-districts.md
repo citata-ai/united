@@ -108,6 +108,6 @@ The Virginia Residential Landlord and Tenant Act (VRLTA) caps security deposits 
 | More than 1 tenant | One check payable to all tenants, unless all agree otherwise in writing |
 | No forwarding address | Hold the deposit; after 1 year past the 45-day period you may send it to the State Treasurer as unclaimed property |
 
-Worked example: HUD's FY2027 fair market rent for a 2-bedroom in the Virginia Beach-Norfolk-Newport News area is $1,667, down 2.7% from $1,713. At that rent, the deposit cap is $3,334. See all sizes on the [Virginia Beach-Norfolk fair market rent 2027 page](/guides/section-8-rent-limits/virginia-beach-norfolk-fair-market-rent-2027).
+Worked example: HUD's FY2027 fair market rent for a 2-bedroom in the Virginia Beach-Norfolk-Newport News area is $1,667, down 2.7% from $1,713. At that rent, the deposit cap is $3,334. See all sizes on the [Virginia Beach-Norfolk fair market rent 2027 page](/guides/section-8-rent-limits#virginia-beach-norfolk).
 
 This is general information, not legal advice. Check the current law or ask a local attorney.

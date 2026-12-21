@@ -98,7 +98,7 @@ Other fees on the pages: Evernest lists a $149 yearly property condition report 
 
 ## What does a Nashville manager cost per year? A worked example
 
-A Nashville manager costs about $2,400 to $3,300 in year 1 on a typical 2-bedroom, by our math. We used the HUD FY2027 fair market rent for a 2-bedroom in the Nashville metro: $1,798 a month, up 3.9% from $1,730 (HUD FY2027 FMR). See the [Nashville fair market rent 2027 page](/guides/section-8-rent-limits/nashville-fair-market-rent-2027).
+A Nashville manager costs about $2,400 to $3,300 in year 1 on a typical 2-bedroom, by our math. We used the HUD FY2027 fair market rent for a 2-bedroom in the Nashville metro: $1,798 a month, up 3.9% from $1,730 (HUD FY2027 FMR). See the [Nashville fair market rent 2027 page](/guides/section-8-rent-limits#nashville).
 
 | Cost line, year 1 | 8% manager (Evernest prices) | 10% manager (RENEW prices) | Flat manager (Mynd prices) |
 |---|---|---|---|

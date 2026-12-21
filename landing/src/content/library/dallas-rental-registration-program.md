@@ -112,7 +112,7 @@ The city must end rent control when the governor ends the state of disaster. So 
 
 Dallas rents fell this year, so fixed costs weigh more. HUD's FY2027 two-bedroom Fair Market Rent for the Dallas metro is $1,807, down 6.4% from $1,931. That is the largest two-bedroom drop of the 50 metros in our HUD data.
 
-The $74 fee is 4.1% of one month's rent at $1,807. A 10% management fee on the same rent is $180.70 a month. See the [Dallas Fair Market Rent 2027 page](/guides/section-8-rent-limits/dallas-fair-market-rent-2027) for all bedroom sizes. To test fee scenarios, use our [property management fee calculator](/tools/property-management-fee-calculator).
+The $74 fee is 4.1% of one month's rent at $1,807. A 10% management fee on the same rent is $180.70 a month. See the [Dallas Fair Market Rent 2027 page](/guides/section-8-rent-limits#dallas) for all bedroom sizes. To test fee scenarios, use our [property management fee calculator](/tools/property-management-fee-calculator).
 
 A short checklist for each Dallas rental:
 

@@ -67,7 +67,7 @@ The rules that come with the cap:
 - **Penalties.** An increase over the cap, or a second increase within 12 months, can bring administrative penalties up to $25,000.
 - **Fair rate of return.** You can petition the city for a hearing examiner to review an increase above the cap. You must give documents that justify it.
 
-Worked example: a covered pre-1995 apartment rents for $2,201, the HUD FY2027 2-bedroom fair market rent for the Sacramento metro. The most you can add from 2026-07-01 is 8.6% × $2,201 = $189.29, for a new rent of $2,390.29. That is far above the HUD figure, which fell 2.4% for FY2027. Price to the local market, not to the cap. See all sizes on the [Sacramento fair market rent 2027 page](/guides/section-8-rent-limits/sacramento-fair-market-rent-2027).
+Worked example: a covered pre-1995 apartment rents for $2,201, the HUD FY2027 2-bedroom fair market rent for the Sacramento metro. The most you can add from 2026-07-01 is 8.6% × $2,201 = $189.29, for a new rent of $2,390.29. That is far above the HUD figure, which fell 2.4% for FY2027. Price to the local market, not to the cap. See all sizes on the [Sacramento fair market rent 2027 page](/guides/section-8-rent-limits#sacramento).
 
 The TPP also limits evictions. After a tenant has lived in the unit for more than 12 months, the city says you must offer to renew the agreement and you need a just cause to evict. The city lists failure to pay rent, breach of the agreement, criminal or nuisance activity, failure to give access, and necessary repairs that need the unit empty.
 

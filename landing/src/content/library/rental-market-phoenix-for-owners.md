@@ -43,7 +43,7 @@ sources:
 
 HUD's fair market rent for a 2-bedroom in Phoenix fell 5.7% for FY2027, from $1,839 to $1,734 a month. The drop is $105 a month, or $1,260 a year. Every bedroom size fell. The smallest drop was 4.6% (studio). The largest was 6.7% (3 and 4 bedrooms).
 
-The FY2027 numbers took effect on 2026-10-01. Housing authorities use fair market rent to set voucher payment standards. A lower FMR can lower what a voucher covers when the City of Phoenix Housing Department updates its standards. For all bedroom sizes, see the [Phoenix fair market rent 2027 page](/guides/section-8-rent-limits/phoenix-fair-market-rent-2027).
+The FY2027 numbers took effect on 2026-10-01. Housing authorities use fair market rent to set voucher payment standards. A lower FMR can lower what a voucher covers when the City of Phoenix Housing Department updates its standards. For all bedroom sizes, see the [Phoenix fair market rent 2027 page](/guides/section-8-rent-limits#phoenix).
 
 What to do if you rent to a voucher holder: check the payment standard before each renewal. Do not assume the old number holds.
 

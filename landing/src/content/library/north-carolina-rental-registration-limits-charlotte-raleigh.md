@@ -92,7 +92,7 @@ Raleigh cannot require registration of ordinary long-term rentals, because G.S. 
 - **Multi-unit cap.** In a multi-unit building, no more than 25% of units, or 2 units, whichever is greater, may be short-term rentals.
 - **No events.** In residential zones, guests may not hold special events.
 
-For long-term rentals in both cities, follow state law. HUD's FY2027 2-bedroom fair market rent is $1,785 in the Charlotte metro (up 5.9%) and $1,689 in the Raleigh metro (down 3.5%). See the [Charlotte](/guides/section-8-rent-limits/charlotte-fair-market-rent-2027) and [Raleigh](/guides/section-8-rent-limits/raleigh-fair-market-rent-2027) fair market rent pages.
+For long-term rentals in both cities, follow state law. HUD's FY2027 2-bedroom fair market rent is $1,785 in the Charlotte metro (up 5.9%) and $1,689 in the Raleigh metro (down 3.5%). See the [Charlotte](/guides/section-8-rent-limits#charlotte) and [Raleigh](/guides/section-8-rent-limits#raleigh) fair market rent pages.
 
 ## Can North Carolina cities cap rent?
 

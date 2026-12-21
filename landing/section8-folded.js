@@ -1,0 +1,47 @@
+/**
+ * Section 8 metro pages folded into the hub table (B056, 2026-12-21). Google kept these pages as
+ * "crawled, not indexed" since 2026-10-30: they shared about 90% of their text. Each old URL answers
+ * 301 to its row in the hub table. Pages with local payment standard data (src/data/payment-standard-cuts.ts)
+ * stay. landing/worker.test.ts checks this list against the data.
+ */
+export const foldedMetros = new Set([
+  "houston",
+  "philadelphia",
+  "atlanta",
+  "dallas",
+  "phoenix",
+  "riverside-san-bernardino",
+  "detroit",
+  "boston",
+  "tampa",
+  "orange-county-ca",
+  "seattle",
+  "nassau-suffolk",
+  "baltimore",
+  "orlando",
+  "st-louis",
+  "fort-worth",
+  "san-antonio",
+  "austin",
+  "las-vegas",
+  "pittsburgh",
+  "sacramento",
+  "kansas-city",
+  "cincinnati",
+  "charlotte",
+  "newark",
+  "cleveland",
+  "indianapolis",
+  "fort-lauderdale",
+  "san-jose",
+  "nashville",
+  "san-francisco",
+  "virginia-beach-norfolk",
+  "jacksonville",
+  "san-juan-pr",
+  "milwaukee",
+  "west-palm-beach",
+  "raleigh",
+  "bergen-passaic",
+  "oklahoma-city",
+]);
