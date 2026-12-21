@@ -591,3 +591,11 @@ kind = "site"
 title = "Section 8 metro pages: fold 39 near-duplicates into the hub table (B056)"
 ref = "https://citata.ai/guides/section-8-rent-limits"
 result = "GSC: the 50 metro pages had 996 impressions and 31 clicks to 2026-10-29, then 0 from 2026-11-20 ('crawled, not indexed'). Kept 11 pages with local payment standard data; 39 old URLs answer 301 to their hub row. H04-E3."
+
+[[entry]]
+date = "2026-12-21"
+side = "internal"
+kind = "measure"
+title = "AI visibility run 2026-12-21: brand 8 of 8, non-brand 1 of 112"
+ref = "business/marketing/ai-visibility/2026-12-21/report.md"
+result = "ChatGPT non-brand 1/56, Claude 0/56 (cites 3). Landlord data 0/40. Claude still quotes Clutch $50-$99. AI bots 2,072 in 7 days, 2 ChatGPT referrals."
