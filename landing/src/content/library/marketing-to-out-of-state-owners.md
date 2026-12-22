@@ -3,10 +3,10 @@ title: "How to Win Out-of-State Rental Owners as a PM Company — Citata.ai"
 description: "Out-of-state owners search your city by name, read reviews and ask AI tools. How to reach them with ads and mail, the proof they want and the reports they need."
 headline: "How to Win Out-of-State Rental Owners"
 dek: "They cannot drive by the house. Your proof, reports and speed must do it for them."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-22"
+updated: "2026-12-22"
 answer: "Out-of-state owners find a manager by searching the property's city by name, reading reviews and asking AI tools, since they cannot drive around and look. Reach them with city-named pages, Google Ads set to people interested in your area, and mail to absentee owners from county records. Win them with remote proof: photo inspection reports, a live owner portal, clear monthly statements and fast replies."
-visible: false
+visible: true
 cluster: "pm-marketing"
 kind: "how-to"
 priority: 3
