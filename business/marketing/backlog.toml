@@ -532,8 +532,8 @@ kind = "research"
 title = "Lighthouse Agentic Browsing check of property manager websites: pass counts for the companies AI names in our 50-city index vs a sample it does not name"
 demand = "PMW (2026-12-14, /blog/pmw-built-for-ai-search) builds new sites 'to earn a perfect score on the Agentic Browsing check in Google PageSpeed Insights'. Lighthouse docs (developer.chrome.com/docs/lighthouse/agentic-browsing): experimental category, pass counts not 0-100, audits for accessibility tree, layout shift, WebMCP, llms.txt. No public PM data exists. It tests a vendor claim with our own answer data, like B045."
 score = 7
-status = "idea"
-note = "Scout 2026-12-17. Run Lighthouse locally (Chrome 150 or later), --only-categories for agentic browsing; log the Lighthouse version. Report pass counts, not a made-up score. Research page gets a cover (brand/IMAGES.md section 7). Pitch to debugbear.com and the H03 list. Say plainly if named and not-named sites score the same."
+status = "staged"
+note = "Scout 2026-12-17. Run Lighthouse locally (Chrome 150 or later), --only-categories for agentic browsing; log the Lighthouse version. Report pass counts, not a made-up score. Research page gets a cover (brand/IMAGES.md section 7). Pitch to debugbear.com and the H03 list. Say plainly if named and not-named sites score the same. Tick 2026-12-22: shipped /research/agentic-browsing-property-manager-websites-2026 (182 sites; named 35% vs not named 38% pass every check). Cover via agy (omp Antigravity 403)."
 
 [[item]]
 id = "B055"

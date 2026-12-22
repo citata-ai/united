@@ -184,6 +184,10 @@ export const guideCovers: Record<string, { img: string; alt: string }> = {
     img: "research-ai-readiness-v1",
     alt: "A pop engraving under a lilac sky: a manager in an orange toga walks a row of tiled houses with a lantern and a clipboard; a brass owl sits over a door and old computers wait on carts.",
   },
+  "agentic-browsing-property-manager-websites-2026": {
+    img: "research-agentic-browsing-v1",
+    alt: "A pop engraving under a cyan sky: a bronze Roman automaton taps a cream CRT computer on a stone plinth with a rod while a manager in an orange toga holds a brass key before small tiled houses.",
+  },
   "best-ways-to-collect-rent": {
     img: "guide-best-ways-to-collect-rent-v1",
     alt: "A pop engraving under a coral sky: a man in an orange toga holding a rotary phone stands before small tiled houses in an ancient Roman property courtyard.",

@@ -1,0 +1,164 @@
+{
+  "date": "2026-12-22",
+  "lighthouse": "13.9.1",
+  "category": "agentic-browsing",
+  "groups": {
+    "named": {
+      "sites": 115,
+      "audited": 113,
+      "audits": {
+        "agent-accessibility-tree": {
+          "pass": 46,
+          "fail": 67,
+          "na": 0
+        },
+        "cumulative-layout-shift": {
+          "pass": 108,
+          "fail": 5,
+          "na": 0
+        },
+        "llms-txt": {
+          "pass": 43,
+          "fail": 11,
+          "na": 59
+        },
+        "webmcp-form-coverage": {
+          "pass": 0,
+          "fail": 0,
+          "na": 113
+        },
+        "webmcp-registered-tools": {
+          "pass": 0,
+          "fail": 0,
+          "na": 113
+        },
+        "webmcp-schema-validity": {
+          "pass": 0,
+          "fail": 0,
+          "na": 113
+        },
+        "ard-schema": {
+          "pass": 3,
+          "fail": 5,
+          "na": 105
+        }
+      },
+      "core_pass_dist": {
+        "0": 4,
+        "1": 45,
+        "2": 40,
+        "3": 24
+      },
+      "all_core_pass": 24,
+      "perfect": 40,
+      "ratio_dist": {
+        "0/2": 4,
+        "1/2": 38,
+        "1/3": 3,
+        "1/4": 4,
+        "2/2": 17,
+        "2/3": 21,
+        "3/3": 22,
+        "3/4": 3,
+        "4/4": 1
+      },
+      "has_llms_txt": 54,
+      "a11y_fail_reasons": {
+        "Links must have discernible text": 39,
+        "ARIA hidden element must not be focusable or contain focusable elements": 13,
+        "ARIA role should be appropriate for the element": 10,
+        "Select element must have an accessible name": 5,
+        "Certain ARIA roles must contain particular children": 5,
+        "Elements marked as presentational should be consistently ignored": 4,
+        "Elements must only use permitted ARIA attributes": 4,
+        "ARIA commands must have an accessible name": 3,
+        "Required ARIA attributes must be provided": 3,
+        "Elements must only use supported ARIA attributes": 3,
+        "Buttons must have discernible text": 2,
+        "ARIA input fields must have an accessible name": 2,
+        "Elements should not have tabindex greater than zero": 1,
+        "Form elements must have labels": 1
+      },
+      "any_webmcp": 0
+    },
+    "not_named": {
+      "sites": 69,
+      "audited": 69,
+      "audits": {
+        "agent-accessibility-tree": {
+          "pass": 31,
+          "fail": 38,
+          "na": 0
+        },
+        "cumulative-layout-shift": {
+          "pass": 68,
+          "fail": 1,
+          "na": 0
+        },
+        "llms-txt": {
+          "pass": 25,
+          "fail": 9,
+          "na": 35
+        },
+        "webmcp-form-coverage": {
+          "pass": 0,
+          "fail": 0,
+          "na": 69
+        },
+        "webmcp-registered-tools": {
+          "pass": 0,
+          "fail": 0,
+          "na": 69
+        },
+        "webmcp-schema-validity": {
+          "pass": 0,
+          "fail": 0,
+          "na": 69
+        },
+        "ard-schema": {
+          "pass": 4,
+          "fail": 2,
+          "na": 63
+        }
+      },
+      "core_pass_dist": {
+        "1": 29,
+        "2": 25,
+        "3": 15
+      },
+      "all_core_pass": 15,
+      "perfect": 26,
+      "ratio_dist": {
+        "1/2": 24,
+        "1/3": 4,
+        "1/4": 1,
+        "2/2": 11,
+        "2/3": 12,
+        "2/4": 1,
+        "3/3": 12,
+        "3/4": 1,
+        "4/4": 3
+      },
+      "has_llms_txt": 34,
+      "a11y_fail_reasons": {
+        "Links must have discernible text": 22,
+        "ARIA hidden element must not be focusable or contain focusable elements": 8,
+        "Buttons must have discernible text": 6,
+        "ARIA role should be appropriate for the element": 6,
+        "ARIA input fields must have an accessible name": 4,
+        "Required ARIA attributes must be provided": 4,
+        "Certain ARIA roles must contain particular children": 3,
+        "ARIA dialog and alertdialog nodes should have an accessible name": 2,
+        "Elements must only use supported ARIA attributes": 2,
+        "ARIA commands must have an accessible name": 1,
+        "ARIA toggle fields must have an accessible name": 1,
+        "Elements should not have tabindex greater than zero": 1,
+        "Select element must have an accessible name": 1,
+        "ARIA roles used must conform to valid values": 1,
+        "Elements must only use permitted ARIA attributes": 1,
+        "Form elements must have labels": 1
+      },
+      "any_webmcp": 0
+    }
+  }
+}
