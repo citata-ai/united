@@ -248,6 +248,15 @@ learned = "Run 1: 88% of answers used a directory or review site (Expertise.com 
 status = "running"
 
 [[experiment]]
+id = "H03-E2"
+hypothesis = "H03"
+start = "2026-12-22"
+actions = ["B054 (2026-12-22): Lighthouse 13.9.1 Agentic Browsing check (headless Chrome 159) on 184 manager home pages that AI cited in index runs 2026-10-19, 2026-11-02, 2026-11-16; 115 named in the citing answer, 69 cited but not named; 21 directories and all .management lead-gen domains removed; 182 loaded; full list run twice", "Research page /research/agentic-browsing-property-manager-websites-2026 + CSV (no domains, rows in hash order), linked from /guides and the AI-readiness page; tool tools/ai-visibility/agentic_audit.py", "Pitch to debugbear.com and the H03 list (waits for Tao, same as H03-E1)"]
+urls = ["https://citata.ai/research/agentic-browsing-property-manager-websites-2026", "https://citata.ai/data/agentic-browsing-property-manager-websites-2026.csv"]
+learned = "Run 2026-12-22: 66 of 182 sites (36%) pass every Agentic Browsing check that applies. Named 40 of 113 (35%) vs not named 26 of 69 (38%): no lift for named sites. Accessibility tree fails on 105 of 182 (61 have a link with no text); CLS passes on 176; llms.txt found on 88, 20 of those fail; ARD manifest on 14, 7 valid; WebMCP 0 of 182. Second full run the same day moved the accessibility tree count by 1. For client work: the PMW 'perfect Agentic Browsing score' pitch is hygiene, not a reason AI names a company; fix icon links, then work on sources."
+status = "running"
+
+[[experiment]]
 id = "H09-E1"
 hypothesis = "H09"
 start = "2026-10-19"
