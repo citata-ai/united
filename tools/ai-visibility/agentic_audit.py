@@ -9,7 +9,7 @@ Then it runs Lighthouse with --only-categories=agentic-browsing on each home pag
 
 Output folder:
   sites.json   one row per domain (has the domain: gitignored, never commit, the repo is public)
-  sites.csv    public download: row number, group and audit results; no domain, no company name
+  sites.csv    public download: row number, group and audit results; no domain, no company name, rows in hash order
   summary.json counts for the research page
 
 Usage:
@@ -17,7 +17,7 @@ Usage:
   Add --reuse to rebuild sites.csv and summary.json from sites.json without new Lighthouse runs.
 Needs: npx, Chrome 150 or later. Stdlib only.
 """
-import csv, json, os, subprocess, sys, tempfile
+import csv, hashlib, json, os, subprocess, sys, tempfile
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date
@@ -81,6 +81,9 @@ def audit(dom):
         mode, score = au.get("scoreDisplayMode"), au.get("score")
         res[a] = "na" if mode in ("notApplicable", "manual", "informative") or score is None else ("pass" if score >= 0.9 else "fail")
     res["cls"] = d["audits"].get("cumulative-layout-shift", {}).get("numericValue")
+    det = d["audits"].get("agent-accessibility-tree", {}).get("details") or {}
+    res["a11y_fails"] = sorted({i.get("description", "") for sec in det.get("items", []) if sec.get("title") == "Failed Audits"
+                                for i in (sec.get("value") or {}).get("items", [])})
     return res
 
 
@@ -95,6 +98,11 @@ def summarize(rows, day):
         core = ["agent-accessibility-tree", "cumulative-layout-shift", "llms-txt"]
         s["core_pass_dist"] = dict(sorted(Counter(sum(r[a] == "pass" for a in core) for r in ok).items()))
         s["all_core_pass"] = sum(all(r[a] == "pass" for a in core) for r in ok)
+        # Lighthouse's own ratio: passed audits of the audits that apply. "perfect" = every audit that applies passes.
+        s["perfect"] = sum(all(r[a] != "fail" for a in AUDITS) for r in ok)
+        s["ratio_dist"] = dict(sorted(Counter(f"{sum(r[a] == 'pass' for a in AUDITS)}/{sum(r[a] != 'na' for a in AUDITS)}" for r in ok).items()))
+        s["has_llms_txt"] = sum(r["llms-txt"] != "na" for r in ok)
+        s["a11y_fail_reasons"] = dict(Counter(x for r in ok for x in r.get("a11y_fails", [])).most_common())
         s["any_webmcp"] = sum(any(r[a] != "na" for a in AUDITS if a.startswith("webmcp")) for r in ok)
         out["groups"][g] = s
     return out
@@ -118,7 +126,7 @@ def main():
     with open(os.path.join(out_dir, "sites.csv"), "w", newline="") as f:
         w = csv.writer(f)
         w.writerow(["date", "site", "group", "audited"] + AUDITS + ["cls"])
-        for i, r in enumerate(sorted(rows, key=lambda r: (r["group"], r["domain"])), 1):
+        for i, r in enumerate(sorted(rows, key=lambda r: (r["group"], hashlib.sha1(r["domain"].encode()).hexdigest())), 1):
             w.writerow([day, f"site-{i:03d}", r["group"], r["ok"]] + [r.get(a, "") for a in AUDITS]
                        + [round(r["cls"], 3) if r.get("cls") is not None else ""])
     json.dump(summarize(rows, day), open(os.path.join(out_dir, "summary.json"), "w"), indent=1)
