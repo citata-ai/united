@@ -3,10 +3,10 @@ title: "Property Management Proposal Template for Rental Owners — Citata.ai"
 description: "A free property management proposal template: the 9 sections owners need, a clear fee table with a yearly total, a sourced rental analysis and when to send it."
 headline: "Property Management Proposal Template for Owners"
 dek: "Nine sections, one fee table with a yearly total, and a rental analysis with sources."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-22"
+updated: "2026-12-22"
 answer: "A property management proposal should include the owner's goals, a rental analysis with sources, your services, a full fee table with a first-year total, your guarantees and cancel terms, your tenant screening standards, a sample report, references and clear next steps. Show every fee in one table, not spread across pages. Send it within one business day of the walk-through, while the owner still compares."
-visible: false
+visible: true
 cluster: "pm-marketing"
 kind: "template"
 priority: 3
