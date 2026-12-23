@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-23",
+  "groups": {
+    "named": {
+      "sites": 115,
+      "measured": 110,
+      "words_median": 1593,
+      "words_mean": 1853,
+      "words_p25": 969,
+      "words_p75": 2208,
+      "words_bands": {
+        "under_500": 13,
+        "500_999": 16,
+        "1000_1999": 51,
+        "2000_plus": 30
+      },
+      "schema_any": 100,
+      "schema_business": 89,
+      "schema_faq": 16,
+      "schema_rating": 15,
+      "one_h1": 87,
+      "bot_check": 3
+    },
+    "not_named": {
+      "sites": 69,
+      "measured": 58,
+      "words_median": 1522,
+      "words_mean": 1647,
+      "words_p25": 792,
+      "words_p75": 2135,
+      "words_bands": {
+        "under_500": 4,
+        "500_999": 14,
+        "1000_1999": 24,
+        "2000_plus": 16
+      },
+      "schema_any": 43,
+      "schema_business": 40,
+      "schema_faq": 10,
+      "schema_rating": 5,
+      "one_h1": 51,
+      "bot_check": 9
+    }
+  },
+  "median_ratio": 1.05,
+  "mean_ratio": 1.13,
+  "words_mw_z": 0.45,
+  "prop_z": {
+    "schema_any": 2.9,
+    "schema_business": 1.74,
+    "schema_faq": -0.46,
+    "schema_rating": 0.95,
+    "one_h1": -1.42
+  }
+}

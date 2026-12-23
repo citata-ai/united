@@ -1,0 +1,253 @@
+---
+// B045 / H03: home page text length and markup of property manager sites, named vs not named by AI. Numbers come from
+// summary.json of the 2026-12-23 run (tools/ai-visibility/homepage_text.py), copied to src/data/homepage-text-2026.json.
+// Same site sample as B054. Voice: brand/VOICE.md. Counts only. The public CSV has no domain and no company name.
+import Guide, { type GuideFrontmatter } from "../../layouts/Guide.astro";
+import d from "../../data/homepage-text-2026.json";
+
+const nm = d.groups.named;
+const nn = d.groups.not_named;
+const M = nm.measured + nn.measured;
+const S = nm.sites + nn.sites;
+const date = d.date;
+const pct = (n: number, t: number) => Math.round((100 * n) / t);
+const fmt = (n: number) => n.toLocaleString("en-US");
+const csvUrl = "/data/homepage-text-property-manager-websites-2026.csv";
+const slug = "homepage-text-property-manager-websites-2026";
+const pageUrl = `https://citata.ai/research/${slug}`;
+const indexUrl = "/research/ai-property-manager-index-2026";
+const agenticUrl = "/research/agentic-browsing-property-manager-websites-2026";
+const clUrl = "https://www.clearleaddigital.com/state-of-property-management-search";
+
+const fm: GuideFrontmatter = {
+  title: "Does More Home Page Text Get a Property Manager Named by AI? (2026) — Citata.ai",
+  description: `We counted the home page words and schema markup of ${M} property manager sites that ChatGPT, Gemini and Claude cited. Named vs not named, free CSV.`,
+  headline: "Does More Home Page Text Get a Property Manager Named by AI?",
+  dek: `${M} manager sites that AI cites: named sites have ${d.median_ratio}x the text, not 3x. Schema markup shows a bigger gap.`,
+  published: date,
+  updated: date,
+  answer: `Not in our data. Among ${M} property manager sites that AI cited in our 50-city test, sites of companies AI named have a median of ${fmt(nm.words_median)} home page words. Sites AI cited but did not name have ${fmt(nn.words_median)}. That is ${d.median_ratio}x, and the gap is not significant. Schema markup shows a bigger gap: ${pct(nm.schema_any, nm.measured)}% of named sites have JSON-LD markup, vs ${pct(nn.schema_any, nn.measured)}% of not-named sites (our data, ${date}).`,
+  faq: [
+    {
+      q: "How many words should a property management home page have?",
+      a: `There is no magic number in our data. The middle half of named sites has ${fmt(nm.words_p25)} to ${fmt(nm.words_p75)} words on the home page. The not-named sites have ${fmt(nn.words_p25)} to ${fmt(nn.words_p75)}. Write enough to say who you serve, where, for which homes and at what fee.`,
+    },
+    {
+      q: "Do cited property manager home pages have 3 times more text?",
+      a: `ClearLead found 1,186 vs 426 median words when it compared the 20 most-cited firms with 17 never-cited firms. In our data, both groups are cited by AI, and the gap is ${d.median_ratio}x (${fmt(nm.words_median)} vs ${fmt(nn.words_median)} words). The 3x gap may come from company size, as ClearLead itself notes.`,
+    },
+    {
+      q: "Does schema markup help a property manager get named by ChatGPT?",
+      a: `It goes with it in our data. ${nm.schema_any} of ${nm.measured} named sites (${pct(nm.schema_any, nm.measured)}%) have JSON-LD markup, vs ${nn.schema_any} of ${nn.measured} (${pct(nn.schema_any, nn.measured)}%) of sites AI cited without naming the company. This shows a link, not a cause.`,
+    },
+    {
+      q: "Does the Google rank 1 property manager get named by AI?",
+      a: "ClearLead reports that the Google leader is also the most-cited firm in AI answers in only 25 of 70 markets. We did not check Google ranks in this run, because we had no source for the rank in each city.",
+    },
+  ],
+  sources: [
+    { label: `Citata.ai: home page text and markup of ${S} cited manager sites, ${date} (CSV, our data)`, url: `https://citata.ai${csvUrl}` },
+    { label: "Citata.ai: AI Property Manager Index 2026 (runs 2026-10-19, 2026-11-02, 2026-11-16)", url: `https://citata.ai${indexUrl}` },
+    { label: "Citata.ai: Agentic Browsing check of property manager sites (2026-12-22)", url: `https://citata.ai${agenticUrl}` },
+    { label: "ClearLead Digital: State of Property Management Search (November 2026)", url: clUrl },
+    { label: "Schema.org: LocalBusiness", url: "https://schema.org/LocalBusiness" },
+  ],
+};
+
+const headings = [
+  { depth: 2, slug: "numbers", text: "Headline numbers" },
+  { depth: 2, slug: "claim", text: "The 3x text claim" },
+  { depth: 2, slug: "method", text: "How we measured" },
+  { depth: 2, slug: "words", text: "Home page words: named vs not named" },
+  { depth: 2, slug: "markup", text: "Schema markup: named vs not named" },
+  { depth: 2, slug: "google", text: "What about Google rank 1?" },
+  { depth: 2, slug: "what-to-do", text: "What to do with your home page" },
+  { depth: 2, slug: "data", text: "Download the data" },
+];
+
+const dataset = {
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  name: "Home page text length and schema markup of property manager sites cited by AI, 2026",
+  description: `Visible word count, H1 count and JSON-LD types of ${S} property management company home pages that ChatGPT, Gemini or Claude cited in the AI Property Manager Index 2026, split by whether the answer named the company. One row per site, no domain names.`,
+  url: pageUrl,
+  sameAs: `https://citata.ai${csvUrl}`,
+  creator: { "@id": "https://citata.ai/#org" },
+  publisher: { "@id": "https://citata.ai/#org" },
+  datePublished: date,
+  dateModified: date,
+  temporalCoverage: date,
+  spatialCoverage: { "@type": "Place", name: "United States" },
+  license: "https://creativecommons.org/licenses/by/4.0/",
+  isAccessibleForFree: true,
+  keywords: ["property management", "home page", "word count", "schema markup", "JSON-LD", "ChatGPT", "AI search", "GEO"],
+  measurementTechnique: "Headless Chrome render (--dump-dom), visible text words without script, style, svg and template; JSON-LD @type values. One fetch per home page.",
+  variableMeasured: ["visible words", "H1 count", "any JSON-LD", "business JSON-LD", "FAQPage", "rating or review markup"],
+  distribution: [{ "@type": "DataDownload", encodingFormat: "text/csv", contentUrl: `https://citata.ai${csvUrl}` }],
+};
+
+// Paired bars: share of sites with each markup, named vs not named.
+const rows = [
+  { label: "Any JSON-LD markup", n1: nm.schema_any, n2: nn.schema_any },
+  { label: "Business type markup", n1: nm.schema_business, n2: nn.schema_business },
+  { label: "Rating or review markup", n1: nm.schema_rating, n2: nn.schema_rating },
+  { label: "FAQPage markup", n1: nm.schema_faq, n2: nn.schema_faq },
+  { label: "Exactly one H1", n1: nm.one_h1, n2: nn.one_h1 },
+];
+const rowH = 50;
+const labelW = 200;
+const chartW = 640;
+const plotW = chartW - labelW - 110;
+const bands: [string, keyof typeof nm.words_bands][] = [
+  ["Under 500", "under_500"],
+  ["500 to 999", "500_999"],
+  ["1,000 to 1,999", "1000_1999"],
+  ["2,000 or more", "2000_plus"],
+];
+---
+
+<Guide frontmatter={fm} url={`/research/${slug}`} headings={headings} schema={[dataset]}>
+  <p>
+    Disclosure: citata.ai sells GEO services (GEO: work that gets a company named in AI answers) to property management companies. We
+    report counts only. The data names no company, and a count is not a rating of any company.
+  </p>
+
+  <h2 id="numbers">Headline numbers</h2>
+  <p>
+    Marketers now tell property managers to add text to the home page so that AI cites them. We tested that with our own answer data. On {date} we measured the
+    home pages of {S} manager sites from our <a href={indexUrl}>AI Property Manager Index</a>. AI cited every one of them. For some, the answer also named the company.
+  </p>
+  <div class="not-prose my-6 grid gap-3 sm:grid-cols-2">
+    <div class="rounded-md bg-sun/30 p-5">
+      <p class="text-[34px] leading-none">{fmt(nm.words_median)} vs {fmt(nn.words_median)}</p>
+      <p class="mt-2 text-[15px] text-muted">median home page words: sites of companies AI named vs sites AI cited but did not name.</p>
+    </div>
+    <div class="rounded-md bg-mint/40 p-5">
+      <p class="text-[34px] leading-none">{d.median_ratio}x</p>
+      <p class="mt-2 text-[15px] text-muted">the text gap between the 2 groups. Not 3x. Not a significant gap.</p>
+    </div>
+    <div class="rounded-md bg-lilac/40 p-5">
+      <p class="text-[34px] leading-none">{pct(nm.schema_any, nm.measured)}% vs {pct(nn.schema_any, nn.measured)}%</p>
+      <p class="mt-2 text-[15px] text-muted">of sites have JSON-LD schema markup: named vs not named. The largest gap we found.</p>
+    </div>
+    <div class="rounded-md bg-coral/30 p-5">
+      <p class="text-[34px] leading-none">{M} of {S}</p>
+      <p class="mt-2 text-[15px] text-muted">home pages we could measure. {nm.bot_check + nn.bot_check} showed a bot check page instead of the site.</p>
+    </div>
+  </div>
+
+  <h2 id="claim">The 3x text claim</h2>
+  <p>
+    ClearLead Digital's State of Property Management Search (November 2026) says "cited homepages carry nearly three times the text". It compared the 20 firms
+    with the most AI citations in Ahrefs with 20 random firms that AI never cited. 17 of those loaded. The median was 1,186 words vs 426. ClearLead also notes that the
+    most-cited firms are much bigger: a median of 4,469 visits a month vs 96. It calls its result "not proof that any single fix causes citations".
+  </p>
+  <p>
+    We asked a narrower question. AI already reads all the sites in our sample: it cited each one as a source. Does more text make AI also name the company in its
+    answer? If text is the lever, named sites should carry much more of it.
+  </p>
+
+  <h2 id="method">How we measured</h2>
+  <ul>
+    <li><strong>Same sample as our Agentic Browsing check.</strong> 3 runs of the AI Property Manager Index (2026-10-19, 2026-11-02 and 2026-11-16): 50 cities, answers from ChatGPT, Gemini and Claude. Every source that is a manager's own site.</li>
+    <li><strong>Named ({nm.sites} sites).</strong> The answer that cited the site also named that company.</li>
+    <li><strong>Not named ({nn.sites} sites).</strong> An answer cited the site, but no answer named the company.</li>
+    <li><strong>Words.</strong> Headless Chrome loads the home page and runs its scripts. We count the words a visitor can read: menus, body and footer, but no code, style or images.</li>
+    <li><strong>Markup.</strong> We read the JSON-LD blocks on the page and list their types, for example LocalBusiness, RealEstateAgent, FAQPage or AggregateRating.</li>
+    <li><strong>Left out.</strong> {S - M} pages: {nm.bot_check + nn.bot_check} showed a bot check (for example a Cloudflare check) and the rest loaded empty. {nn.bot_check} of the bot checks are in the not-named group, most of them sites of one franchise network.</li>
+  </ul>
+  <p>
+    Limits: we match a site to a company by its domain name, so a few rows may sit in the wrong group. We measured once, from one network, on {date}. A count of
+    words says nothing about what the words say.
+  </p>
+
+  <h2 id="words">Home page words: named vs not named</h2>
+  <p>
+    Named sites carry a little more text. The median is {fmt(nm.words_median)} words vs {fmt(nn.words_median)}, and the mean is {fmt(nm.words_mean)} vs {fmt(nn.words_mean)}. A
+    rank test gives z = {d.words_mw_z}, so the gap could be chance. Both groups carry more text than ClearLead's never-cited firms (426 words).
+  </p>
+  <table>
+    <thead><tr><th>Home page words</th><th>Named (of {nm.measured})</th><th>Not named (of {nn.measured})</th></tr></thead>
+    <tbody>
+      {bands.map(([l, k]) => <tr><td>{l}</td><td>{nm.words_bands[k]} ({pct(nm.words_bands[k], nm.measured)}%)</td><td>{nn.words_bands[k]} ({pct(nn.words_bands[k], nn.measured)}%)</td></tr>)}
+      <tr><td>Middle half (25th to 75th percentile)</td><td>{fmt(nm.words_p25)} to {fmt(nm.words_p75)}</td><td>{fmt(nn.words_p25)} to {fmt(nn.words_p75)}</td></tr>
+      <tr><td>Median</td><td>{fmt(nm.words_median)}</td><td>{fmt(nn.words_median)}</td></tr>
+    </tbody>
+  </table>
+  <p>
+    So once AI reads a site, more words do not decide if the answer names the company. {nm.words_bands.under_500} named sites have fewer than 500 words on the home page.
+  </p>
+
+  <h2 id="markup">Schema markup: named vs not named</h2>
+  <p>
+    Markup shows a clearer gap than text. {nm.schema_any} of {nm.measured} named sites ({pct(nm.schema_any, nm.measured)}%) have JSON-LD markup. {nn.schema_any} of {nn.measured}
+    not-named sites ({pct(nn.schema_any, nn.measured)}%) do (z = {d.prop_z.schema_any}). Business type markup, such as LocalBusiness or RealEstateAgent, shows a smaller gap.
+  </p>
+  <figure class="not-prose my-6">
+    <svg viewBox={`0 0 ${chartW} ${rows.length * rowH + 40}`} role="img" aria-labelledby="ht-t ht-d" class="w-full" style="max-width: 720px">
+      <title id="ht-t">Share of sites with each kind of markup, named vs not named</title>
+      <desc id="ht-d">Percent of {nm.measured} sites of companies AI named and of {nn.measured} sites AI cited without naming the company.</desc>
+      {
+        rows.map((c, i) => {
+          const p1 = (100 * c.n1) / nm.measured;
+          const p2 = (100 * c.n2) / nn.measured;
+          const y = i * rowH + 4;
+          return (
+            <g>
+              <title>{`${c.label}: named ${c.n1} of ${nm.measured}, not named ${c.n2} of ${nn.measured}`}</title>
+              <text x={labelW - 8} y={y + 24} text-anchor="end" font-size="13" fill="#1c1712">{c.label}</text>
+              <rect x={labelW} y={y + 4} width={Math.max(2, (plotW * p1) / 100)} height="16" rx="3" fill="#c1410b" />
+              <text x={labelW + Math.max(2, (plotW * p1) / 100) + 6} y={y + 17} font-size="12" fill="#5c5145">{Math.round(p1)}% named</text>
+              <rect x={labelW} y={y + 23} width={Math.max(2, (plotW * p2) / 100)} height="16" rx="3" fill="#2f6f8f" />
+              <text x={labelW + Math.max(2, (plotW * p2) / 100) + 6} y={y + 36} font-size="12" fill="#5c5145">{Math.round(p2)}% not named</text>
+            </g>
+          );
+        })
+      }
+      <line x1={labelW} x2={labelW} y1="0" y2={rows.length * rowH + 6} stroke="#b8a88c" stroke-width="1" />
+    </svg>
+    <figcaption class="mt-2 text-[14px] text-muted">
+      Share of sites with each kind of markup. Orange: company named in the answer ({nm.measured} sites). Blue: site cited, company not named ({nn.measured} sites). Our
+      data, {date}.
+    </figcaption>
+  </figure>
+  <table>
+    <thead><tr><th>Markup on the home page</th><th>Named (of {nm.measured})</th><th>Not named (of {nn.measured})</th><th>z</th></tr></thead>
+    <tbody>
+      <tr><td>Any JSON-LD</td><td>{nm.schema_any}</td><td>{nn.schema_any}</td><td>{d.prop_z.schema_any}</td></tr>
+      <tr><td>Business type (LocalBusiness, RealEstateAgent, Organization ...)</td><td>{nm.schema_business}</td><td>{nn.schema_business}</td><td>{d.prop_z.schema_business}</td></tr>
+      <tr><td>Rating or review</td><td>{nm.schema_rating}</td><td>{nn.schema_rating}</td><td>{d.prop_z.schema_rating}</td></tr>
+      <tr><td>FAQPage</td><td>{nm.schema_faq}</td><td>{nn.schema_faq}</td><td>{d.prop_z.schema_faq}</td></tr>
+      <tr><td>Exactly one H1 heading</td><td>{nm.one_h1}</td><td>{nn.one_h1}</td><td>{d.prop_z.one_h1}</td></tr>
+    </tbody>
+  </table>
+  <p>
+    A z above 2 is unlikely to be chance. This is a link, not a cause. Firms that add markup may also have more reviews and more directory listings, and those are
+    what AI reads most. In our index, directories and review sites were a source in 88% of answers (run 2026-10-19).
+  </p>
+
+  <h2 id="google">What about Google rank 1?</h2>
+  <p>
+    ClearLead reports that the Google leader is also the most-cited firm in AI answers in only 25 of 70 markets. We wanted to test that on our 50 cities too. We did
+    not in this run: we had no Google rank source for each city. We will add it when we do, and date the update here.
+  </p>
+
+  <h2 id="what-to-do">What to do with your home page</h2>
+  <ol>
+    <li><strong>Do not pad the page.</strong> In our data, more words do not get the company named. Write what an owner needs: areas, home types, fees, contact.</li>
+    <li><strong>Add business markup.</strong> One LocalBusiness or RealEstateAgent JSON-LD block with your name, address, phone, area served and same-as links. It costs an hour.</li>
+    <li><strong>Mark up real reviews only.</strong> Rating markup must match reviews on the page. Do not copy ratings from other sites.</li>
+    <li><strong>Work on what AI reads about you.</strong> Reviews, directories and clear fees. See our <a href="/guides/ai-search-checklist-property-management-website">AI search checklist</a> and the <a href={agenticUrl}>Agentic Browsing check</a>.</li>
+  </ol>
+  <p>
+    Want us to check your site and the sources AI reads about you? Ask for a free AI visibility audit on <a href="/property-management">our property management page</a>.
+  </p>
+
+  <h2 id="data">Download the data</h2>
+  <p>
+    <a href={csvUrl} download>Download the CSV</a> ({S} rows, one per site). Columns: date, site number, group (named or not named), if we could measure the page, words,
+    H1 count, markup flags and the JSON-LD types. We left out domain names and put the rows in a random order, so no row points to a company.
+  </p>
+  <p>License: CC BY 4.0. You may use and share the data. Please link to this page.</p>
+  <p>Tao (Taras Kornichuk), founder, citata.ai.</p>
+</Guide>

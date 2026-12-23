@@ -607,3 +607,11 @@ kind = "site"
 title = "Research: Lighthouse Agentic Browsing check of 182 cited manager sites (B054)"
 ref = "https://citata.ai/research/agentic-browsing-property-manager-websites-2026"
 result = "36% pass every check; named 35% vs not named 38%; accessibility tree fails on 105; WebMCP 0. CSV, tool, cover. H03-E2. On stage."
+
+[[entry]]
+date = "2026-12-23"
+side = "internal"
+kind = "site"
+title = "Research: home page text and schema markup of 168 cited manager sites (B045)"
+ref = "https://citata.ai/research/homepage-text-property-manager-websites-2026"
+result = "Median words named 1,593 vs not named 1,522 (1.05x, not 3x); JSON-LD 91% vs 74%. CSV, tool, cover. H03-E3. On stage."

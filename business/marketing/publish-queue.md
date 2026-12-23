@@ -180,3 +180,14 @@ Pages that went to stage and then to prod. Rule: `docs/growth-loop.md` "Publish 
 ## Asks for Tao (tick 2026-12-22)
 
 - omp image generation fails: Antigravity answers "403 Verify your account to continue" (agy worked as fallback). Verify the Antigravity account in omp. Still open: B053 ChatGPT login in Ardia «Агенти», H13 Clutch and G2 prices, B045 Google rank source per city, B012 Bing Webmaster key, B038 ChatGPT Business Hub claim, H10 pitches.
+
+## Tick 2026-12-23 (B045 home page text and markup)
+
+- https://stage.citata.ai/research/homepage-text-property-manager-websites-2026 and /data/homepage-text-property-manager-websites-2026.csv. H03 (H03-E3). Home page words and JSON-LD on 168 manager sites that AI cited: named sites have 1.05x the text of not-named sites (not ClearLead's 3x); JSON-LD 91% vs 74%. Links from /guides and the Agentic Browsing page. On stage. Not merged to `main` by this run (no "publish" from Tao); the library publisher carries it with the next batch.
+
+## Asks for Tao (tick 2026-12-23)
+
+- omp image generation still fails: Antigravity "403 Verify your account to continue" (agy worked again). Verify the Antigravity account in omp.
+- B053: chatgpt.com in Ardia «Агенти» still shows the login screen (checked 2026-12-23). Log in to ChatGPT there.
+- B045 Google rank part: needs a SERP source per city (a SERP API key, or approve a manual check of 50 cities).
+- Still open: H13 Clutch and G2 prices, B012 Bing Webmaster key, B038 ChatGPT Business Hub claim, H10 pitches.
