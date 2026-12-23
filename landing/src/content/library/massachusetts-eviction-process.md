@@ -3,10 +3,10 @@ title: "Massachusetts Eviction Process: Notices, Court, Timeline — Citata.ai"
 description: "A Massachusetts eviction needs a written notice to quit (14 days for unpaid rent), a summary process case, a court judgment and an officer's 48-hour notice."
 headline: "Massachusetts Eviction Process for Landlords"
 dek: "A 14-day notice, a summary process case, a 10-day wait, and an officer at the door."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-23"
+updated: "2026-12-23"
 answer: "In Massachusetts, you start with a written notice to quit: 14 days for unpaid rent (M.G.L. c. 186 §11, §12), or the rent interval or 30 days for a no-fault end of a tenancy at will. Then you file a summary process case under M.G.L. c. 239 in the Housing Court or District Court. After a judgment, the execution cannot issue for 10 days, and only an officer may remove the tenant, after 48 hours' written notice. A lockout or utility shutoff is a crime under c. 186 §14."
-visible: false
+visible: true
 cluster: "state-law"
 kind: "data"
 priority: 3

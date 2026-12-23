@@ -3,10 +3,10 @@ title: "Maryland Security Deposit Law: 1-Month Cap, 45-Day Return — Citata.ai"
 description: "Maryland caps deposits at 1 month's rent, with a 2-month exception. Return it with interest within 45 days, or owe up to 3 times. Real Property § 8-203."
 headline: "Maryland Security Deposit Law for Landlords"
 dek: "Real Property § 8-203 sets the cap, interest, a Maryland bank account, 45 days and treble damages."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-23"
+updated: "2026-12-23"
 answer: "Maryland Real Property § 8-203 caps a security deposit at 1 month's rent per unit, or 2 months in one utility-assistance case. The landlord keeps deposits in an interest-bearing account at a Maryland branch of a federally insured bank, opened within 30 days. Within 45 days after the tenancy ends, the landlord returns the deposit with simple interest, at the 1-year Treasury rate or 1.5% a year, whichever is greater, less damages. A written, itemized list of damages goes by first-class mail in the same 45 days. Wrongful retention can cost up to 3 times the amount withheld, plus attorney fees."
-visible: false
+visible: true
 cluster: "state-law"
 kind: "data"
 priority: 3
