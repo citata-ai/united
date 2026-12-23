@@ -1,0 +1,185 @@
+date,site,group,measured,words,h1,schema_any,schema_business,schema_faq,schema_rating,schema_types
+2026-12-23,site-001,named,True,2079,2,True,False,False,False,BreadcrumbList; EntryPoint; ListItem; PropertyValueSpecification; ReadAction; SearchAction; WebPage; WebSite
+2026-12-23,site-002,named,True,1616,1,False,False,False,False,
+2026-12-23,site-003,named,True,3637,1,True,True,True,False,AdministrativeArea; Answer; BreadcrumbList; City; EntryPoint; FAQPage; GeoCoordinates; ImageObject; ListItem; OpeningHoursSpecification; Organization; Person; PostalAddress; ProfessionalService; PropertyValueSpecification; Question; ReadAction; RealEstateAgent; SearchAction; WebPage; WebSite
+2026-12-23,site-004,named,True,36,0,False,False,False,False,
+2026-12-23,site-005,named,True,2298,1,True,True,False,False,BreadcrumbList; EntryPoint; GeoCoordinates; ImageObject; ListItem; LocalBusiness; OpeningHoursSpecification; Organization; PostalAddress; PropertyValueSpecification; ReadAction; SearchAction; WebPage; WebSite
+2026-12-23,site-006,named,True,2971,1,True,True,False,False,GeoCoordinates; LocalBusiness; MediaObject; OpeningHoursSpecification; Organization; PostalAddress; VideoObject; WebSite
+2026-12-23,site-007,named,True,1664,1,True,True,False,False,City; ContactPoint; GeoCoordinates; ImageObject; LocalBusiness; OpeningHoursSpecification; Organization; PostalAddress; RealEstateAgent; SearchAction; Service; SiteNavigationElement; State; WebSite
+2026-12-23,site-008,named,True,1121,1,True,True,False,True,AggregateRating; BreadcrumbList; City; GeoCoordinates; ImageObject; ListItem; LocalBusiness; Offer; OfferCatalog; OpeningHoursSpecification; Organization; Person; Place; PostalAddress; RealEstateAgent; SearchAction; Service; WebPage; WebSite
+2026-12-23,site-009,named,True,1023,1,True,False,True,False,Answer; FAQPage; Question; WebSite
+2026-12-23,site-010,named,True,1130,1,True,True,False,False,BreadcrumbList; EntryPoint; ImageObject; ListItem; Organization; PropertyValueSpecification; ReadAction; SearchAction; WebPage; WebSite
+2026-12-23,site-011,named,True,1925,1,True,True,False,False,BreadcrumbList; EntryPoint; GeoCoordinates; ImageObject; ListItem; Offer; OfferCatalog; OpeningHoursSpecification; Organization; PostalAddress; ReadAction; RealEstateAgent; SearchAction; Service; WebPage; WebSite
+2026-12-23,site-012,named,True,1825,1,True,True,True,True,AggregateRating; Answer; ContactPoint; FAQPage; GeoCircle; GeoCoordinates; LocalBusiness; OpeningHoursSpecification; Organization; PostalAddress; ProfessionalService; Question; SearchAction; SiteNavigationElement; WebSite
+2026-12-23,site-013,named,True,1417,1,True,True,False,False,Organization
+2026-12-23,site-014,named,True,1004,1,True,True,False,False,City; ContactPoint; ImageObject; LocalBusiness; Organization; PostalAddress; WebPage; WebSite
+2026-12-23,site-015,named,True,1738,2,True,True,False,False,GeoCoordinates; OpeningHoursSpecification; PostalAddress; RealEstateAgent; WebSite
+2026-12-23,site-016,named,True,449,1,True,True,False,False,BreadcrumbList; EntryPoint; ImageObject; ListItem; Organization; ReadAction; SearchAction; WebPage; WebSite
+2026-12-23,site-017,named,True,1614,0,True,True,False,False,Accommodation; BreadcrumbList; EntryPoint; GeoCoordinates; ImageObject; ListItem; LocationFeatureSpecification; Organization; PostalAddress; PropertyValueSpecification; QuantitativeValue; ReadAction; SearchAction; VacationRental; WebPage; WebSite
+2026-12-23,site-018,named,True,1685,1,True,True,False,False,Brand; City; ContactPoint; GeoCoordinates; ImageObject; LocalBusiness; OpeningHoursSpecification; Organization; PostalAddress; VideoObject; WebPage; WebSite
+2026-12-23,site-019,named,True,1697,1,True,True,False,False,GeoCoordinates; LocalBusiness; OpeningHoursSpecification; PostalAddress; WebSite
+2026-12-23,site-020,named,True,333,1,True,True,False,False,GeoCoordinates; OpeningHoursSpecification; PostalAddress; RealEstateAgent; WebSite
+2026-12-23,site-021,named,True,779,5,True,True,False,False,BreadcrumbList; EntryPoint; ImageObject; ListItem; Organization; PropertyValueSpecification; ReadAction; SearchAction; WebPage; WebSite
+2026-12-23,site-022,named,True,1376,1,True,True,True,False,Answer; City; ContactPoint; FAQPage; LocalBusiness; OpeningHoursSpecification; PostalAddress; Question; WebSite
+2026-12-23,site-023,named,True,1167,7,True,True,False,False,BreadcrumbList; EntryPoint; ImageObject; ListItem; Organization; PropertyValueSpecification; ReadAction; SearchAction; WebPage; WebSite
+2026-12-23,site-024,named,True,1267,1,True,True,False,False,GeoCoordinates; ImageObject; LocalBusiness; OpeningHoursSpecification; Organization; PostalAddress; QuantitativeValue; SearchAction; WebPage; WebSite
+2026-12-23,site-025,named,True,2482,1,True,True,False,True,AggregateRating; Brand; ContactPoint; ImageObject; Organization; PostalAddress; Product; State; WebPage; WebSite
+2026-12-23,site-026,named,True,1897,1,False,False,False,False,
+2026-12-23,site-027,named,True,465,1,True,False,False,False,WebSite
+2026-12-23,site-028,named,True,75,1,False,False,False,False,
+2026-12-23,site-029,named,True,1150,0,True,True,False,False,BreadcrumbList; EntryPoint; ImageObject; ListItem; Organization; PropertyValueSpecification; ReadAction; SearchAction; WebPage; WebSite
+2026-12-23,site-030,named,True,684,1,False,False,False,False,
+2026-12-23,site-031,named,True,2578,1,True,True,False,False,BreadcrumbList; ContactPoint; EntryPoint; GeoCoordinates; ListItem; LocalBusiness; Offer; OfferCatalog; OpeningHoursSpecification; Organization; PostalAddress; ProfessionalService; ReadAction; RealEstateAgent; SearchAction; Service; WebPage; WebSite
+2026-12-23,site-032,named,True,1474,1,True,True,True,False,Answer; FAQPage; ImageObject; Organization; Person; PostalAddress; Question; WebPage; WebSite
+2026-12-23,site-033,named,True,501,3,True,True,False,False,CommunicateAction; ContactPoint; EntryPoint; LocalBusiness; Offer; OpeningHoursSpecification; PostalAddress; ProfessionalService; ScheduleAction; Service; WebPage; WebSite
+2026-12-23,site-034,named,True,1769,1,False,False,False,False,
+2026-12-23,site-035,named,True,2836,1,True,True,False,False,ContactPoint; Corporation; GeoCoordinates; ImageObject; Organization; Place; PostalAddress; SearchAction; VideoObject; WebPage; WebSite
+2026-12-23,site-036,named,False,48,,,,,,
+2026-12-23,site-037,named,True,975,0,True,True,False,False,BreadcrumbList; ImageObject; ListItem; Organization; ReadAction; WebPage; WebSite
+2026-12-23,site-038,named,True,1225,1,True,True,False,False,AdministrativeArea; City; EntryPoint; LocalBusiness; Offer; OfferCatalog; OpeningHoursSpecification; PostalAddress; RealEstateAgent; SearchAction; Service; WebSite
+2026-12-23,site-039,named,True,1000,1,True,True,False,False,GeoCoordinates; LocalBusiness; OpeningHoursSpecification; PostalAddress
+2026-12-23,site-040,named,True,866,1,True,True,False,False,GeoCoordinates; OpeningHoursSpecification; Place; PostalAddress; ProfessionalService; VideoObject; WebSite
+2026-12-23,site-041,named,True,1898,1,True,True,False,True,AggregateRating; City; GeoCoordinates; Neighborhood; Offer; OfferCatalog; OpeningHoursSpecification; PostalAddress; RealEstateAgent; Service; WebSite
+2026-12-23,site-042,named,True,1191,1,True,True,False,False,City; LocalBusiness; OpeningHoursSpecification; Organization; PostalAddress
+2026-12-23,site-043,named,True,3383,1,True,True,True,False,Answer; FAQPage; Organization; Question
+2026-12-23,site-044,named,True,1108,1,True,True,False,False,GeoCoordinates; PostalAddress; RealEstateAgent; WebSite
+2026-12-23,site-045,named,True,3055,1,True,False,False,False,BreadcrumbList; EntryPoint; ListItem; PropertyValueSpecification; ReadAction; SearchAction; WebPage; WebSite
+2026-12-23,site-046,named,True,1833,1,True,True,False,False,Organization; Person; Place; PostalAddress; RealEstateAgent
+2026-12-23,site-047,named,True,787,2,True,True,False,False,City; ContactPoint; ImageObject; LocalBusiness; Organization; PostalAddress; WebPage; WebSite
+2026-12-23,site-048,named,True,2165,1,True,True,False,True,AggregateRating; Brand; City; ContactPoint; GeoCoordinates; ImageObject; InteractionCounter; LocalBusiness; OpeningHoursSpecification; Organization; PostalAddress; RealEstateAgent; VideoObject; WatchAction; WebSite
+2026-12-23,site-049,named,True,2625,1,True,True,False,False,BreadcrumbList; EntryPoint; ImageObject; ListItem; Organization; PropertyValueSpecification; ReadAction; SearchAction; WebPage; WebSite
+2026-12-23,site-050,named,True,1103,1,True,True,False,False,City; PostalAddress; RealEstateAgent; State
+2026-12-23,site-051,named,True,1170,1,True,True,False,False,AdministrativeArea; BreadcrumbList; City; ContactPoint; ImageObject; ListItem; LocalBusiness; Offer; OfferCatalog; OpeningHoursSpecification; Organization; PostalAddress; RealEstateAgent; Service; State; UnitPriceSpecification; WebPage; WebSite
+2026-12-23,site-052,named,True,886,1,True,True,False,False,City; ContactPoint; ImageObject; LocalBusiness; Organization; PostalAddress; WebPage; WebSite
+2026-12-23,site-053,named,True,1927,1,True,True,False,False,Organization
+2026-12-23,site-054,named,False,124,,,,,,
+2026-12-23,site-055,named,True,827,1,True,True,False,False,City; ContactPoint; ImageObject; LocalBusiness; Organization; PostalAddress; WebPage; WebSite
+2026-12-23,site-056,named,True,640,1,True,False,False,False,WebSite
+2026-12-23,site-057,named,True,791,1,True,True,False,False,City; ContactPoint; ImageObject; LocalBusiness; Organization; PostalAddress; WebPage; WebSite
+2026-12-23,site-058,named,True,1963,1,True,True,True,False,AdministrativeArea; Answer; FAQPage; GeoCoordinates; LocalBusiness; OpeningHoursSpecification; Person; PostalAddress; Question; RealEstateAgent; WebSite
+2026-12-23,site-059,named,True,1700,3,True,True,False,False,ContactPoint; Corporation; Country; EntryPoint; GeoCoordinates; ImageObject; NewsArticle; OpeningHoursSpecification; Person; Place; PostalAddress; QuantitativeValue; RealEstateAgent; SearchAction; WebPage; WebSite
+2026-12-23,site-060,named,True,4317,1,True,True,False,True,AggregateRating; Article; ImageObject; LocalBusiness; MonetaryAmount; Organization; Person; PostalAddress; QuantitativeValue; Rating; Review; SearchAction; WebPage; WebSite
+2026-12-23,site-061,named,True,951,1,True,True,False,False,City; ContactPoint; ImageObject; LocalBusiness; Organization; PostalAddress; WebPage; WebSite
+2026-12-23,site-062,named,True,1678,1,True,True,False,False,BreadcrumbList; EntryPoint; ImageObject; ListItem; Organization; PropertyValueSpecification; ReadAction; SearchAction; WebPage; WebSite
+2026-12-23,site-063,named,True,1590,1,True,True,False,False,ImageObject; LocalBusiness; OpeningHoursSpecification; Organization; PostalAddress; RealEstateAgent; WebPage; WebSite
+2026-12-23,site-064,named,True,979,1,True,True,False,False,BreadcrumbList; EntryPoint; ImageObject; ListItem; Organization; PropertyValueSpecification; ReadAction; SearchAction; WebPage; WebSite
+2026-12-23,site-065,named,True,2205,2,True,True,True,False,Answer; BreadcrumbList; EntryPoint; FAQPage; ImageObject; ListItem; LocalBusiness; Organization; PostalAddress; Question; ReadAction; SearchAction; WebPage; WebSite
+2026-12-23,site-066,named,True,1596,1,True,True,False,False,AdministrativeArea; City; Offer; OfferCatalog; OpeningHoursSpecification; Person; PostalAddress; RealEstateAgent; Service; State
+2026-12-23,site-067,named,True,497,1,True,True,False,True,AggregateRating; Brand; GeoCoordinates; OpeningHoursSpecification; Organization; Person; PostalAddress; Product; Rating; RealEstateAgent; Review; WebSite
+2026-12-23,site-068,named,True,2261,1,True,True,False,False,Organization; PostalAddress; WebPage; WebSite
+2026-12-23,site-069,named,True,1191,6,True,True,False,False,BreadcrumbList; EntryPoint; ImageObject; ListItem; LocalBusiness; Organization; PostalAddress; PropertyValueSpecification; QuantitativeValue; ReadAction; SearchAction; WebPage; WebSite
+2026-12-23,site-070,named,True,689,1,True,True,True,False,Answer; BreadcrumbList; EntryPoint; FAQPage; GeoCoordinates; ImageObject; ListItem; Offer; OfferCatalog; OpeningHoursSpecification; Organization; Place; PostalAddress; ProfessionalService; PropertyValueSpecification; Question; ReadAction; SearchAction; Service; State; WebPage; WebSite
+2026-12-23,site-071,named,True,1506,1,True,True,True,True,AggregateRating; Answer; FAQPage; PostalAddress; Question; RealEstateAgent; State; WebSite
+2026-12-23,site-072,named,True,1700,3,True,True,False,False,ContactPoint; Corporation; Country; EntryPoint; GeoCoordinates; ImageObject; NewsArticle; OpeningHoursSpecification; Person; Place; PostalAddress; QuantitativeValue; RealEstateAgent; SearchAction; WebPage; WebSite
+2026-12-23,site-073,named,True,1794,1,True,True,False,True,Action; AggregateRating; BreadcrumbList; City; ContactPoint; DataCatalog; EducationalOccupationalCredential; GeoCircle; GeoCoordinates; ImageObject; ListItem; LocalBusiness; Offer; OfferCatalog; OpeningHoursSpecification; Organization; Person; PostalAddress; QuantitativeValue; Rating; Review; SearchAction; Service; SpeakableSpecification; WebPage; WebSite
+2026-12-23,site-074,named,True,1500,1,True,False,False,False,WebSite
+2026-12-23,site-075,named,True,738,1,True,False,False,False,WebSite
+2026-12-23,site-076,named,True,1811,1,True,True,False,False,BreadcrumbList; City; EntryPoint; ImageObject; ListItem; OpeningHoursSpecification; Organization; PostalAddress; PropertyValueSpecification; ReadAction; RealEstateAgent; SearchAction; State; WebPage; WebSite
+2026-12-23,site-077,named,True,1504,1,True,True,False,False,BreadcrumbList; City; EntryPoint; GeoCoordinates; ImageObject; ListItem; LocalBusiness; OpeningHoursSpecification; Organization; PostalAddress; PropertyValueSpecification; ReadAction; SearchAction; WebPage; WebSite
+2026-12-23,site-078,named,False,46,,,,,,
+2026-12-23,site-079,named,True,345,2,True,True,False,False,BreadcrumbList; ContactPoint; EntryPoint; GeoCoordinates; ImageObject; ListItem; Place; PostalAddress; PropertyValueSpecification; ReadAction; RealEstateAgent; SearchAction; WebPage; WebSite
+2026-12-23,site-080,named,True,462,0,False,False,False,False,
+2026-12-23,site-081,named,True,4593,1,True,True,False,False,BreadcrumbList; EntryPoint; ImageObject; ListItem; LocalBusiness; Organization; PostalAddress; PropertyValueSpecification; ReadAction; SearchAction; WebPage; WebSite
+2026-12-23,site-082,named,False,,,,,,,
+2026-12-23,site-083,named,True,4077,1,True,True,False,False,City; GeoCoordinates; ImageObject; OpeningHoursSpecification; Place; PostalAddress; RealEstateAgent; WebPage
+2026-12-23,site-084,named,True,14376,1,True,True,True,False,AdministrativeArea; Answer; EducationalOccupationalCredential; FAQPage; GeoCoordinates; GovernmentOrganization; ImageObject; LocalBusiness; Offer; OfferCatalog; Person; PostalAddress; Question; RealEstateAgent; Service; WebPage; WebSite
+2026-12-23,site-085,named,True,2391,0,True,True,False,False,BreadcrumbList; EntryPoint; ImageObject; ListItem; Organization; PropertyValueSpecification; ReadAction; SearchAction; WebPage; WebSite
+2026-12-23,site-086,named,True,4982,1,True,True,False,False,BreadcrumbList; EntryPoint; GeoCoordinates; ImageObject; ListItem; LocalBusiness; Organization; PostalAddress; PropertyValueSpecification; ReadAction; SearchAction; WebPage; WebSite
+2026-12-23,site-087,named,True,1692,1,True,True,False,False,ContactPoint; GeoCoordinates; ImageObject; LocalBusiness; OpeningHoursSpecification; Organization; PostalAddress; WebPage; WebSite
+2026-12-23,site-088,named,True,1148,1,True,True,False,True,AggregateRating; BreadcrumbList; DayOfWeek; ImageObject; ListItem; LocalBusiness; OpeningHoursSpecification; PostalAddress; Product; ProfessionalService; SearchAction; Service; State; WebSite
+2026-12-23,site-089,named,True,7749,1,False,False,False,False,
+2026-12-23,site-090,named,True,1821,1,False,False,False,False,
+2026-12-23,site-091,named,True,36,0,True,True,False,False,BreadcrumbList; CollectionPage; EntryPoint; ImageObject; ListItem; Organization; ReadAction; SearchAction; WebSite
+2026-12-23,site-092,named,True,559,3,False,False,False,False,
+2026-12-23,site-093,named,True,392,1,True,True,False,False,City; ContactPoint; ImageObject; LocalBusiness; Organization; PostalAddress; WebPage; WebSite
+2026-12-23,site-094,named,True,2880,1,True,True,True,True,AdministrativeArea; AggregateRating; Answer; Apartment; Article; Blog; BlogPosting; Brand; City; CollegeOrUniversity; ContactPoint; FAQPage; GeoCoordinates; ImageObject; ItemList; ListItem; LocalBusiness; Offer; OfferCatalog; OpeningHoursSpecification; Organization; Person; Place; PostalAddress; Product; QuantitativeValue; Question; Rating; RealEstateAgent; RealEstateListing; Review; SearchAction; Service; WebPage; WebSite
+2026-12-23,site-095,named,True,2218,1,True,True,False,False,BreadcrumbList; City; EntryPoint; GeoCoordinates; ImageObject; Language; ListItem; OpeningHoursSpecification; Organization; Person; PostalAddress; PropertyValueSpecification; ReadAction; RealEstateAgent; SearchAction; WebPage; WebSite
+2026-12-23,site-096,named,True,1934,1,True,True,False,True,Action; AggregateRating; City; ContactPoint; GeoCircle; GeoCoordinates; Offer; OpeningHoursSpecification; Organization; Person; PostalAddress; Rating; RealEstateAgent; Review; Service
+2026-12-23,site-097,named,True,2317,1,True,True,True,False,AdministrativeArea; Answer; BreadcrumbList; City; CreativeWork; EntryPoint; FAQPage; GeoCoordinates; ImageObject; ListItem; LocalBusiness; Offer; OfferCatalog; OpeningHoursSpecification; Organization; Person; Place; PostalAddress; PropertyValueSpecification; Question; ReadAction; RealEstateAgent; SearchAction; Service; State; WebPage; WebSite
+2026-12-23,site-098,named,True,1938,1,True,True,False,False,GeoCoordinates; LocalBusiness; OpeningHoursSpecification; PostalAddress; WebSite
+2026-12-23,site-099,named,True,365,1,True,False,False,False,WebSite
+2026-12-23,site-100,named,True,2951,1,True,True,False,True,AggregateRating; GeoCoordinates; LocalBusiness; Person; PostalAddress; Rating; Review
+2026-12-23,site-101,named,True,3402,7,True,False,False,False,VideoObject
+2026-12-23,site-102,named,True,1303,1,True,True,False,False,City; ContactPoint; ImageObject; LocalBusiness; Organization; PostalAddress; WebPage; WebSite
+2026-12-23,site-103,named,True,1254,1,True,True,False,False,ImageObject; Organization; PostalAddress; WebPage; WebSite
+2026-12-23,site-104,named,True,2905,1,True,True,True,False,Answer; BreadcrumbList; EntryPoint; FAQPage; ImageObject; ListItem; Organization; PropertyValueSpecification; Question; ReadAction; SearchAction; WebPage; WebSite
+2026-12-23,site-105,named,True,1618,1,True,True,True,False,Answer; BreadcrumbList; FAQPage; ListItem; LocalBusiness; OpeningHoursSpecification; Organization; Question; WebPage; WebSite
+2026-12-23,site-106,named,True,405,0,True,True,False,False,ImageObject; NewsArticle; Organization; Person; RealEstateAgent; SearchAction; WebPage; WebSite
+2026-12-23,site-107,named,True,1148,1,True,True,False,False,Organization; WebSite
+2026-12-23,site-108,named,True,3242,1,True,True,False,False,ContactPoint; ItemList; ListItem; Organization; PostalAddress; RealEstateAgent
+2026-12-23,site-109,named,True,1452,1,True,True,False,True,AggregateRating; BreadcrumbList; EntryPoint; GeoCoordinates; ImageObject; ListItem; LocalBusiness; OpeningHoursSpecification; Organization; PostalAddress; ProfessionalService; PropertyValueSpecification; ReadAction; SearchAction; WebPage; WebSite
+2026-12-23,site-110,named,True,7034,0,True,True,False,True,AggregateRating; Brand; BreadcrumbList; EntryPoint; ImageObject; ListItem; Organization; Person; Product; PropertyValueSpecification; Rating; ReadAction; Review; SearchAction; WebPage; WebSite
+2026-12-23,site-111,named,True,828,1,True,False,False,False,WebSite
+2026-12-23,site-112,named,True,363,1,True,False,False,False,WebSite
+2026-12-23,site-113,named,True,2966,2,True,True,False,False,BreadcrumbList; City; EntryPoint; ImageObject; ListItem; LocalBusiness; OpeningHoursSpecification; Organization; PostalAddress; PropertyValueSpecification; ReadAction; RealEstateAgent; SearchAction; WebPage; WebSite
+2026-12-23,site-114,named,True,3299,1,True,True,True,False,Answer; City; ContactPoint; FAQPage; ImageObject; LocalBusiness; Organization; PostalAddress; Question; VideoObject; WebPage; WebSite
+2026-12-23,site-115,named,False,16,0,False,False,False,False,
+2026-12-23,site-116,not_named,True,1537,2,True,False,False,False,BreadcrumbList; EntryPoint; ImageObject; ListItem; PropertyValueSpecification; ReadAction; SearchAction; WebPage; WebSite
+2026-12-23,site-117,not_named,True,682,1,True,True,True,False,Answer; FAQPage; ItemList; ListItem; Organization; Person; Question; WebSite
+2026-12-23,site-118,not_named,True,1271,1,True,True,True,False,Answer; City; FAQPage; GeoCoordinates; LocalBusiness; Offer; OpeningHoursSpecification; PostalAddress; Question; RealEstateAgent; Service; UnitPriceSpecification; WebSite
+2026-12-23,site-119,not_named,True,601,1,True,False,False,False,WebSite
+2026-12-23,site-120,not_named,False,25,0,True,True,True,False,Answer; EntryPoint; FAQPage; LocalBusiness; Organization; PostalAddress; Question; SearchAction; WebSite
+2026-12-23,site-121,not_named,True,425,1,True,True,False,False,City; ContactPoint; ImageObject; LocalBusiness; Organization; PostalAddress; WebPage; WebSite
+2026-12-23,site-122,not_named,True,2234,1,False,False,False,False,
+2026-12-23,site-123,not_named,True,1233,1,True,True,False,True,AggregateRating; City; GeoCoordinates; ImageObject; Offer; OpeningHoursSpecification; Organization; Person; PostalAddress; PropertyValue; RealEstateAgent; Service; WebPage; WebSite
+2026-12-23,site-124,not_named,True,1244,1,True,True,False,False,BreadcrumbList; ContactPoint; ImageObject; ListItem; Organization; PostalAddress; WebPage; WebSite
+2026-12-23,site-125,not_named,False,46,,,,,,
+2026-12-23,site-126,not_named,True,1196,2,True,True,False,False,BreadcrumbList; EntryPoint; ImageObject; ListItem; Organization; PropertyValueSpecification; ReadAction; SearchAction; WebPage; WebSite
+2026-12-23,site-127,not_named,False,46,,,,,,
+2026-12-23,site-128,not_named,True,488,1,True,True,False,False,Organization; PostalAddress
+2026-12-23,site-129,not_named,True,3102,1,True,True,True,False,Answer; City; FAQPage; GeoCoordinates; ImageObject; OpeningHoursSpecification; Organization; Person; Place; PostalAddress; Question; RealEstateAgent; State; WebPage; WebSite
+2026-12-23,site-130,not_named,True,2220,1,True,True,True,False,Answer; City; EducationalOccupationalCredential; FAQPage; GeoCoordinates; GovernmentOrganization; ImageObject; LocalBusiness; Offer; OpeningHoursSpecification; Organization; Person; PostalAddress; ProfessionalService; Question; Service; WebPage; WebSite
+2026-12-23,site-131,not_named,True,631,1,False,False,False,False,
+2026-12-23,site-132,not_named,True,802,1,True,True,False,False,City; ContactPoint; ImageObject; LocalBusiness; Organization; PostalAddress; WebPage; WebSite
+2026-12-23,site-133,not_named,True,1206,6,True,True,False,False,GeoCoordinates; ImageObject; LocalBusiness; Organization; Place; PostalAddress; SearchAction; WebPage; WebSite
+2026-12-23,site-134,not_named,True,1828,1,True,True,False,False,City; ContactPoint; ImageObject; LocalBusiness; Organization; PostalAddress; WebPage; WebSite
+2026-12-23,site-135,not_named,True,1580,1,True,True,True,False,Answer; Brand; City; ContactPoint; FAQPage; GeoCoordinates; ImageObject; InteractionCounter; LocalBusiness; Offer; OfferCatalog; Organization; Place; PostalAddress; Question; Service; VideoObject; WebSite
+2026-12-23,site-136,not_named,True,4176,1,True,True,False,False,ImageObject; LocalBusiness; Organization; PostalAddress
+2026-12-23,site-137,not_named,True,3039,1,True,True,False,True,AdministrativeArea; AggregateRating; Book; City; ContactPoint; EducationalOccupationalCredential; EducationalOrganization; GeoCoordinates; ImageObject; Language; LocalBusiness; Offer; OfferCatalog; OpeningHoursSpecification; Organization; OwnershipInfo; Person; PostalAddress; PropertyValue; QuantitativeValue; Service; State; Thing; WebPage; WebSite
+2026-12-23,site-138,not_named,True,368,1,False,False,False,False,
+2026-12-23,site-139,not_named,True,1499,1,False,False,False,False,
+2026-12-23,site-140,not_named,True,1583,1,False,False,False,False,
+2026-12-23,site-141,not_named,True,1562,1,True,True,False,False,BreadcrumbList; EntryPoint; GeoCoordinates; ImageObject; ListItem; LocalBusiness; Organization; PostalAddress; PropertyValueSpecification; ReadAction; SearchAction; WebPage; WebSite
+2026-12-23,site-142,not_named,True,1755,4,True,True,False,False,BreadcrumbList; EntryPoint; ImageObject; ListItem; Organization; PropertyValueSpecification; ReadAction; SearchAction; WebPage; WebSite
+2026-12-23,site-143,not_named,True,1880,1,True,True,True,False,Answer; City; FAQPage; GeoCoordinates; ImageObject; OpeningHoursSpecification; Organization; Place; PostalAddress; Question; RealEstateAgent; VideoObject; WebSite
+2026-12-23,site-144,not_named,True,1651,1,False,False,False,False,
+2026-12-23,site-145,not_named,True,761,1,True,True,False,False,GeoCoordinates; PostalAddress; RealEstateAgent
+2026-12-23,site-146,not_named,True,596,1,False,False,False,False,
+2026-12-23,site-147,not_named,True,1697,1,False,False,False,False,
+2026-12-23,site-148,not_named,True,1700,3,True,True,False,False,ContactPoint; Corporation; Country; EntryPoint; GeoCoordinates; ImageObject; NewsArticle; OpeningHoursSpecification; Person; Place; PostalAddress; QuantitativeValue; RealEstateAgent; SearchAction; WebPage; WebSite
+2026-12-23,site-149,not_named,True,311,1,True,True,False,False,BreadcrumbList; EntryPoint; ImageObject; ListItem; Organization; PropertyValueSpecification; ReadAction; SearchAction; WebPage; WebSite
+2026-12-23,site-150,not_named,True,2072,1,False,False,False,False,
+2026-12-23,site-151,not_named,True,665,1,True,True,False,False,BreadcrumbList; EntryPoint; ImageObject; ListItem; Organization; PropertyValueSpecification; ReadAction; SearchAction; WebPage; WebSite
+2026-12-23,site-152,not_named,True,1097,1,False,False,False,False,
+2026-12-23,site-153,not_named,False,46,,,,,,
+2026-12-23,site-154,not_named,False,46,,,,,,
+2026-12-23,site-155,not_named,True,1814,1,True,True,False,False,BreadcrumbList; City; EntryPoint; GeoCoordinates; ImageObject; ListItem; LocalBusiness; Offer; OfferCatalog; Organization; PostalAddress; PropertyValueSpecification; ReadAction; RealEstateAgent; SearchAction; Service; WebPage; WebSite
+2026-12-23,site-156,not_named,False,46,,,,,,
+2026-12-23,site-157,not_named,True,2137,1,True,True,False,False,BreadcrumbList; EntryPoint; ImageObject; ListItem; Organization; ReadAction; SearchAction; WebPage; WebSite
+2026-12-23,site-158,not_named,True,4781,1,True,True,True,False,Answer; FAQPage; GeoCoordinates; ImageObject; Organization; Place; PostalAddress; Question; RealEstateAgent; SearchAction; WebPage; WebSite
+2026-12-23,site-159,not_named,True,757,1,True,True,False,False,City; ContactPoint; ImageObject; LocalBusiness; Organization; PostalAddress; WebPage; WebSite
+2026-12-23,site-160,not_named,False,46,,,,,,
+2026-12-23,site-161,not_named,True,552,1,True,False,False,False,WebPage
+2026-12-23,site-162,not_named,True,1507,1,True,True,False,True,AdministrativeArea; AggregateRating; Brand; City; ContactPoint; GeoCoordinates; ImageObject; LocalBusiness; Offer; OfferCatalog; OpeningHoursSpecification; Organization; Person; PostalAddress; Service; VideoObject; WebPage; WebSite
+2026-12-23,site-163,not_named,False,46,,,,,,
+2026-12-23,site-164,not_named,True,2598,1,True,True,False,False,AdministrativeArea; BreadcrumbList; City; ContactPoint; EntryPoint; ImageObject; ListItem; Offer; OfferCatalog; Organization; Place; PostalAddress; PropertyValueSpecification; ReadAction; RealEstateAgent; SearchAction; Service; WebPage; WebSite
+2026-12-23,site-165,not_named,True,1201,1,False,False,False,False,
+2026-12-23,site-166,not_named,True,576,4,False,False,False,False,
+2026-12-23,site-167,not_named,True,1274,1,False,False,False,False,
+2026-12-23,site-168,not_named,True,2589,1,True,True,True,False,AdministrativeArea; Answer; City; ContactPoint; EntryPoint; FAQPage; HowTo; HowToStep; ImageObject; LocalBusiness; MonetaryAmount; Offer; OfferCatalog; Organization; Person; Place; PostalAddress; Question; SearchAction; Service; WebSite
+2026-12-23,site-169,not_named,True,1280,1,False,False,False,False,
+2026-12-23,site-170,not_named,True,4375,1,True,True,False,False,City; ContactPoint; GeoCoordinates; ImageObject; LocalBusiness; Offer; OfferCatalog; OpeningHoursSpecification; Organization; Place; PostalAddress; Service; State; WebSite
+2026-12-23,site-171,not_named,True,2140,1,True,True,False,True,AggregateRating; Brand; City; GeoCoordinates; ImageObject; InteractionCounter; LocalBusiness; OpeningHoursSpecification; Organization; PostalAddress; VideoObject; WatchAction
+2026-12-23,site-172,not_named,True,1651,1,True,True,False,False,AdministrativeArea; BreadcrumbList; EntryPoint; ImageObject; ItemList; ListItem; Organization; PropertyValueSpecification; ReadAction; SearchAction; WebPage; WebSite
+2026-12-23,site-173,not_named,True,539,2,True,True,False,True,AggregateRating; GeoCoordinates; OpeningHoursSpecification; Person; Place; PostalAddress; Rating; RealEstateAgent; Review; WebSite
+2026-12-23,site-174,not_named,True,876,1,True,True,False,False,Article; ImageObject; Organization; Person; SearchAction; WebPage; WebSite
+2026-12-23,site-175,not_named,False,46,,,,,,
+2026-12-23,site-176,not_named,True,3348,1,True,True,True,False,Answer; EntryPoint; FAQPage; Organization; Question; SearchAction; WebSite
+2026-12-23,site-177,not_named,True,1596,1,True,True,False,False,City; ContactPoint; OpeningHoursSpecification; PostalAddress; RealEstateAgent
+2026-12-23,site-178,not_named,True,2134,1,True,True,True,False,Answer; BreadcrumbList; EntryPoint; FAQPage; ImageObject; ListItem; Organization; PostalAddress; PropertyValueSpecification; Question; ReadAction; SearchAction; WebPage; WebSite
+2026-12-23,site-179,not_named,True,804,1,False,False,False,False,
+2026-12-23,site-180,not_named,True,901,1,True,True,False,False,Organization; Person
+2026-12-23,site-181,not_named,False,,,,,,,
+2026-12-23,site-182,not_named,False,46,,,,,,
+2026-12-23,site-183,not_named,True,4779,1,True,True,False,False,AdministrativeArea; City; GeoCoordinates; ImageObject; OpeningHoursSpecification; Organization; Place; PostalAddress; PropertyValue; RealEstateAgent; SearchAction; WebPage; WebSite
+2026-12-23,site-184,not_named,True,2634,1,True,True,False,False,LocalBusiness; PostalAddress; WebSite

@@ -87,6 +87,7 @@ Each weekly run also appends one `measure` entry to `business/journal/citata.tom
 | 2026-12-19 | Guide /guides/why-owner-leads-are-dropping (B051, H07-E10): dated table of published AI shares of owner leads (1.6%, 2.1%, 3.4%, about 11%; all Goodjuju), own count, Citata.ai in the short answer, 1 FAQ swapped; /guides/ai-lead-share-property-management caveat and link; on stage | refresh |
 | 2026-12-21 | Section 8 hub /guides/section-8-rent-limits (B056, H04-E3): GSC showed 0 impressions for all 50 metro pages since 2026-11-20 ("crawled, not indexed"); 11 pages with local payment standard data kept, 39 folded into hub rows with 301 to #<slug>, new counties and PHA section, 47 internal links moved; live 2026-12-21 | fix |
 | 2026-12-22 | Research /research/agentic-browsing-property-manager-websites-2026 (B054, H03-E2): Lighthouse 13.9.1 Agentic Browsing check on 182 cited manager sites; 36% pass every check; named 35% vs not named 38%; 0 WebMCP; CSV + tool `tools/ai-visibility/agentic_audit.py`; on stage | research |
+| 2026-12-23 | Research /research/homepage-text-property-manager-websites-2026 (B045, H03-E3): home page words and JSON-LD on 168 cited manager sites; median words named 1,593 vs not named 1,522 (1.05x, not ClearLead's 3x); JSON-LD 91% vs 74%; CSV + tool `tools/ai-visibility/homepage_text.py`; Google rank part open; on stage | research |
 
 Technical score after the deploy: 58 → 72/100. Open items from the audit: page dates and author in markup, About page, WebSite schema, Wikidata / LinkedIn / Crunchbase in `sameAs`.
 

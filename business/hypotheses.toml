@@ -257,6 +257,15 @@ learned = "Run 2026-12-22: 66 of 182 sites (36%) pass every Agentic Browsing che
 status = "running"
 
 [[experiment]]
+id = "H03-E3"
+hypothesis = "H03"
+start = "2026-12-23"
+actions = ["B045 (2026-12-23): headless Chrome render of the same 184 cited manager home pages as H03-E2 (115 named, 69 cited not named); visible words, H1 count, JSON-LD types; 168 measured, 12 bot checks (9 not named, mostly one franchise network), 4 empty", "Research page /research/homepage-text-property-manager-websites-2026 + CSV (no domains, rows in hash order), linked from /guides and the Agentic Browsing page; tool tools/ai-visibility/homepage_text.py", "Google rank part not done: no SERP source per city (Asks for Tao)", "Pitch to the H03 list (waits for Tao, same as H03-E1)"]
+urls = ["https://citata.ai/research/homepage-text-property-manager-websites-2026", "https://citata.ai/data/homepage-text-property-manager-websites-2026.csv"]
+learned = "Run 2026-12-23: median home page words named 1,593 vs not named 1,522 (1.05x, Mann-Whitney z 0.45). ClearLead's 3x (1,186 vs 426; 20 most-cited vs 17 never-cited, size confounded) does not hold among sites AI already cites. JSON-LD on 100 of 110 named (91%) vs 43 of 58 not named (74%), z 2.9; business type 81% vs 69% (z 1.74); rating markup 14% vs 9%; FAQPage 15% vs 17%. For client work: do not pad home pages; add one LocalBusiness/RealEstateAgent JSON-LD block; then work on sources."
+status = "running"
+
+[[experiment]]
 id = "H09-E1"
 hypothesis = "H09"
 start = "2026-10-19"
