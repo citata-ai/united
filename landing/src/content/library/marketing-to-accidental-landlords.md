@@ -3,10 +3,10 @@ title: "How to Market Property Management to Accidental Landlords — Citata.ai"
 description: "Accidental landlords rent a home they could not sell or chose to keep. Who they are, where they search, what to say, and how a rent-vs-sell analysis wins them."
 headline: "How to Market to Accidental Landlords"
 dek: "They did not plan to be landlords. Give them a clear rent-or-sell answer first."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-22"
+updated: "2026-12-22"
 answer: "Accidental landlords are owners who rent out a home they did not buy as an investment: after a move, a job change, an inheritance or a slow sale. They search for answers like \"rent or sell my house\", not \"property manager\". Reach them with a free rent-vs-sell analysis, plain guides on first-time landlord steps, and partners such as real estate agents. Do not give tax advice; point them to the IRS rules and a tax professional."
-visible: false
+visible: true
 cluster: "pm-marketing"
 kind: "guide"
 priority: 3

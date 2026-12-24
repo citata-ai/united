@@ -1,0 +1,13 @@
+# Local-hook + cosmobox Site CD declaration (ADR-0025: TAO cosmos CF account).
+slug = "citata-landing"
+cf_account = "cosmos"
+
+[deploy]
+prod_branch = "main"
+stage_branch = "stage"
+preview_prefix = "preview-"
+install_cmd = "bun install --frozen-lockfile --ignore-scripts"
+cmd = "CITATA_DEPLOY=landing bun run deploy --stage \"$STAGE\" --yes --no-input --adopt"
+destroy_cmd = "CITATA_DEPLOY=landing bunx alchemy destroy --stage \"$STAGE\" --yes"
+smoke_urls = ["https://citata.ai/", "https://www.citata.ai/"]
+stage_smoke_urls = ["https://stage.citata.ai/"]

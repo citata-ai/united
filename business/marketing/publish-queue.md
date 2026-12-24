@@ -172,3 +172,22 @@ Pages that went to stage and then to prod. Rule: `docs/growth-loop.md` "Publish 
 ## Measure 2026-12-21 (data and docs only, on stage)
 
 - No URL change. AI visibility run 2026-12-21, `business/hypotheses.toml` (H07 confidence 4 to 3, H07-E10, H12-E1, H12-E2, H13-E1, H13-E2 learned), report `business/marketing/reports/2026-W52.md`. On stage. Not merged to `main` by this run (no "publish" from Tao); the library publisher carries it with the next batch.
+
+## Tick 2026-12-22 (B054 Agentic Browsing check)
+
+- https://stage.citata.ai/research/agentic-browsing-property-manager-websites-2026 and /data/agentic-browsing-property-manager-websites-2026.csv. H03 (H03-E2). Lighthouse Agentic Browsing check on 182 manager sites that AI cited: 36% pass every check, named sites 35% vs not named 38%, 0 use WebMCP. Links from /guides and the AI-readiness page. On stage. Not merged to `main` by this run (no "publish" from Tao); the library publisher carries it with the next batch.
+
+## Asks for Tao (tick 2026-12-22)
+
+- omp image generation fails: Antigravity answers "403 Verify your account to continue" (agy worked as fallback). Verify the Antigravity account in omp. Still open: B053 ChatGPT login in Ardia «Агенти», H13 Clutch and G2 prices, B045 Google rank source per city, B012 Bing Webmaster key, B038 ChatGPT Business Hub claim, H10 pitches.
+
+## Tick 2026-12-23 (B045 home page text and markup)
+
+- https://stage.citata.ai/research/homepage-text-property-manager-websites-2026 and /data/homepage-text-property-manager-websites-2026.csv. H03 (H03-E3). Home page words and JSON-LD on 168 manager sites that AI cited: named sites have 1.05x the text of not-named sites (not ClearLead's 3x); JSON-LD 91% vs 74%. Links from /guides and the Agentic Browsing page. On stage. Not merged to `main` by this run (no "publish" from Tao); the library publisher carries it with the next batch.
+
+## Asks for Tao (tick 2026-12-23)
+
+- omp image generation still fails: Antigravity "403 Verify your account to continue" (agy worked again). Verify the Antigravity account in omp.
+- B053: chatgpt.com in Ardia «Агенти» still shows the login screen (checked 2026-12-23). Log in to ChatGPT there.
+- B045 Google rank part: needs a SERP source per city (a SERP API key, or approve a manual check of 50 cities).
+- Still open: H13 Clutch and G2 prices, B012 Bing Webmaster key, B038 ChatGPT Business Hub claim, H10 pitches.

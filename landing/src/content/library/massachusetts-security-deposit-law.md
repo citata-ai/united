@@ -3,10 +3,10 @@ title: "Massachusetts Security Deposit Law: Limits, 30-Day Return — Citata.ai"
 description: "Massachusetts caps a deposit at 1 month's rent, requires a bank account in the state, and gives 30 days to return it. Miss a step and you may owe 3 times it."
 headline: "Massachusetts Security Deposit Law for Landlords"
 dek: "One month's rent, a separate bank account, and 30 days to return it or pay triple."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-23"
+updated: "2026-12-23"
 answer: "Massachusetts lets you take a security deposit of no more than the first month's rent (M.G.L. c. 186 §15B(1)(b)). You must hold it in a separate, interest-bearing account in a Massachusetts bank and return it, or the balance, within 30 days after the tenancy ends (§15B(3), §15B(4)). You may deduct only unpaid rent or water charges, certain tax increases, and damage beyond reasonable wear and tear, with a sworn itemized list. If you miss key steps, the tenant can get 3 times the deposit plus 5% interest, costs and attorney's fees (§15B(7))."
-visible: false
+visible: true
 cluster: "state-law"
 kind: "data"
 priority: 3

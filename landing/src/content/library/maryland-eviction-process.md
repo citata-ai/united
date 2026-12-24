@@ -3,10 +3,10 @@ title: "Maryland Eviction Process: 10-Day Notice, Trial on Day 5 — Citata.ai"
 description: "Maryland eviction: a 10-day notice of intent to file, a District Court trial on the 5th day after filing, and 6 days' notice of the eviction date. § 8-401."
 headline: "Maryland Eviction Process for Landlords, Step by Step"
 dek: "Real Property §§ 8-401, 8-402, 8-402.1 and 8-407 set the notices and the court path."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-22"
+updated: "2026-12-22"
 answer: "In Maryland, a landlord must first give a written 10-day notice of intent to file, on the Judiciary's form (Real Prop. § 8-401(c)). If the tenant does not cure, the landlord files in District Court, and the summons sets trial for the 5th day after filing. If the landlord wins, the court orders possession within 4 days. After 7 days, the landlord can get a warrant of restitution, and must give the tenant at least 6 days' written notice of the eviction date (§ 8-407)."
-visible: false
+visible: true
 cluster: "state-law"
 kind: "data"
 priority: 3

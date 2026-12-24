@@ -3,10 +3,10 @@ title: "Management Agreement Termination Clause: What to Include — Citata.ai"
 description: "How a property management agreement should handle termination: notice periods, who keeps the tenant, deposit and file handover deadlines in 3 states, and fees."
 headline: "How to Write a Management Agreement Termination Clause"
 dek: "Published exit terms from 3 managers, handover deadlines from 3 states, and a clause checklist."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-21"
+updated: "2026-12-21"
 answer: "A good termination clause sets a short written notice period (30 days is common in published terms), says that the lease and the tenant stay with the owner, lists what you hand over and by when, and names every fee that applies at exit. State rules set some of this for you: Oregon gives 60 days for a final accounting, Iowa 30 days for unobligated funds, and Alabama 7 business days for deposits. Check your state's real estate rules before you sign."
-visible: false
+visible: true
 cluster: "pm-business"
 kind: "guide"
 priority: 3

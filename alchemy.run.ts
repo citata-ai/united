@@ -72,7 +72,7 @@ export const Landing = Cloudflare.Website.StaticSite(
         notFoundHandling: "404-page" as const,
         runWorkerFirst: true,
       },
-      ...(domain ? { domain } : {}),
+      ...(process.env.ATTACH_DOMAIN === "1" && domain ? { domain } : {}),
       compatibility: { date: "2026-10-04" },
       observability,
     };

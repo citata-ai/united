@@ -1,0 +1,286 @@
+---
+// B054 / H03: Lighthouse "Agentic Browsing" check of the property manager sites that AI cites. Numbers come from
+// summary.json of the 2026-12-22 run (tools/ai-visibility/agentic_audit.py), copied to src/data/agentic-browsing-2026.json.
+// Voice: brand/VOICE.md. Counts only. The public CSV has no domain and no company name (same rule as B024).
+import Guide, { type GuideFrontmatter } from "../../layouts/Guide.astro";
+import d from "../../data/agentic-browsing-2026.json";
+
+const nm = d.groups.named;
+const nn = d.groups.not_named;
+const A = nm.audited + nn.audited;
+const date = d.date;
+const pct = (n: number, t: number) => Math.round((100 * n) / t);
+const csvUrl = "/data/agentic-browsing-property-manager-websites-2026.csv";
+const slug = "agentic-browsing-property-manager-websites-2026";
+const pageUrl = `https://citata.ai/research/${slug}`;
+const indexUrl = "/research/ai-property-manager-index-2026";
+const readinessUrl = "/research/ai-readiness-property-managers-2026";
+const lhDocs = "https://developer.chrome.com/docs/lighthouse/agentic-browsing";
+const pmwUrl = "https://www.propertymanagerwebsites.com/blog/pmw-built-for-ai-search";
+
+type Counts = { pass: number; fail: number; na: number };
+const a = (g: { audits: Record<string, Counts> }, k: string): Counts => g.audits[k];
+const treeFail = a(nm, "agent-accessibility-tree").fail + a(nn, "agent-accessibility-tree").fail;
+const perfect = nm.perfect + nn.perfect;
+const llmsHas = nm.has_llms_txt + nn.has_llms_txt;
+const llmsBad = a(nm, "llms-txt").fail + a(nn, "llms-txt").fail;
+const ardHas = A - a(nm, "ard-schema").na - a(nn, "ard-schema").na;
+const ardOk = a(nm, "ard-schema").pass + a(nn, "ard-schema").pass;
+const reasonCount = (g: { a11y_fail_reasons: Record<string, number> }, k: string) => g.a11y_fail_reasons[k] ?? 0;
+const linkText = reasonCount(nm, "Links must have discernible text") + reasonCount(nn, "Links must have discernible text");
+const webmcp = nm.any_webmcp + nn.any_webmcp;
+
+const fm: GuideFrontmatter = {
+  title: "Agentic Browsing Check of Property Manager Sites (2026) — Citata.ai",
+  description: `We ran the Lighthouse Agentic Browsing check on ${A} property manager sites that ChatGPT, Gemini and Claude cited. Pass counts, named vs not named, free CSV.`,
+  headline: "Agentic Browsing Check of Property Manager Sites",
+  dek: `${A} manager sites that AI cites: ${pct(perfect, A)}% pass every check, and named sites do no better.`,
+  published: date,
+  updated: date,
+  answer: `We ran the Lighthouse Agentic Browsing check on ${A} property manager sites that AI cited in our 50-city test. ${perfect} of ${A} (${pct(perfect, A)}%) pass every check that applies to them. Sites whose company AI named pass at the same rate as sites AI cited but did not name: ${pct(nm.perfect, nm.audited)}% and ${pct(nn.perfect, nn.audited)}%. So in our data, a perfect Agentic Browsing result does not explain who AI names (our data, ${date}).`,
+  faq: [
+    {
+      q: "What is the Agentic Browsing check in Lighthouse?",
+      a: "It is an experimental Lighthouse category. It checks if AI agents can read and use a page: the accessibility tree, layout shift, llms.txt and WebMCP tools. It gives pass counts, not a score from 0 to 100, and it needs Chrome 150 or later.",
+    },
+    {
+      q: "Do property management sites pass the Agentic Browsing check?",
+      a: `Most do not pass every check. In our data, ${perfect} of ${A} cited manager sites (${pct(perfect, A)}%) pass all checks that apply. The usual failure is the accessibility tree: ${treeFail} of ${A} sites fail it.`,
+    },
+    {
+      q: "Does a perfect Agentic Browsing score get a property manager named by ChatGPT?",
+      a: `Our data does not show that. ${pct(nm.perfect, nm.audited)}% of the sites whose company AI named pass every check, and ${pct(nn.perfect, nn.audited)}% of the sites AI cited without naming the company. The gap is small and goes the other way.`,
+    },
+    {
+      q: "Do property management websites use WebMCP?",
+      a: `Not yet. ${webmcp} of ${A} sites in our data register a WebMCP tool. WebMCP lets a page offer actions, such as a form, to an AI agent. It is a proposed standard in an origin trial.`,
+    },
+    {
+      q: "What is the most common Agentic Browsing failure on manager sites?",
+      a: `Links with no text. ${linkText} of the ${treeFail} sites that fail the accessibility tree have a link with no readable name, such as an icon with no label. An agent cannot tell where that link goes.`,
+    },
+  ],
+  sources: [
+    { label: `Citata.ai: Lighthouse Agentic Browsing run on ${A} cited manager sites, ${date} (CSV, our data)`, url: `https://citata.ai${csvUrl}` },
+    { label: "Citata.ai: AI Property Manager Index 2026 (runs 2026-10-19, 2026-11-02, 2026-11-16)", url: `https://citata.ai${indexUrl}` },
+    { label: "Chrome for Developers: Agentic Browsing (Lighthouse)", url: lhDocs },
+    { label: "Property Manager Websites: PMW built for AI search (2026-12-11)", url: pmwUrl },
+    { label: "llmstxt.org: The /llms.txt file (Jeremy Howard, 2024-09-03)", url: "https://llmstxt.org/" },
+  ],
+};
+
+const headings = [
+  { depth: 2, slug: "numbers", text: "Headline numbers" },
+  { depth: 2, slug: "what", text: "What is the Agentic Browsing check?" },
+  { depth: 2, slug: "method", text: "How we ran the check" },
+  { depth: 2, slug: "named", text: "Do named sites score better?" },
+  { depth: 2, slug: "tree", text: "Why manager sites fail the accessibility tree" },
+  { depth: 2, slug: "files", text: "llms.txt, ARD and WebMCP on manager sites" },
+  { depth: 2, slug: "what-to-do", text: "What to fix first" },
+  { depth: 2, slug: "data", text: "Download the data" },
+];
+
+const dataset = {
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  name: "Lighthouse Agentic Browsing results for property manager sites cited by AI, 2026",
+  description: `Lighthouse ${d.lighthouse} Agentic Browsing audit results for ${A} property management company home pages that ChatGPT, Gemini or Claude cited in the AI Property Manager Index 2026, split by whether the answer named the company. One row per site, no domain names.`,
+  url: pageUrl,
+  sameAs: `https://citata.ai${csvUrl}`,
+  creator: { "@id": "https://citata.ai/#org" },
+  publisher: { "@id": "https://citata.ai/#org" },
+  datePublished: date,
+  dateModified: date,
+  temporalCoverage: date,
+  spatialCoverage: { "@type": "Place", name: "United States" },
+  license: "https://creativecommons.org/licenses/by/4.0/",
+  isAccessibleForFree: true,
+  keywords: ["property management", "Lighthouse", "Agentic Browsing", "WebMCP", "llms.txt", "accessibility tree", "AI agents", "GEO"],
+  measurementTechnique: `Lighthouse ${d.lighthouse} CLI, --only-categories=agentic-browsing, headless Chrome 159, one run per home page.`,
+  variableMeasured: ["agent accessibility tree", "cumulative layout shift", "llms.txt", "WebMCP form coverage", "WebMCP registered tools", "WebMCP schema validity", "ARD manifest"],
+  distribution: [{ "@type": "DataDownload", encodingFormat: "text/csv", contentUrl: `https://citata.ai${csvUrl}` }],
+};
+
+// Paired bars: share that passes each check, named vs not named. Two series, direct labels.
+const checks = [
+  { label: "Every check that applies", n1: nm.perfect, n2: nn.perfect },
+  { label: "Accessibility tree", n1: a(nm, "agent-accessibility-tree").pass, n2: a(nn, "agent-accessibility-tree").pass },
+  { label: "Layout shift (CLS)", n1: a(nm, "cumulative-layout-shift").pass, n2: a(nn, "cumulative-layout-shift").pass },
+  { label: "Has llms.txt", n1: nm.has_llms_txt, n2: nn.has_llms_txt },
+  { label: "WebMCP tools", n1: nm.any_webmcp, n2: nn.any_webmcp },
+];
+const rowH = 50;
+const labelW = 200;
+const chartW = 640;
+const plotW = chartW - labelW - 110;
+
+const allReasons: Record<string, number> = {};
+for (const g of [nm, nn]) for (const [k, v] of Object.entries(g.a11y_fail_reasons as Record<string, number>)) allReasons[k] = (allReasons[k] ?? 0) + v;
+const reasons = Object.entries(allReasons)
+  .sort((x, y) => y[1] - x[1])
+  .slice(0, 6);
+---
+
+<Guide frontmatter={fm} url={`/research/${slug}`} headings={headings} schema={[dataset]}>
+  <p>
+    Disclosure: citata.ai sells GEO services (GEO: work that gets a company named in AI answers) to property management companies. We
+    report counts only. The data names no company, and a count is not a rating of any company.
+  </p>
+
+  <h2 id="numbers">Headline numbers</h2>
+  <p>
+    Website vendors now sell the Agentic Browsing check. Property Manager Websites (PMW) says its new sites are "built to earn a perfect score on the Agentic
+    Browsing check in Google PageSpeed Insights" (PMW, 2026-12-11). We wanted to know if that score goes with being named by AI. So on {date} we ran the check on
+    {A} manager sites from our <a href={indexUrl}>AI Property Manager Index</a> (our data).
+  </p>
+  <div class="not-prose my-6 grid gap-3 sm:grid-cols-2">
+    <div class="rounded-md bg-sun/30 p-5">
+      <p class="text-[34px] leading-none">{pct(perfect, A)}%</p>
+      <p class="mt-2 text-[15px] text-muted">of cited manager sites pass every check that applies ({perfect} of {A}).</p>
+    </div>
+    <div class="rounded-md bg-mint/40 p-5">
+      <p class="text-[34px] leading-none">{pct(nm.perfect, nm.audited)}% vs {pct(nn.perfect, nn.audited)}%</p>
+      <p class="mt-2 text-[15px] text-muted">pass every check: sites of companies AI named vs sites AI cited but did not name.</p>
+    </div>
+    <div class="rounded-md bg-lilac/40 p-5">
+      <p class="text-[34px] leading-none">{treeFail} of {A}</p>
+      <p class="mt-2 text-[15px] text-muted">sites fail the accessibility tree check. {linkText} of them have a link with no text.</p>
+    </div>
+    <div class="rounded-md bg-coral/30 p-5">
+      <p class="text-[34px] leading-none">{webmcp} of {A}</p>
+      <p class="mt-2 text-[15px] text-muted">sites offer a WebMCP tool to AI agents. {llmsHas} have an llms.txt file.</p>
+    </div>
+  </div>
+  <figure class="not-prose my-6">
+    <svg viewBox={`0 0 ${chartW} ${checks.length * rowH + 40}`} role="img" aria-labelledby="ab-t ab-d" class="w-full" style="max-width: 720px">
+      <title id="ab-t">Share of sites that pass each Agentic Browsing check, named vs not named</title>
+      <desc id="ab-d">Percent of {nm.audited} sites of companies AI named and of {nn.audited} sites AI cited without naming the company.</desc>
+      {
+        checks.map((c, i) => {
+          const p1 = (100 * c.n1) / nm.audited;
+          const p2 = (100 * c.n2) / nn.audited;
+          const y = i * rowH + 4;
+          return (
+            <g>
+              <title>{`${c.label}: named ${c.n1} of ${nm.audited}, not named ${c.n2} of ${nn.audited}`}</title>
+              <text x={labelW - 8} y={y + 24} text-anchor="end" font-size="13" fill="#1c1712">{c.label}</text>
+              <rect x={labelW} y={y + 4} width={Math.max(2, (plotW * p1) / 100)} height="16" rx="3" fill="#c1410b" />
+              <text x={labelW + Math.max(2, (plotW * p1) / 100) + 6} y={y + 17} font-size="12" fill="#5c5145">{Math.round(p1)}% named</text>
+              <rect x={labelW} y={y + 23} width={Math.max(2, (plotW * p2) / 100)} height="16" rx="3" fill="#2f6f8f" />
+              <text x={labelW + Math.max(2, (plotW * p2) / 100) + 6} y={y + 36} font-size="12" fill="#5c5145">{Math.round(p2)}% not named</text>
+            </g>
+          );
+        })
+      }
+      <line x1={labelW} x2={labelW} y1="0" y2={checks.length * rowH + 6} stroke="#b8a88c" stroke-width="1" />
+    </svg>
+    <figcaption class="mt-2 text-[14px] text-muted">
+      Share of sites that pass each check. Orange: company named in the answer ({nm.audited} sites). Blue: site cited, company not named ({nn.audited} sites).
+      Lighthouse {d.lighthouse}, our data, {date}.
+    </figcaption>
+  </figure>
+
+  <h2 id="what">What is the Agentic Browsing check?</h2>
+  <p>
+    The Agentic Browsing check is a Lighthouse category that tests how well a page works for AI agents. Chrome for Developers calls it experimental and "based on
+    proposed standards". It needs Chrome 150 or later (Chrome for Developers).
+  </p>
+  <ul>
+    <li><strong>Accessibility tree.</strong> Names, labels and roles that an agent reads instead of the pixels.</li>
+    <li><strong>Layout shift (CLS).</strong> The page does not jump while it loads, so an agent clicks the right thing.</li>
+    <li><strong>llms.txt.</strong> A Markdown summary of the site at the root. Lighthouse checks the file only when it exists.</li>
+    <li><strong>WebMCP.</strong> Tools a page registers for agents, such as a form an agent can fill. It needs an origin trial today.</li>
+    <li><strong>ARD manifest.</strong> A file at /.well-known/ that lists a site's resources for agents. Lighthouse skips it when there is no file.</li>
+  </ul>
+  <p>
+    The category has no score from 0 to 100. Lighthouse shows passed checks out of the checks that apply, for example "2/3". A "perfect score" means every check
+    that applies passes. A site with no llms.txt can still get a perfect score, because Lighthouse then skips that check.
+  </p>
+
+  <h2 id="method">How we ran the check</h2>
+  <p>
+    The site list comes from 3 runs of the AI Property Manager Index (2026-10-19, 2026-11-02 and 2026-11-16): 50 cities, answers from ChatGPT, Gemini and
+    Claude. We took every source that our script marks as a manager's own site. Then we put each site in one of 2 groups.
+  </p>
+  <ul>
+    <li><strong>Named ({nm.sites} sites).</strong> The answer that cited the site also named that company.</li>
+    <li><strong>Not named ({nn.sites} sites).</strong> An answer cited the site, but no answer named the company.</li>
+    <li><strong>One run per site.</strong> Lighthouse {d.lighthouse}, headless Chrome 159, home page only, on {date}. {A} of {nm.sites + nn.sites} pages loaded.</li>
+    <li><strong>Hand-checked list.</strong> We removed 21 directories, lead-gen networks and travel sites from the list, and every ".management" lead-gen domain.</li>
+  </ul>
+  <p>
+    Limits: we match a site to a company by its domain name, so a few rows may sit in the wrong group. Agentic Browsing results can change from run to run. We
+    ran the full list twice on {date}: the accessibility tree count moved by 1 site. We ran from one network, on the desktop default.
+  </p>
+
+  <h2 id="named">Do named sites score better?</h2>
+  <p>
+    Named sites do not score better in our data. {nm.perfect} of {nm.audited} sites of named companies ({pct(nm.perfect, nm.audited)}%) pass every check. {nn.perfect} of
+    {nn.audited} cited sites with no name in the answer ({pct(nn.perfect, nn.audited)}%) do the same.
+  </p>
+  <table>
+    <thead><tr><th>Check</th><th>Named: pass (of {nm.audited})</th><th>Not named: pass (of {nn.audited})</th></tr></thead>
+    <tbody>
+      <tr><td>Every check that applies</td><td>{nm.perfect} ({pct(nm.perfect, nm.audited)}%)</td><td>{nn.perfect} ({pct(nn.perfect, nn.audited)}%)</td></tr>
+      <tr><td>Accessibility tree</td><td>{a(nm, "agent-accessibility-tree").pass}</td><td>{a(nn, "agent-accessibility-tree").pass}</td></tr>
+      <tr><td>Layout shift (CLS)</td><td>{a(nm, "cumulative-layout-shift").pass}</td><td>{a(nn, "cumulative-layout-shift").pass}</td></tr>
+      <tr><td>llms.txt: file found / file valid</td><td>{nm.has_llms_txt} / {a(nm, "llms-txt").pass}</td><td>{nn.has_llms_txt} / {a(nn, "llms-txt").pass}</td></tr>
+      <tr><td>ARD manifest valid</td><td>{a(nm, "ard-schema").pass}</td><td>{a(nn, "ard-schema").pass}</td></tr>
+      <tr><td>Any WebMCP tool</td><td>{nm.any_webmcp}</td><td>{nn.any_webmcp}</td></tr>
+    </tbody>
+  </table>
+  <p>
+    So the Agentic Browsing check does not explain who AI names. That matches our <a href={readinessUrl}>AI-readiness study</a>: AI cited many manager sites with
+    no llms.txt and no special markup. In the index, directories and review sites were a source in 88% of answers (run 2026-10-19).
+  </p>
+
+  <p>
+    Update 2026-12-23: we also counted home page words and schema markup on the same sites. See
+    <a href="/research/homepage-text-property-manager-websites-2026">Does more home page text get a property manager named by AI?</a>
+  </p>
+
+  <h2 id="tree">Why manager sites fail the accessibility tree</h2>
+  <p>
+    The accessibility tree is the check most manager sites fail: {treeFail} of {A}. The table counts sites with each failure. One site can have more
+    than one.
+  </p>
+  <table>
+    <thead><tr><th>Failure (Lighthouse text)</th><th>Sites</th></tr></thead>
+    <tbody>{reasons.map(([k, v]) => <tr><td>{k}</td><td>{v}</td></tr>)}</tbody>
+  </table>
+  <p>
+    A link with no text is a link with only an image or an icon and no label. A person sees the icon. An agent sees "link" and does not know where it goes. A short
+    aria-label on each icon link fixes it.
+  </p>
+
+  <h2 id="files">llms.txt, ARD and WebMCP on manager sites</h2>
+  <p>
+    {llmsHas} of {A} sites ({pct(llmsHas, A)}%) have an llms.txt file. {llmsBad} of those files fail the Lighthouse check. Lighthouse wants at least one H1 heading in the file. An llms.txt file is a proposal from 2024 (llmstxt.org), and Lighthouse skips the check on sites with no file.
+  </p>
+  <p>
+    {ardHas} sites have an ARD manifest, and {ardOk} of them pass. {webmcp} of {A} sites register a WebMCP tool. No manager site in our data offers agents a
+    WebMCP tool, such as a form to ask for a quote.
+  </p>
+
+  <h2 id="what-to-do">What to fix first</h2>
+  <p>A perfect Agentic Browsing result is good hygiene. In our data, it is not what gets a company named. Fix the cheap things, then work on the sources AI reads.</p>
+  <ol>
+    <li><strong>Name every icon link.</strong> Add an aria-label to logo, phone and social links. It is the top failure in our data.</li>
+    <li><strong>Fix your llms.txt.</strong> If you have one, start it with an H1 line: your company name.</li>
+    <li><strong>Keep the page still.</strong> Set image sizes so the page does not jump. Most sites already pass.</li>
+    <li><strong>Wait on WebMCP.</strong> It is a proposed standard in a trial. No site in our data uses it.</li>
+    <li><strong>Work on what AI reads about you.</strong> Reviews, directories and clear fees on your site. See our <a href="/guides/ai-search-checklist-property-management-website">AI search checklist</a>.</li>
+  </ol>
+  <p>
+    Want us to check your site and the sources AI reads about you? Ask for a free AI visibility audit on <a href="/property-management">our property management page</a>.
+  </p>
+
+  <h2 id="data">Download the data</h2>
+  <p>
+    <a href={csvUrl} download>Download the CSV</a> ({nm.sites + nn.sites} rows, one per site). Columns: date, site number, group (named or not named), if the page
+    loaded, the result of each Lighthouse check (pass, fail or na) and the CLS value. We left out domain names and put the rows in a random order, so no row
+    points to a company.
+  </p>
+  <p>License: CC BY 4.0. You may use and share the data. Please link to this page.</p>
+  <p>Tao (Taras Kornichuk), founder, citata.ai.</p>
+</Guide>

@@ -1484,3 +1484,15 @@ file = "img/guide-how-many-reviews-property-management-needs-v1-*.webp"
 prompt = "Use the image /tmp/img-how-many-reviews-property-management-needs/ref.png as the style reference: same neo-Renaissance pop engraving (crisp engraved line work and cross-hatching like a vintage postage stamp, one flat saturated sky color with no gradient, buildings and objects recolored in a fresh pop palette of pink, coral, lilac, mint, cobalt blue and cream). The sky is one flat sun yellow #F2C230 field, no clouds. Aspect ratio 16:9. No text, no letters, no numbers, no logos, no watermark, no frame, no border. New scene: In a Roman courtyard beside small tiled rental houses, a property manager in an orange toga compares his growing pile of laurel-stamped clay tokens with three neighboring managers' equally tall piles, while a tenant adds a fresh mint-green token. A single modern metal house key rests in his open hand."
 model = "gemini-3-pro-image via omp (tools/library/covers.sh); Real-ESRGAN x4"
 date = "2026-12-15"
+
+[[image]]
+file = "img/research-agentic-browsing-v1-*.webp"
+prompt = "Use the image /tmp/img-agentic/ref.png as the style reference: same neo-Renaissance pop engraving (crisp engraved line work and cross-hatching like a vintage postage stamp, one flat saturated sky color with no gradient, buildings and objects recolored in a fresh pop palette of pink, coral, lilac, mint, cobalt blue and cream). New scene: a bronze Roman automaton with a lantern inspects a cream CRT computer on a stone plinth, tapping it with a measuring rod, while a property manager in an orange toga stands beside it holding a brass key; small tiled two-flat rental houses behind them. The sky is one flat sky cyan field, no clouds. Aspect ratio 16:9. No text, no letters, no numbers, no logos, no watermark, no frame, no border, no screen UI."
+model = "gemini-nano-banana-3 via agy image-generator (omp failed: Antigravity 403); Real-ESRGAN x4"
+date = "2026-12-22"
+
+[[image]]
+file = "img/research-homepage-text-v1-*.webp"
+prompt = "Use the image /tmp/img-homepage/ref.png as the style reference: same neo-Renaissance pop engraving (crisp engraved line work and cross-hatching like a vintage postage stamp, one flat saturated sky color with no gradient, buildings and objects recolored in a fresh pop palette of pink, coral, lilac, mint, cobalt blue and cream). New scene: two blank marble tablets of the same height stand side by side on a temple terrace, an antique brass balance scale between them is level; a property manager in an orange toga stands beside them, pointing at a small carved seal stamped on one tablet; a cream rotary telephone rests on a broken column; small tiled two-flat rental houses on the low horizon. The sky is one flat sun yellow field, no clouds. Aspect ratio 16:9. No text, no letters, no numbers, no logos, no watermark, no frame, no border, no screen UI."
+model = "gemini image via agy image-generator (omp failed: Antigravity 403 'Verify your account'); Real-ESRGAN x4"
+date = "2026-12-23"

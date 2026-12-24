@@ -3,10 +3,10 @@ title: "Meta Housing Special Ad Category Rules for Property Managers — Citata.
 description: "Meta's housing Special Ad Category removes age, gender, ZIP code, lookalike and exclusion targeting and forces a 15-mile radius. What it means for PM ads."
 headline: "Meta Housing Ad Rules for Property Managers"
 dek: "Rental listing ads lose most targeting. Owner ads need a clear, careful setup."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-23"
+updated: "2026-12-23"
 answer: "Meta requires advertisers to declare a Special Ad Category for ads about housing opportunities. In the US, those campaigns cannot target by age, gender or ZIP code, cannot use exclusions, lookalike or saved audiences, and city or pin targets expand to a 15-mile radius. Rental listing ads clearly fall under this rule. For owner-service ads, the safe path is to declare housing when the ad links to or promotes rentals, and to reach owners with offers and your own lists, not demographics."
-visible: false
+visible: true
 cluster: "pm-marketing"
 kind: "guide"
 priority: 3
