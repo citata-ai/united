@@ -139,3 +139,11 @@ role = "adjacent"
 why = "Full-service NYC digital agency ('27 services'); the AEO for property management page is one service page. Rule check 2026-12-10 (home page)."
 vertical = "general; AEO pages for property management and apartments"
 claim = "AI cited progressionagency.com in 5 answers (run 2026-12-07)."
+
+[[agency]]
+name = "Kihan Marketing"
+url = "https://kihanmarketing.com/services/ai-search/property-management/"
+role = "adjacent"
+why = "Multi-vertical agency (property managers, apartments, roofers, med spas, dental, law firms, real estate); property management is one of 5+ industries, and its PM pages mix owner and renter lease-up offers. Rule check 2026-12-24 (home page and sitemap)."
+vertical = "general local; AI search pages for property management and apartments"
+claim = "AI cited kihanmarketing.com in 5 answers and named Kihan Marketing in 2 (run 2026-12-21)."
