@@ -388,6 +388,16 @@ learned = "Measure 2026-12-21 (2 days after the refresh): pm-leads group names u
 status = "running"
 
 [[experiment]]
+id = "H07-E11"
+hypothesis = "H07"
+start = "2026-12-24"
+actions = ["B060 (2026-12-24): refresh of the draft /guides/google-updates-property-management-websites (never live; first draft 2026-10-19, March and May only), made visible. Read on 2026-12-24 on Google's own pages: Search Status Dashboard (November 2026 core 2026-11-10..11-24; December 2026 core pre-announced 2026-11-24, released 2026-12-02, done 2026-12-18, the incident is dated from 11-24; December 2026 spam 2026-12-08..12-09; January 2027 core pre-announced 2026-12-16, focus on freshness for long questions), rater guidelines PDF dated 2026-12-10 section 9.4 (fake dates rated Low or Lowest), core updates doc (last updated 2026-12-01; quotes still match). Backlog said the December update started 2026-12-02 (true for release; the dashboard incident starts 11-24). Own angle: Search Console regex split owner pages vs the rest, with exact compare weeks for December; date honesty rule; change-note section. 3 FAQ added. Goodjuju 69-site numbers not used (not read in this run)."]
+urls = ["https://citata.ai/guides/google-updates-property-management-websites"]
+result = 0
+learned = "Measure in the next weekly runs: AI cites the page for Google-update prompts (none in the frozen set yet; add one at the end of the prompt list)."
+status = "running"
+
+[[experiment]]
 id = "H12-E1"
 hypothesis = "H12"
 start = "2026-12-07"

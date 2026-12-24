@@ -473,7 +473,7 @@ title = "Refresh /library/landlord-laws-2027: Illinois HB 3564 fee rules (leases
 demand = "Search 2026-12-10: sf.gov 'New disclosure of rental fees and charges beginning January 1, 2027'; Gould + Ratner on Illinois HB 3564; Washington cap of 10% for 2027. Landlord-laws-2027 holds none of these. Laws pages get AI bot fetches each week."
 score = 6
 status = "idea"
-note = "Scout 2026-12-10. Read sf.gov, ilga.gov (HB 3564) and the Washington Commerce notice in the tick; cite primary text. Missouri HB 2996 is a bill only: leave it out unless passed. Scout 2026-12-17: also add Colorado tenant screening disclosures and eviction-filing redaction (2027-01-01), Tennessee limit on lease bans of lawful firearms (2027-01-01), California AB 2025 label on digitally altered listing photos and AB 747 / AB 2042 eviction service rules, Virginia anti-retaliation and casualty-termination steps (2027-01-01). Read each statute; secondary lists (shukrentals.com, attorneydavid.com, isba.org, search 2026-12-17) are leads only. Ship before 2027-01-01 or drop the urgency line."
+note = "Scout 2026-12-10. Read sf.gov, ilga.gov (HB 3564) and the Washington Commerce notice in the tick; cite primary text. Missouri HB 2996 is a bill only: leave it out unless passed. Scout 2026-12-17: also add Colorado tenant screening disclosures and eviction-filing redaction (2027-01-01), Tennessee limit on lease bans of lawful firearms (2027-01-01), California AB 2025 label on digitally altered listing photos and AB 747 / AB 2042 eviction service rules, Virginia anti-retaliation and casualty-termination steps (2027-01-01). Read each statute; secondary lists (shukrentals.com, attorneydavid.com, isba.org, search 2026-12-17) are leads only. Ship before 2027-01-01 or drop the urgency line. Scout 2026-12-24: also Utah property manager license (2027-01-01, see B063), Oregon 10% cap for 2027, Washington 45-day move-out notice of unpaid amounts. lawsignals.com counts 18 state rental laws in force in 2027, 14 on 2027-01-01: a lead, not a source."
 
 [[item]]
 id = "B049"
@@ -523,7 +523,7 @@ title = "Whose reviews does ChatGPT show for property managers? Open the ChatGPT
 demand = "Goodjuju checked 23 companies in 6 cities on 2026-12-12: all 23 cards showed Google reviews, 0 Yelp; early non-PM tests showed Yelp and a Yelp 'Get Quote' button (gogoodjuju.com/chatgpt-business-profile-property-management, new 2026-12-14). ClearLead re-dated its 'claim your business in ChatGPT' post 2026-12-12. Our B031 guide (live) has no card data. 50 cities x 3 names = about 150 cards: 6x their sample."
 score = 8
 status = "idea"
-note = "Scout 2026-12-17. Needs a logged-in ChatGPT browser (browser-use, Chrome Agents). Ask as an owner would, same prompt as the H03 index, record the date. Ship as a dated section in the B031 guide plus a CSV under business/marketing/ai-visibility/. Hide no names (all public), but no reviews quoted. If the browser is blocked, put it in Asks for Tao. Tick 2026-12-21: chatgpt.com in the Ardia agent space shows the login screen; skipped. Needs a ChatGPT login (Asks for Tao)."
+note = "Scout 2026-12-17. Needs a logged-in ChatGPT browser (browser-use, Chrome Agents). Ask as an owner would, same prompt as the H03 index, record the date. Ship as a dated section in the B031 guide plus a CSV under business/marketing/ai-visibility/. Hide no names (all public), but no reviews quoted. If the browser is blocked, put it in Asks for Tao. Tick 2026-12-21: chatgpt.com in the Ardia agent space shows the login screen; skipped. Needs a ChatGPT login (Asks for Tao). Scout 2026-12-24: Goodjuju 237-profile GBP study (2026-12-22) says review flow, not review count, tracks calls (104 reviews: 553 calls; 1,570 reviews: 247). Record review count and newest review date per card too, so we can test that claim on our own data."
 
 [[item]]
 id = "B054"
@@ -584,3 +584,53 @@ demand = "B056 (2026-12-21) kept 11 metro pages for their local payment standard
 score = 6
 status = "idea"
 note = "Tick 2026-12-21. Read each PHA page in the tick; no number without a source. Check GSC coverage of the kept pages on 2027-01-04 first (H04-E3)."
+
+[[item]]
+id = "B060"
+hypothesis = "H07"
+kind = "refresh"
+title = "Refresh /library/google-updates-property-management-websites for late 2026: November core update, December core update (started 2026-12-02, confirmed 2026-12-16, done 2026-12-18), December spam update (2026-12-08..09), rater guidelines 2026-12-10 (fake dates rated Low/Lowest), January 2027 core update pre-announced"
+demand = "Page last updated 2026-10-19 (covers March and May only). Goodjuju published a 69-site study of these updates on 2026-12-18 (owner pages fell about 3x harder than the rest, homepage most hit). Search Engine Land, SER and SEJ cover the December dates; SEJ covers rater guidelines section 9.4."
+score = 8
+status = "staged"
+note = "Scout 2026-12-24. Read the dates on Google's Search Status Dashboard and the rater guidelines PDF in the tick; news posts are leads only. Our own angle, not a copy: the GSC 'owner pages vs the rest' split as a 5-minute check, plus our dated change notes. Do not quote Goodjuju's numbers as ours."
+
+[[item]]
+id = "B061"
+hypothesis = "H07"
+kind = "audit"
+title = "Date honesty audit of the library: every page whose `updated` date moved must have a real change and a change note; reset dates where the change was trivial"
+demand = "Google rater guidelines 2026-12-10, section 9.4: fake dates that make old content look new get Low or Lowest. Our H07 bet is a 14-day refresh rule, and the library publisher has written 1,095 pages, so a bulk re-date would put the whole bet at risk."
+score = 7
+status = "idea"
+note = "Scout 2026-12-24. Use git log per file: compare the diff size on the commit that moved `updated`. Data only plus a rule in docs/geo-loop.md; no page text change unless a date is wrong."
+
+[[item]]
+id = "B062"
+hypothesis = "H03"
+kind = "research"
+title = "Research: how often property management marketing vendors re-date their pages. Sitemap lastmod changes vs new URLs for ClearLead, Goodjuju, PMW and Citant across 10 weekly snapshots (2026-10-22..2026-12-24)"
+demand = "First-party data we already hold in business/marketing/competitors/sitemaps/. Last two weeks: ClearLead 73 and 49 lastmod changes, Goodjuju 65 and 22, with 4 and 3 new URLs. Rater guidelines 2026-12-10 made dates a live topic."
+score = 6
+status = "idea"
+note = "Scout 2026-12-24. A lastmod change is not proof of a fake date: the page may have changed. Report counts only, never call a vendor dishonest. Check a sample of 10 re-dated pages with the Wayback Machine before any claim about visible change. Names are public companies; still put the draft in Asks for Tao before publish (publish rule: names in a new way)."
+
+[[item]]
+id = "B063"
+hypothesis = "H07"
+kind = "refresh"
+title = "Utah property manager license from 2027-01-01: refresh /library/property-management-license-by-state and the Utah pages (HB 377 of 2026, Utah Code 61-2f-201, 24-hour course and exam, broker and agent exemption, application opens 2027-01-01)"
+demand = "property-management-license-by-state (updated 2026-11-02) does not mention Utah. Utah Code 61-2f-201 says no paid property management without the license on or after 2027-01-01; Division of Real Estate interim FAQ 2026-08-26. Local broker posts ask what changes (search 2026-12-24)."
+score = 7
+status = "idea"
+note = "Scout 2026-12-24. Read le.utah.gov (HB0377 enrolled, 61-2f-201) and commerce.utah.gov in the tick. Ship before 2027-01-01 or drop the urgency line. Rule text for the application was still pending in the FAQ: say so if still true."
+
+[[item]]
+id = "B064"
+hypothesis = "H12"
+kind = "refresh"
+title = "Refresh /library/ai-visibility-tools-property-management: re-check every price and free tier, add free AI citation checks that PM agencies now offer, and our own 2026-12-21 answer counts for 'Is there a free AI visibility audit?'"
+demand = "AI visibility 2026-12-21: pm-how group 0 of 16 answers name or cite us; one pm-how prompt asks for a free AI visibility audit. Page last updated 2026-11-07 (over the 14-day H07 rule). Kihan Marketing (adjacent) now sells a 'free AI citations check' page for property managers."
+score = 6
+status = "idea"
+note = "Scout 2026-12-24. Read each vendor's pricing page in the tick. We sell a free audit too: say so once, plainly, and list it with the same facts as the others."
