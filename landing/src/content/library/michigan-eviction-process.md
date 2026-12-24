@@ -3,10 +3,10 @@ title: "Michigan Eviction Process: 7-Day Demand to Writ — Citata.ai"
 description: "A Michigan eviction for unpaid rent starts with a 7-day demand. Then you file in district court, get a trial within 10 days, and wait 10 days for the writ."
 headline: "Michigan Eviction Process for Landlords"
 dek: "Each step from the 7-day demand to the writ of restitution, with the statute and the deadline."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-24"
+updated: "2026-12-24"
 answer: "A Michigan eviction for unpaid rent starts with a written demand for possession that gives the tenant 7 days to pay or leave (MCL 600.5714(1)(a)). You then file a summary proceeding in district court, and the summons sets trial within 10 days of issue (MCL 600.5735). After a judgment for possession, the court may not issue the writ of restitution for 10 days (MCL 600.5744(5)). A court officer, bailiff or sheriff removes the tenant; lockouts and utility shutoffs are illegal (MCL 600.2918)."
-visible: false
+visible: true
 cluster: "state-law"
 kind: "data"
 priority: 3

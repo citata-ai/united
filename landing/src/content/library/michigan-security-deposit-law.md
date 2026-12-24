@@ -3,10 +3,10 @@ title: "Michigan Security Deposit Law: Limits, 30-Day Rule — Citata.ai"
 description: "Michigan caps a security deposit at 1.5 months' rent. You mail an itemized list within 30 days of move-out, and sue within 45 days to keep disputed damages."
 headline: "Michigan Security Deposit Law for Landlords"
 dek: "The 1.5-month cap, the 30-day list, the 45-day suit and the double penalty, with statute numbers."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-24"
+updated: "2026-12-24"
 answer: "A Michigan landlord may charge a security deposit of up to 1.5 months' rent (MCL 554.602). Within 30 days after the tenant moves out, you must mail an itemized list of damages with a check for the balance (MCL 554.609). To keep a disputed amount, you must get a court judgment within 45 days, unless an exception applies (MCL 554.613). If you do not comply, you waive the damages and owe double the amount you kept."
-visible: false
+visible: true
 cluster: "state-law"
 kind: "data"
 priority: 3
