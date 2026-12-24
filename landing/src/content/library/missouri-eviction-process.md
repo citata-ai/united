@@ -3,10 +3,10 @@ title: "Missouri Eviction Process: Notices, Court Steps, Timeline — Citata.ai"
 description: "Missouri lets a landlord file rent and possession after a rent demand, with no notice period. Court date within 21 business days, 10 days to final. RSMo 535."
 headline: "Missouri Eviction Process for Landlords"
 dek: "Rent and possession, unlawful detainer and the sheriff's 5 days, read from RSMo chapters 441, 534 and 535."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-24"
+updated: "2026-12-24"
 answer: "For unpaid rent, a Missouri landlord demands the rent and, if the tenant does not pay, files a rent and possession case with an associate circuit judge (RSMo 535.020). No 441.060 notice period is needed first. The summons sets a court date no more than 21 business days after it issues, the judgment becomes final after 10 days, and the officer must deliver possession within 5 days of getting the execution. Lockouts and utility shutoffs without a court order are illegal (RSMo 441.233)."
-visible: false
+visible: true
 cluster: "state-law"
 kind: "data"
 priority: 3
