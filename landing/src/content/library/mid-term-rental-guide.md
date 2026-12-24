@@ -3,10 +3,10 @@ title: "Mid-Term Rentals: Furnishing, Costs and Legal Checks \u2014 Citata.ai"
 description: "A mid-term rental offers furnished housing for longer stays. Check local tenancy rules, furnish for real demand, and compare net income after costs and vacancy."
 headline: "Is a Mid-Term Rental Right for You?"
 dek: "Compare furnished stays with annual leases before you buy furniture or accept bookings."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-24"
+updated: "2026-12-24"
 answer: "A mid-term rental usually means furnished housing for stays longer than a vacation booking and shorter than a traditional annual lease. Furnished Finder defines its monthly rentals as stays of 30 days or more. That business label does not decide tenancy rights, permits, insurance, or taxes."
-visible: false
+visible: true
 cluster: "owner-education"
 kind: "guide"
 priority: 3
