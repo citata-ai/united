@@ -615,3 +615,11 @@ kind = "site"
 title = "Research: home page text and schema markup of 168 cited manager sites (B045)"
 ref = "https://citata.ai/research/homepage-text-property-manager-websites-2026"
 result = "Median words named 1,593 vs not named 1,522 (1.05x, not 3x); JSON-LD 91% vs 74%. CSV, tool, cover. H03-E3. On stage."
+
+[[entry]]
+date = "2026-12-24"
+side = "internal"
+kind = "site"
+title = "Guide: How Google updates affect property management websites, refreshed for late 2026 (B060)"
+ref = "https://citata.ai/guides/google-updates-property-management-websites"
+result = "Nov and Dec 2026 core, Dec spam, Jan 2027 pre-announce, rater guidelines 9.4 fake dates, Search Console owner-pages check. Draft made visible. H07-E11. On stage."
