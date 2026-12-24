@@ -191,3 +191,13 @@ Pages that went to stage and then to prod. Rule: `docs/growth-loop.md` "Publish 
 - B053: chatgpt.com in Ardia «Агенти» still shows the login screen (checked 2026-12-23). Log in to ChatGPT there.
 - B045 Google rank part: needs a SERP source per city (a SERP API key, or approve a manual check of 50 cities).
 - Still open: H13 Clutch and G2 prices, B012 Bing Webmaster key, B038 ChatGPT Business Hub claim, H10 pitches.
+
+## Tick 2026-12-24 (B060 Google updates guide)
+
+- https://stage.citata.ai/guides/google-updates-property-management-websites. H07 (H07-E11). Draft refreshed with the late 2026 Google updates (November and December core, December spam, January 2027 pre-announce), the 2026-12-10 rater guidelines on fake dates, and a Search Console check that splits owner pages from the rest. Made visible. On stage. Not merged to `main` by this run (no "publish" from Tao); the library publisher carries it with the next batch.
+
+## Asks for Tao (tick 2026-12-24)
+
+- B053: still needs a ChatGPT login in Ardia «Агенти» (skipped again today).
+- Local bun is 1.5.0; `bun run build` in `landing/` fails ("Refusing to overwrite input file dist/mechanism/live.js"). `mise exec -- bun run build` (bun 1.4.3, the pinned version) passes. No action needed unless the publisher clone uses the global bun.
+- Still open: publish, H13 Clutch and G2 prices, B012 Bing Webmaster key, B038 ChatGPT Business Hub claim, H10 pitches, next KR after CTT-O6.

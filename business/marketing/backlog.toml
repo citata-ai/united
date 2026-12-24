@@ -592,7 +592,7 @@ kind = "refresh"
 title = "Refresh /library/google-updates-property-management-websites for late 2026: November core update, December core update (started 2026-12-02, confirmed 2026-12-16, done 2026-12-18), December spam update (2026-12-08..09), rater guidelines 2026-12-10 (fake dates rated Low/Lowest), January 2027 core update pre-announced"
 demand = "Page last updated 2026-10-19 (covers March and May only). Goodjuju published a 69-site study of these updates on 2026-12-18 (owner pages fell about 3x harder than the rest, homepage most hit). Search Engine Land, SER and SEJ cover the December dates; SEJ covers rater guidelines section 9.4."
 score = 8
-status = "idea"
+status = "staged"
 note = "Scout 2026-12-24. Read the dates on Google's Search Status Dashboard and the rater guidelines PDF in the tick; news posts are leads only. Our own angle, not a copy: the GSC 'owner pages vs the rest' split as a 5-minute check, plus our dated change notes. Do not quote Goodjuju's numbers as ours."
 
 [[item]]
