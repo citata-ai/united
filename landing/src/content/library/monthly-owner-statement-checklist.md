@@ -3,10 +3,10 @@ title: "Monthly Owner Statement Checklist for Managers — Citata.ai"
 description: "A monthly owner statement shows opening balance, rent collected, fees, repairs, reserves and the payout. Use this checklist and the year-end report list."
 headline: "Monthly Owner Statement Checklist for Property Managers"
 dek: "Twenty lines owners check, a worked statement, and the year-end reports they need."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-25"
+updated: "2026-12-25"
 answer: "A monthly owner statement must show the opening balance, rent and other income collected, each expense with its vendor and invoice, your management fees, the reserve held, and the net payout with its date. It must end on a balance that matches your trust account records. Add a short note that explains anything unusual, and send the 1099-MISC and a year-end income and expense report after December."
-visible: false
+visible: true
 cluster: "pm-business"
 kind: "checklist"
 priority: 3
