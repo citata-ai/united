@@ -89,6 +89,7 @@ Each weekly run also appends one `measure` entry to `business/journal/citata.tom
 | 2026-12-22 | Research /research/agentic-browsing-property-manager-websites-2026 (B054, H03-E2): Lighthouse 13.9.1 Agentic Browsing check on 182 cited manager sites; 36% pass every check; named 35% vs not named 38%; 0 WebMCP; CSV + tool `tools/ai-visibility/agentic_audit.py`; on stage | research |
 | 2026-12-23 | Research /research/homepage-text-property-manager-websites-2026 (B045, H03-E3): home page words and JSON-LD on 168 cited manager sites; median words named 1,593 vs not named 1,522 (1.05x, not ClearLead's 3x); JSON-LD 91% vs 74%; CSV + tool `tools/ai-visibility/homepage_text.py`; Google rank part open; on stage | research |
 | 2026-12-24 | Guide /guides/google-updates-property-management-websites (B060, H07-E11): draft refreshed and made visible; November and December 2026 core, December 2026 spam, January 2027 pre-announce (freshness), rater guidelines 2026-12-10 section 9.4 fake dates; Search Console owner pages vs rest check; change notes; on stage | refresh |
+| 2026-12-25 | Guide /guides/property-management-license-by-state (B063, H07-E12): Utah property manager license from 2027-01-01 added (Utah DRE update 2026-11-05 and FAQ 2026-08-26: 24-hour course, exam, fingerprints, principal broker affiliation, trust account rule, rule R162-2i pending); 8 states; on stage | refresh |
 
 Technical score after the deploy: 58 → 72/100. Open items from the audit: page dates and author in markup, About page, WebSite schema, Wikidata / LinkedIn / Crunchbase in `sameAs`.
 

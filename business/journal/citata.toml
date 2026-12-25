@@ -623,3 +623,11 @@ kind = "site"
 title = "Guide: How Google updates affect property management websites, refreshed for late 2026 (B060)"
 ref = "https://citata.ai/guides/google-updates-property-management-websites"
 result = "Nov and Dec 2026 core, Dec spam, Jan 2027 pre-announce, rater guidelines 9.4 fake dates, Search Console owner-pages check. Draft made visible. H07-E11. On stage."
+
+[[entry]]
+date = "2026-12-25"
+side = "internal"
+kind = "site"
+title = "Guide: Property management license by state, Utah license from 2027-01-01 added (B063)"
+ref = "https://citata.ai/guides/property-management-license-by-state"
+result = "Utah section from the Division of Real Estate (24-hour course, exam, fingerprints, affiliation, trust accounts, rule pending), state and license tables, FAQ. H07-E12. On stage."
