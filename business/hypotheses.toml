@@ -398,6 +398,16 @@ learned = "Measure in the next weekly runs: AI cites the page for Google-update 
 status = "running"
 
 [[experiment]]
+id = "H07-E12"
+hypothesis = "H07"
+start = "2026-12-25"
+actions = ["B063 (2026-12-25): refresh of /guides/property-management-license-by-state (updated 2026-11-02, no Utah). Added Utah: new section 'What changes in Utah on January 1, 2027?', Utah row in the state table, Utah column in the separate-license table, Utah exemptions (61-2f-202.5), Utah affiliation rule (61-2f-302), 1 FAQ, 1 source. Read on 2026-12-25 on commerce.utah.gov/realestate/property-management/: update 2026-11-05 (rule R162-2i filed, first possible effective date 2026-12-08) and interim FAQ 2026-08-26 (61-2f-201(1)(d), 24 hours, fingerprints, 750-unit and housing authority affiliation exceptions, trust account default and two-sided exception, bond option removed, fees not set, application opens 2027-01-01). le.utah.gov did not load (timeout), so statute text was not read directly; the page says so. Backlog said HB 377 created the license: wrong, HB 337 (2025) created it, HB 377 (2026) moved the date to 2027-01-01. R162-2i effective date not confirmed (adminrules.utah.gov gave 404)."]
+urls = ["https://citata.ai/guides/property-management-license-by-state"]
+result = 0
+learned = "Measure in the next weekly runs: GSC impressions for Utah property manager license queries in January 2027, and AI answers that cite the page for license prompts."
+status = "running"
+
+[[experiment]]
 id = "H12-E1"
 hypothesis = "H12"
 start = "2026-12-07"

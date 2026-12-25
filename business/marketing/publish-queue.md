@@ -201,3 +201,13 @@ Pages that went to stage and then to prod. Rule: `docs/growth-loop.md` "Publish 
 - B053: still needs a ChatGPT login in Ardia «Агенти» (skipped again today).
 - Local bun is 1.5.0; `bun run build` in `landing/` fails ("Refusing to overwrite input file dist/mechanism/live.js"). `mise exec -- bun run build` (bun 1.4.3, the pinned version) passes. No action needed unless the publisher clone uses the global bun.
 - Still open: publish, H13 Clutch and G2 prices, B012 Bing Webmaster key, B038 ChatGPT Business Hub claim, H10 pitches, next KR after CTT-O6.
+
+## Tick 2026-12-25 (B063 Utah property manager license)
+
+- https://stage.citata.ai/guides/property-management-license-by-state. H07 (H07-E12). Utah's new property manager license (required from 2027-01-01) added from the Utah Division of Real Estate page: who needs it, exemptions, 24-hour course, exam, fingerprints, principal broker affiliation, trust account rule, pending rule R162-2i. Now 8 states. On stage. Not merged to `main` by this run (no "publish" from Tao); the library publisher carries it with the next batch. Time-bound: best live before 2027-01-01.
+
+## Asks for Tao (tick 2026-12-25)
+
+- Publish: say "publish" so the Utah update is live before 2027-01-01 (the library publisher also merges `stage` into `main` with its next batch).
+- B053: still needs a ChatGPT login in Ardia «Агенти» (skipped today).
+- Still open: H13 Clutch and G2 prices, B012 Bing Webmaster key, B038 ChatGPT Business Hub claim, H10 pitches, next KR after CTT-O6.
