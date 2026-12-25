@@ -3,10 +3,10 @@ title: "Missouri Security Deposit Law: 2-Month Cap, 30-Day Return — Citata.ai"
 description: "Missouri caps a security deposit at 2 months' rent and gives landlords 30 days to return it or send an itemized list. Deductions and penalties, RSMo 535.300."
 headline: "Missouri Security Deposit Law for Landlords"
 dek: "The cap, the 30-day clock and the double-damages rule, read from RSMo 535.300."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-25"
+updated: "2026-12-25"
 answer: "Missouri caps a security deposit at 2 months' rent (RSMo 535.300.1). Within 30 days after the tenancy ends, the landlord must return the full deposit or mail an itemized list of damages with the balance. The landlord may deduct only unpaid rent, the cost to restore the unit beyond ordinary wear and tear, and actual damages from a short notice. A landlord who wrongfully withholds a deposit owes the tenant twice the amount withheld."
-visible: false
+visible: true
 cluster: "state-law"
 kind: "data"
 priority: 3
