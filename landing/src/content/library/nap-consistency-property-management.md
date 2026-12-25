@@ -3,10 +3,10 @@ title: "NAP Consistency Checklist for Property Managers — Citata.ai"
 description: "Make your name, address and phone match on Google, Yelp, Expertise.com, BBB and every listing AI reads. A checklist, the PO box rules and the tools to use."
 headline: "NAP Consistency Checklist for Property Managers"
 dek: "AI answers copy your listings. If 4 sites show 3 phone numbers, the AI picks one."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-25"
+updated: "2026-12-25"
 answer: "Pick one exact form of your business name, address and phone (NAP) and copy it to every site AI reads: your website, Google Business Profile, Yelp, BBB, Expertise.com, iPropertyManagement and the data aggregators. Do not use a PO box or a virtual office as your address. Search for old listings each quarter and fix or close them. SOCi found that only 68% of business contact data in ChatGPT and Perplexity matches the Google Business Profile."
-visible: false
+visible: true
 cluster: "ai-search"
 kind: "checklist"
 priority: 3
