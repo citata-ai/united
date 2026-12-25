@@ -3,10 +3,10 @@ title: "Most Common Rental Repairs and What They Cost in 2026 — Citata.ai"
 description: "The repairs that come up most in rentals, with HomeAdvisor cost ranges for plumbing, HVAC, appliances, water heaters and roofs, plus a yearly budget worksheet."
 headline: "Most Common Rental Repairs and What They Cost"
 dek: "Plumbing, heat, appliances and roofs drive most repair bills. Here are the 2026 cost ranges."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-25"
+updated: "2026-12-25"
 answer: "The repairs that come up most in rentals touch the systems state law says a landlord must keep working: plumbing, heat, hot water, appliances, electrical and the roof. HomeAdvisor's 2026 cost pages put a typical plumber visit at $182 to $501, appliance repair at $108 to $252, and HVAC repair at $130 to $2,000. Budget each unit for routine repairs plus a reserve for one large system failure, and cut the count with seasonal checks."
-visible: false
+visible: true
 cluster: "landlord-ops"
 kind: "data"
 priority: 3
