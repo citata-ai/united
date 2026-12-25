@@ -622,7 +622,7 @@ kind = "refresh"
 title = "Utah property manager license from 2027-01-01: refresh /library/property-management-license-by-state and the Utah pages (HB 377 of 2026, Utah Code 61-2f-201, 24-hour course and exam, broker and agent exemption, application opens 2027-01-01)"
 demand = "property-management-license-by-state (updated 2026-11-02) does not mention Utah. Utah Code 61-2f-201 says no paid property management without the license on or after 2027-01-01; Division of Real Estate interim FAQ 2026-08-26. Local broker posts ask what changes (search 2026-12-24)."
 score = 7
-status = "building"
+status = "staged"
 note = "Scout 2026-12-24. Read le.utah.gov (HB0377 enrolled, 61-2f-201) and commerce.utah.gov in the tick. Ship before 2027-01-01 or drop the urgency line. Rule text for the application was still pending in the FAQ: say so if still true."
 
 [[item]]
