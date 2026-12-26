@@ -3,10 +3,10 @@ title: "Nevada Security Deposit Law: Limits and Deadlines — Citata.ai"
 description: "Nevada caps a security deposit at 3 months' rent. Landlords must return it with an itemized list within 30 days, or owe up to 2 times the deposit. NRS 118A.242."
 headline: "Nevada Security Deposit Law for Landlords"
 dek: "A 3-month cap, a 30-day deadline and a penalty of up to 2 times the deposit."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-26"
+updated: "2026-12-26"
 answer: "Under NRS 118A.242, a Nevada landlord may not take a deposit or surety bond worth more than 3 months' periodic rent, last month's rent included. After the tenancy ends, the landlord has 30 days to return the rest and give an itemized written accounting. A landlord who fails owes the entire deposit, plus up to the amount of the deposit more."
-visible: false
+visible: true
 cluster: "state-law"
 kind: "data"
 priority: 3
