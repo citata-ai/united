@@ -3,10 +3,10 @@ title: "Is NARPM Membership Worth It? Dues, Designations, Value — Citata.ai"
 description: "NARPM dues are $320 a year, $270 for a new member. What membership, chapters and the RMP, MPM and CRMC designations give a residential PM company."
 headline: "Is NARPM Membership Worth It for Your Company?"
 dek: "Dues, designations and a break-even test, from NARPM's own pages, read on 2026-10-19."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-26"
+updated: "2026-12-26"
 answer: "NARPM membership costs $320 a year per person, or $270 in the first year after a $50 new-member discount (NARPM application, revised 12/2024). A company membership is $760 for the first 4 members and $125 for each extra member. It pays off when you use it: chapter meetings for referrals and peers, member rates on classes, and designations such as RMP and MPM that show owners a verified track record."
-visible: false
+visible: true
 cluster: "pm-business"
 kind: "guide"
 priority: 3

@@ -3,10 +3,10 @@ title: "How Bad Reviews Change AI Answers About Your PM Company — Citata.ai"
 description: "AI assistants read your Google and Yelp reviews and summarize them for owners. How negative tenant reviews shape AI answers, how to reply and what you can remove."
 headline: "How Bad Reviews Change AI Answers About You"
 dek: "82% of consumers read AI review summaries. Tenant complaints end up in them."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-26"
+updated: "2026-12-26"
 answer: "AI assistants read your reviews on Google, Yelp and directories, then summarize the pattern for the person who asks. A run of tenant complaints about repairs or deposits can turn into a line like \"some reviews mention slow maintenance\". You cannot remove a review only because you disagree with it. You can reply to every review with calm facts, report reviews that break the site's policy, fix the real cause and ask every owner and tenant for honest reviews."
-visible: false
+visible: true
 cluster: "ai-search"
 kind: "how-to"
 priority: 3
