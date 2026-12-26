@@ -3,10 +3,10 @@ title: "Nevada Eviction Process: Notices and Timeline — Citata.ai"
 description: "A Nevada eviction for unpaid rent starts with a 7-judicial-day pay-or-quit notice. The landlord files in justice court. A sheriff or constable removes tenants."
 headline: "Nevada Eviction Process for Landlords, Step by Step"
 dek: "Notice periods, court steps and removal times, all from the Nevada Revised Statutes."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-26"
+updated: "2026-12-26"
 answer: "For unpaid rent, a Nevada landlord serves a written notice to pay or leave within 7 judicial days (NRS 40.253). If the tenant does neither and files no affidavit, the landlord files an affidavit of complaint in justice court. The court may order removal, and the sheriff or constable removes the tenant 24 to 36 hours after posting the order."
-visible: false
+visible: true
 cluster: "state-law"
 kind: "data"
 priority: 3
