@@ -3,10 +3,10 @@ title: "New Jersey Rent Increase Rules: Notice and Caps — Citata.ai"
 description: "New Jersey has no state rent cap, but an increase must not be unconscionable. Give a notice to quit and notice of increase, at least 30 days. Local rules apply."
 headline: "New Jersey Rent Increase and Notice Rules"
 dek: "No state cap, a ban on unconscionable increases, and local rent control in some towns."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-27"
+updated: "2026-12-27"
 answer: "New Jersey has no state law that caps rent, but some municipalities have rent control ordinances. To raise the rent, you serve a written notice to quit and a notice of the rent increase. The increase must not be unconscionable (N.J.S.A. 2A:18-61.1(f)). The Department of Community Affairs says the notice must give at least 30 days, or a full month for a month-to-month tenancy, and you may not raise the rent during a lease."
-visible: false
+visible: true
 cluster: "state-law"
 kind: "data"
 priority: 3
