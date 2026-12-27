@@ -3,10 +3,10 @@ title: "North Carolina Late Fee Law: Cap, Grace Period, Lease — Citata.ai"
 description: "North Carolina caps a monthly late fee at $15 or 5% of rent, whichever is greater. The fee applies only after rent is 5 days late, and only once per payment."
 headline: "North Carolina Late Fee Law for Landlords"
 dek: "The cap is $15 or 5% of rent, and only after 5 calendar days."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-27"
+updated: "2026-12-27"
 answer: "Under G.S. 42-46, a North Carolina lease may set a late fee. The fee applies only when rent is 5 calendar days or more late. For monthly rent, the cap is $15 or 5% of the monthly rent, whichever is greater. For weekly rent, the cap is $4 or 5% of the weekly rent. The landlord may charge the fee only once for each late payment."
-visible: false
+visible: true
 cluster: "state-law"
 kind: "data"
 priority: 3
