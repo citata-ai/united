@@ -3,10 +3,10 @@ title: "Notice of Entry Template (24-Hour Notice to Enter) — Citata.ai"
 description: "A free notice of entry template, plus state rules: 24 hours in California, Florida and Oregon, 2 days in Arizona, and when a landlord may enter with no notice."
 headline: "Notice of Entry Template: 24-Hour Notice to Enter"
 dek: "A fill-in notice, the rules in 4 states, and when you may enter without notice."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-27"
+updated: "2026-12-27"
 answer: "A notice of entry tells the tenant the date, time window and purpose of your visit, in writing, before you enter. Many states use 24 hours as the minimum: California presumes 24 hours is reasonable, and Florida and Oregon require at least 24 hours. Arizona requires 2 days. In an emergency you may enter without notice. Use the template below and check your state and city rules first."
-visible: false
+visible: true
 cluster: "glossary-templates"
 kind: "template"
 priority: 3
