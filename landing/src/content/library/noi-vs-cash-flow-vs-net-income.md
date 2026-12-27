@@ -3,10 +3,10 @@ title: "NOI vs Cash Flow vs Rental Tax Income: A Worked Guide \u2014 Citata.ai"
 description: "NOI measures rental operations, cash flow includes debt payments, and tax income follows IRS rules. Use a worked example to keep the three measures separate."
 headline: "Rental NOI, Cash Flow and Tax Income"
 dek: "The same rental can show operating profit, little cash, and a tax loss."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-27"
+updated: "2026-12-27"
 answer: "NOI is rental income after operating costs, before financing and income tax. Cash flow also reflects debt payments and other cash uses. Taxable rental income follows IRS rules, including depreciation and interest deductions, so the figures can differ."
-visible: false
+visible: true
 cluster: "owner-education"
 kind: "comparison"
 priority: 3
