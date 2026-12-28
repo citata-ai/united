@@ -3,10 +3,10 @@ title: "NYC Landlord Rules 2026: Rent Stabilization and Good Cause — Citata.ai
 description: "NYC rent stabilization covers most pre-1974 buildings of 6+ units. Good Cause Eviction covers many market-rate units, with an 8.38% rent standard in 2026."
 headline: "NYC Landlord Rules: Rent Stabilization and Good Cause"
 dek: "Two systems now set rent rules in NYC, and the 2026-27 stabilized increase is 0%."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-28"
+updated: "2026-12-28"
 answer: "Two sets of rules shape a New York City rental owner's rights. Rent stabilization covers most apartments in buildings of 6 or more units built before 1974, and the Rent Guidelines Board set 0% for 1- and 2-year leases that start from October 1, 2026 to September 30, 2027. Good Cause Eviction, in effect since April 20, 2024, covers many market-rate units: you need a listed reason to end a tenancy, and a court can find a rise above 8.38% unreasonable. Small landlords with 10 units or fewer in New York State are exempt from Good Cause."
-visible: false
+visible: true
 cluster: "local-market"
 kind: "local"
 priority: 3
