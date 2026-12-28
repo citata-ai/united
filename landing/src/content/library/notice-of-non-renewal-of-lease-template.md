@@ -3,10 +3,10 @@ title: "Notice of Non-Renewal of Lease Template — Citata.ai"
 description: "A free notice of non-renewal template, with notice periods and just-cause rules in California, Florida and Oregon, plus the move-out steps to list in it."
 headline: "Notice of Non-Renewal of Lease Template"
 dek: "A fill-in letter, the notice periods in 3 states, and when the law needs a reason."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-28"
+updated: "2026-12-28"
 answer: "A notice of non-renewal tells the tenant in writing that the lease will end on a set date and will not renew. Give at least the notice your state and lease require: for example, 30 days for a month-to-month tenancy in Florida, and 30 or 60 days in California depending on how long the tenant has lived there. Some states, such as California and Oregon, also require a legal reason after the first year. List the move-out steps in the notice."
-visible: false
+visible: true
 cluster: "glossary-templates"
 kind: "template"
 priority: 3

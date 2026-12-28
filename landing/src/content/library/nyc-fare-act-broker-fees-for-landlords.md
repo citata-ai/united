@@ -3,10 +3,10 @@ title: "NYC FARE Act 2026: Who Pays the Broker Fee Now? — Citata.ai"
 description: "Since June 11, 2025, an NYC landlord's broker cannot charge the tenant a fee. Landlords must list every tenant fee. Fines run $375 to $2,000 per violation."
 headline: "NYC FARE Act: Who Pays the Broker Fee Now"
 dek: "Local Law 119 of 2024 moved the listing broker's fee from the tenant to the landlord."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-28"
+updated: "2026-12-28"
 answer: "Since June 11, 2025, the NYC FARE Act (Local Law 119 of 2024) stops a landlord's broker or listing agent from charging a fee to the tenant. If you hire the broker, you pay the broker. You must also show every tenant fee in the listing and give the tenant a signed, itemized fee list before the lease. DCWP enforces the law, with fines from $375 to $2,000 per violation."
-visible: false
+visible: true
 cluster: "local-market"
 kind: "local"
 priority: 3
