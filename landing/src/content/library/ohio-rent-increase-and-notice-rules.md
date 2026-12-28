@@ -3,10 +3,10 @@ title: "Ohio Rent Increase Rules: Notice, No Rent Control — Citata.ai"
 description: "Ohio has no rent cap and bars city rent control. No statute sets a rent increase notice; ending a month-to-month lease needs 30 days before a rent date."
 headline: "Ohio Rent Increase and Notice Rules"
 dek: "No cap, no local rent control, and the 7-day and 30-day notices that do apply."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-28"
+updated: "2026-12-28"
 answer: "Ohio has no cap on rent increases, and Ohio Rev. Code 5321.19 bars cities from rent control or rent stabilization. Chapter 5321 sets no separate notice period for a rent increase. To end or not renew a month-to-month tenancy, either side must give notice at least 30 days before the periodic rental date; a week-to-week tenancy needs 7 days (Ohio Rev. Code 5321.17). A landlord may not raise rent to retaliate against a tenant who complained about code violations (5321.02)."
-visible: false
+visible: true
 cluster: "state-law"
 kind: "data"
 priority: 3
