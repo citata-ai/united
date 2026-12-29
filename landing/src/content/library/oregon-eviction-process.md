@@ -3,10 +3,10 @@ title: "Oregon Eviction Process: Notices, Court Steps, Timeline — Citata.ai"
 description: "Oregon evictions start with a 10- or 13-day nonpayment notice, then an $88 court filing, a first appearance, a trial and a 4-day notice before the sheriff acts."
 headline: "Oregon Eviction Process: Notices, Court Steps and Timeline"
 dek: "Each step from the nonpayment notice to the sheriff, with the ORS section for each one."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-29"
+updated: "2026-12-29"
 answer: "An Oregon eviction for unpaid rent starts with a 10-day or 13-day written notice under ORS 90.394, plus a state rental assistance notice under ORS 90.395. If the tenant does not pay, the landlord files a forcible entry and detainer (FED) case in circuit court or justice court and pays an $88 filing fee. For nonpayment, the first appearance comes 15 days after the fee is paid, and a trial comes 15 to 30 days after that. After a judgment, the tenant gets a 4-day notice of restitution, and then the sheriff removes the tenant."
-visible: false
+visible: true
 cluster: "state-law"
 kind: "data"
 priority: 3
@@ -23,32 +23,32 @@ faq:
   - q: "Is a lockout legal in Oregon?"
     a: "No. Under ORS 90.375, a tenant who is locked out or has heat, water or power cut can recover 2 months' rent or twice actual damages, whichever is greater."
 sources:
-  - label: "OregonLaws: ORS 90.394 Termination of tenancy for failure to pay rent"
-    url: "https://oregon.public.law/statutes/ors_90.394"
-  - label: "OregonLaws: ORS 90.395 Notice of rental assistance before termination for nonpayment"
-    url: "https://oregon.public.law/statutes/ors_90.395"
-  - label: "OregonLaws: ORS 90.392 Termination of tenancy for cause"
-    url: "https://oregon.public.law/statutes/ors_90.392"
-  - label: "OregonLaws: ORS 90.427 Termination of tenancy without tenant cause"
-    url: "https://oregon.public.law/statutes/ors_90.427"
-  - label: "OregonLaws: ORS 90.155 Service or delivery of written notice"
-    url: "https://oregon.public.law/statutes/ors_90.155"
-  - label: "OregonLaws: ORS 90.160 Calculation of periods or notices"
-    url: "https://oregon.public.law/statutes/ors_90.160"
-  - label: "OregonLaws: ORS 105.110 Action for forcible entry or wrongful detainer"
-    url: "https://oregon.public.law/statutes/ors_105.110"
-  - label: "OregonLaws: ORS 105.130 How action conducted (filing fee)"
-    url: "https://oregon.public.law/statutes/ors_105.130"
-  - label: "OregonLaws: ORS 105.135 Service and return of summons"
-    url: "https://oregon.public.law/statutes/ors_105.135"
-  - label: "OregonLaws: ORS 105.137 Effect of failure of party to appear"
-    url: "https://oregon.public.law/statutes/ors_105.137"
-  - label: "OregonLaws: ORS 105.151 Enforcement of judgment of restitution"
-    url: "https://oregon.public.law/statutes/ors_105.151"
-  - label: "OregonLaws: ORS 105.161 Service and enforcement of writ of execution"
-    url: "https://oregon.public.law/statutes/ors_105.161"
-  - label: "OregonLaws: ORS 90.375 Effect of unlawful ouster or exclusion"
-    url: "https://oregon.public.law/statutes/ors_90.375"
+  - label: "Oregon Legislature: ORS 90.394 Termination of tenancy for failure to pay rent"
+    url: "https://www.oregonlegislature.gov/bills_laws/ors/ors090.html"
+  - label: "Oregon Legislature: ORS 90.395 Notice of rental assistance before termination for nonpayment"
+    url: "https://www.oregonlegislature.gov/bills_laws/ors/ors090.html"
+  - label: "Oregon Legislature: ORS 90.392 Termination of tenancy for cause"
+    url: "https://www.oregonlegislature.gov/bills_laws/ors/ors090.html"
+  - label: "Oregon Legislature: ORS 90.427 Termination of tenancy without tenant cause"
+    url: "https://www.oregonlegislature.gov/bills_laws/ors/ors090.html"
+  - label: "Oregon Legislature: ORS 90.155 Service or delivery of written notice"
+    url: "https://www.oregonlegislature.gov/bills_laws/ors/ors090.html"
+  - label: "Oregon Legislature: ORS 90.160 Calculation of periods or notices"
+    url: "https://www.oregonlegislature.gov/bills_laws/ors/ors090.html"
+  - label: "Oregon Legislature: ORS 105.110 Action for forcible entry or wrongful detainer"
+    url: "https://www.oregonlegislature.gov/bills_laws/ors/ors105.html"
+  - label: "Oregon Legislature: ORS 105.130 How action conducted (filing fee)"
+    url: "https://www.oregonlegislature.gov/bills_laws/ors/ors105.html"
+  - label: "Oregon Legislature: ORS 105.135 Service and return of summons"
+    url: "https://www.oregonlegislature.gov/bills_laws/ors/ors105.html"
+  - label: "Oregon Legislature: ORS 105.137 Effect of failure of party to appear"
+    url: "https://www.oregonlegislature.gov/bills_laws/ors/ors105.html"
+  - label: "Oregon Legislature: ORS 105.151 Enforcement of judgment of restitution"
+    url: "https://www.oregonlegislature.gov/bills_laws/ors/ors105.html"
+  - label: "Oregon Legislature: ORS 105.161 Service and enforcement of writ of execution"
+    url: "https://www.oregonlegislature.gov/bills_laws/ors/ors105.html"
+  - label: "Oregon Legislature: ORS 90.375 Effect of unlawful ouster or exclusion"
+    url: "https://www.oregonlegislature.gov/bills_laws/ors/ors090.html"
 ---
 
 ## Oregon eviction rules at a glance
@@ -71,7 +71,7 @@ Oregon splits eviction law between 2 chapters. ORS chapter 90 sets the notices. 
 | Notice of restitution | 4 days to move out | ORS 105.151 |
 | Writ expiry | 30 days after issue | ORS 105.161(3) |
 
-The official site, oregonlegislature.gov, did not load on 2026-10-19. We read the text on OregonLaws, which quotes the official ORS. Check the current edition before you act.
+We spot-checked the main rules against the official Oregon statutes on 2026-12-29. Check the current edition before you act.
 
 ## What notice must an Oregon landlord give before filing an eviction for unpaid rent?
 

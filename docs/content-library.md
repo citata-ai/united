@@ -35,6 +35,7 @@ Scripts do the daily work. An agent only checks the result once a night.
 
 - Speed: `tools/library/schedule.toml`. From 2026-10-20: 4 a day for 7 days, 8 a day for 21 days, 16 a day to 2026-12-13, then 4 a day (Tao, 2026-12-14: Google indexes 0 of the Nov-Dec articles). Change the file to change the speed.
 - Both jobs run in the standalone clone `/Users/admin/.citata-library-publisher` on branch `stage`. A lock (`/tmp/citata-library.lock`) keeps them apart. Since 2026-11-24, this clone has its own Git object store. Missing objects in the shared development repo cannot block its pulls.
+- Deployment wait (checked 2026-12-29): `main` declares synchronous Site CD in `site.toml` and `.husky/pre-push`. Its successful push already waits for deployment. The publisher detects this declaration in the pushed commit when Site CD is available and not skipped; otherwise it waits for GitHub Actions. In both cases it still checks each published URL for HTTP 200. Do not treat a missing Actions run as a failed Site CD deployment.
 - A replacement clone must fetch both `stage` and `main` and have a local `main` that tracks `origin/main`. The publisher checks out `main` after the stage deploy; a clone with only `stage` stops there.
 - Logs: `~/Library/Logs/citata-library/{covers,publish}.log`.
 - Install: copy `tools/library/launchd/*.plist` to `~/Library/LaunchAgents/` and `launchctl load` them. Stop: `launchctl unload` the same files.

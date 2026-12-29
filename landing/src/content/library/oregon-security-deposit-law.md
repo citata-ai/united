@@ -4,7 +4,7 @@ description: "Oregon landlords must return a deposit or send a written accountin
 headline: "Oregon Security Deposit Law for Landlords"
 dek: "No state cap, a 31-day deadline and a double penalty, plus Portland's stricter city rules."
 published: "2026-10-19"
-updated: "2026-10-19"
+updated: "2026-12-29"
 answer: "ORS 90.300 sets no dollar cap on a security deposit in Oregon. Within 31 days after the tenancy ends and the tenant gives back possession, the landlord must return the deposit or send a written accounting of each claim. The landlord may deduct only unpaid rent, other lease defaults and damage beyond ordinary wear and tear. A landlord who misses the rule or acts in bad faith can owe twice the amount withheld."
 visible: false
 cluster: "state-law"
@@ -23,12 +23,12 @@ faq:
   - q: "What happens if an Oregon landlord keeps a deposit wrongly?"
     a: "Under ORS 90.300(16), the tenant can recover twice the amount withheld without a written accounting or withheld in bad faith."
 sources:
-  - label: "OregonLaws: ORS 90.300 Security deposits; prepaid rent"
-    url: "https://oregon.public.law/statutes/ors_90.300"
-  - label: "OregonLaws: ORS 90.155 Service or delivery of written notice"
-    url: "https://oregon.public.law/statutes/ors_90.155"
-  - label: "OregonLaws: ORS 90.375 Effect of unlawful ouster or exclusion"
-    url: "https://oregon.public.law/statutes/ors_90.375"
+  - label: "Oregon Legislature: ORS 90.300 Security deposits; prepaid rent"
+    url: "https://www.oregonlegislature.gov/bills_laws/ors/ors090.html"
+  - label: "Oregon Legislature: ORS 90.155 Service or delivery of written notice"
+    url: "https://www.oregonlegislature.gov/bills_laws/ors/ors090.html"
+  - label: "Oregon Legislature: ORS 90.375 Effect of unlawful ouster or exclusion"
+    url: "https://www.oregonlegislature.gov/bills_laws/ors/ors090.html"
   - label: "City of Portland: Code 30.01.087 Security Deposits; Pre-paid Rent"
     url: "https://www.portland.gov/code/30/01/087"
 ---
@@ -50,7 +50,7 @@ ORS 90.300 holds almost every state deposit rule in Oregon. The table puts the l
 | Penalty for failure or bad faith | Twice the amount withheld | ORS 90.300(16) |
 | Interest or separate account | Not required by state law | ORS 90.300 |
 
-The official site, oregonlegislature.gov, did not load on 2026-10-19. We read the text on OregonLaws, which quotes the official ORS. Check the current edition before you act.
+We spot-checked the main rules against the official Oregon statutes on 2026-12-29. Check the current edition before you act.
 
 ## What is the maximum security deposit a landlord can charge in Oregon?
 

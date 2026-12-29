@@ -22,6 +22,14 @@ git add landing/src/content/library business/marketing/content-plan/publish-log.
 git commit -qm "library: publish $k ($(echo $slugs | tr ' ' ','))" || fail "commit"
 
 deploy_ok() { # $1 branch, $2 sha: wait for the deploy run of that commit
+  # Site CD deploys synchronously in pre-push. A successful push already waited
+  # for its checks and deploy; there is no GitHub Actions run to wait for.
+  if [ "${SITE_CD_SKIP:-0}" != 1 ] && command -v site-cd >/dev/null 2>&1 &&
+    git cat-file -e "$2:site.toml" 2>/dev/null &&
+    git show "$2:.husky/pre-push" 2>/dev/null | grep -q 'site-cd push-hook'; then
+    log "$1 deploy completed by synchronous Site CD push hook"
+    return 0
+  fi
   for _ in $(seq 1 30); do
     id=$(gh run list --branch "$1" --workflow deploy.yml --commit "$2" --json databaseId -q '.[0].databaseId' 2>/dev/null)
     [ -n "$id" ] && break; sleep 20

@@ -1,10 +1,10 @@
 ---
 title: "Pennsylvania Rent Increase and Notice Rules for Landlords — Citata.ai"
-description: "Pennsylvania has no statewide rent cap. To change terms or end a month-to-month lease, landlords give 15 days' notice under the 1951 Act, or what the lease sets."
+description: "Pennsylvania has no statewide rent cap or separate rent-increase notice in the 1951 Act. Lease terms and local rules matter; notice to quit is a separate rule."
 headline: "Pennsylvania Rent Increase and Notice Rules"
 dek: "What the Landlord and Tenant Act of 1951 says, and does not say, read on 2026-10-19."
 published: "2026-10-19"
-updated: "2026-10-19"
+updated: "2026-12-29"
 answer: "The Pennsylvania Landlord and Tenant Act of 1951 sets no cap on rent and no special notice period for a rent increase. To end a month-to-month or other lease of 1 year or less, the landlord gives 15 days' written notice to quit; for a lease over 1 year, 30 days. A lease may set a different notice, and during a fixed term the lease controls the rent. Philadelphia adds a good cause rule and 30 days' written notice for leases under 1 year."
 visible: false
 cluster: "state-law"
@@ -15,7 +15,7 @@ faq:
   - q: "Does Pennsylvania have rent control?"
     a: "The Landlord and Tenant Act of 1951 has no rent cap. A landlord sets the rent in the lease. Check your city rules too, as Philadelphia limits some rent increases in response to code citations."
   - q: "How much notice does a Pennsylvania landlord need to raise the rent?"
-    a: "The Act has no rent-increase notice section. On a month-to-month lease, the common way is to end the old terms with a 15-day notice to quit under Section 501(b) and offer new terms. Many leases set a longer notice, and the lease controls."
+    a: "The Act has no rent-increase notice section. Section 501(b) sets a notice to quit for termination, not a separate rent-increase notice. Check the lease and local rules before changing rent."
   - q: "How much notice ends a month-to-month lease in Pennsylvania?"
     a: "15 days from the date of service, because a month-to-month lease is a lease of 1 year or less (Section 501(b)). A lease may set a shorter notice or waive it (Section 501(e))."
   - q: "Can a Pennsylvania landlord raise the rent during a fixed-term lease?"
@@ -25,8 +25,8 @@ faq:
   - q: "What extra rules apply in Philadelphia?"
     a: "For leases under 1 year, a landlord needs good cause to end or not renew, with at least 30 days' written notice. A tenant's refusal of a reasonable rent increase can be good cause, after notice and a chance to respond (Philadelphia Fair Housing Commission)."
 sources:
-  - label: "Pennsylvania General Assembly: Landlord and Tenant Act of 1951, Act of Apr. 6, 1951, P.L. 69, No. 20 (official PDF, archived copy of 2026-08-25)"
-    url: "http://web.archive.org/web/20260825204753/https://www.legis.state.pa.us/WU01/LI/LI/US/PDF/1951/0/0020..PDF"
+  - label: "Pennsylvania General Assembly: Landlord and Tenant Act of 1951, Act of Apr. 6, 1951, P.L. 69, No. 20 (official PDF, checked 2026-12-29)"
+    url: "https://www.legis.state.pa.us/WU01/LI/LI/US/PDF/1951/0/0020..PDF"
   - label: "City of Philadelphia, Fair Housing Commission: Unfair rental practices"
     url: "https://www.phila.gov/departments/fair-housing-commission/tenant-protections/unfair-rental-practices/"
   - label: "Pennsylvania Code: 246 Pa. Code Chapter 500, Actions for the Recovery of Possession of Real Property"
@@ -35,7 +35,7 @@ sources:
     url: "https://www.ecfr.gov/current/title-24/subtitle-B/chapter-IX/part-982/subpart-K/section-982.507"
 ---
 
-A Pittsburgh owner wants to raise a month-to-month rent from $1,200 to $1,300. How much notice is the law's minimum? The Pennsylvania Landlord and Tenant Act of 1951 has no section on rent increases. It only sets how long a notice to quit must be. So the real rule is in your lease, and the fallback is 15 days. I read the Act's official text on 2026-10-19. This page shows what it says and where city rules add more.
+A Pittsburgh owner wants to raise a month-to-month rent from $1,200 to $1,300. How much notice is the law's minimum? The Pennsylvania Landlord and Tenant Act of 1951 has no section on rent increases. It only sets how long a notice to quit must be. Check the lease and local rules for a rent change. The 15-day notice to quit is a termination rule, not a separate rent-increase notice. I read the Act's official text on 2026-10-19. This page shows what it says and where city rules add more.
 
 This is general information, not legal advice. Check the current law or ask a local attorney.
 
