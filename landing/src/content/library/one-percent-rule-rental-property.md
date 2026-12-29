@@ -3,10 +3,10 @@ title: "The 1% Rental Rule: Formula, Limits and Better Checks \u2014 Citata.ai"
 description: "The 1% rule compares monthly rent with a property price. It can screen listings, but it cannot show profit after repairs, vacancies, loan payments, and taxes."
 headline: "Does the One Percent Rental Rule Help?"
 dek: "Use gross rent as an early screen, then test real expenses and debt."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-29"
+updated: "2026-12-29"
 answer: "The 1% rule asks whether monthly gross rent reaches 1% of a property's price or stated cost basis. Rocket Mortgage describes it as an initial rule of thumb. It does not measure net income, cash flow, property condition, or whether the investment suits you."
-visible: false
+visible: true
 cluster: "owner-education"
 kind: "guide"
 priority: 3

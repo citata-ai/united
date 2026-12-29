@@ -3,10 +3,10 @@ title: "Oregon Eviction Process: Notices, Court Steps, Timeline — Citata.ai"
 description: "Oregon evictions start with a 10- or 13-day nonpayment notice, then an $88 court filing, a first appearance, a trial and a 4-day notice before the sheriff acts."
 headline: "Oregon Eviction Process: Notices, Court Steps and Timeline"
 dek: "Each step from the nonpayment notice to the sheriff, with the ORS section for each one."
-published: "2026-10-19"
+published: "2026-12-29"
 updated: "2026-12-29"
 answer: "An Oregon eviction for unpaid rent starts with a 10-day or 13-day written notice under ORS 90.394, plus a state rental assistance notice under ORS 90.395. If the tenant does not pay, the landlord files a forcible entry and detainer (FED) case in circuit court or justice court and pays an $88 filing fee. For nonpayment, the first appearance comes 15 days after the fee is paid, and a trial comes 15 to 30 days after that. After a judgment, the tenant gets a 4-day notice of restitution, and then the sheriff removes the tenant."
-visible: false
+visible: true
 cluster: "state-law"
 kind: "data"
 priority: 3
