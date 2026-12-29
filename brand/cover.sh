@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/usr/bin/env bash
 # Turn a generated style-N cover (brand/IMAGES.md, section 7) into site images:
 # upscale x4 (Real-ESRGAN), write WebP 640–2560 to landing/public/img, an OG JPG 1200x630 to
 # landing/public/og, and the 2560 master to brand/art/current. No recolor.

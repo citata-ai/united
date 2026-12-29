@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/usr/bin/env bash
 # Publish the next library drafts on the schedule in schedule.toml (docs/content-library.md).
 # launchd runs it at 06:00, 14:00 and 22:00. Flow: make N drafts visible on stage -> test + build ->
 # push stage -> wait for the stage deploy -> check 200 -> merge stage into main -> wait -> check 200.
