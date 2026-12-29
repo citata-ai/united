@@ -24,6 +24,9 @@ faq:
     a: "Rentvine has a trust accounting page with three-way reconciliation of bank statement, trust ledger and property ledgers. Ask every vendor to show the same reconciliation on your own sample data."
   - q: "When do you outgrow an entry-level tool?"
     a: "When manual work breaks your controls or slows owner statements. Door count alone is not the trigger."
+changes:
+  - date: "2026-10-20"
+    note: "Rewrote the draft from 5 vendor price pages read 2026-10-20, then published it."
 sources:
   - label: "Yardi Breeze: Pricing (read 2026-10-20)"
     url: "https://www.yardibreeze.com/pricing/"

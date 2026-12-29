@@ -22,6 +22,9 @@ faq:
     a: "A feature page cannot show the best result for your books. Rentvine describes native three-way reconciliation. Test every finalist with your accountant."
   - q: "Do all owner portals include a mobile app?"
     a: "A portal and an owner app are different products. Check the owner screens and the supported devices in the demo."
+changes:
+  - date: "2026-11-10"
+    note: "Read the 4 vendor price pages again and added prices at 50, 100 and 200 doors. Buildium and DoorLoop changed their prices."
 sources:
   - label: "Rentvine: Pricing (read 2026-11-10)"
     url: "https://www.rentvine.com/pricing"

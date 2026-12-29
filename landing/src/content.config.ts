@@ -17,6 +17,9 @@ const library = defineCollection({
     answer: z.string(),
     faq: z.array(z.object({ q: z.string(), a: z.string() })).optional(),
     sources: z.array(z.object({ label: z.string(), url: z.string() })).optional(),
+    /** Change notes. A live page whose `updated` differs from `published` needs one entry
+     *  dated `updated` (date rule, docs/geo-loop.md; checked by library-dates.test.ts). */
+    changes: z.array(z.object({ date: z.string(), note: z.string() })).optional(),
     /** false = draft (not built). Flip with `mise run publish:library`. */
     visible: z.boolean().default(false),
     /** Topic cluster id from business/marketing/content-plan.toml. */

@@ -408,6 +408,16 @@ learned = "Measure in the next weekly runs: GSC impressions for Utah property ma
 status = "running"
 
 [[experiment]]
+id = "H07-E13"
+hypothesis = "H07"
+start = "2026-12-29"
+actions = ["B061 (2026-12-29): date honesty audit of the library. tools/library/date_audit.py reads git history: 13 commits moved `updated` on a page outside its first publish; all 13 carried a real change (3 to 94 other changed lines), 0 trivial re-dates. 449 pages live; 8 live pages show `updated` later than `published`, and 7 of them (1 had a body section) had no visible change note. Added a `changes` field (date, note) to the library schema and Guide layout ('What changed' section and table of contents entry), notes for the 8 pages, and landing/library-dates.test.ts: a live page whose `updated` differs from `published` must have a change note dated `updated`, and no date may be in the future. CSV: business/marketing/ai-visibility/library-date-audit-2026-12-29.csv. Rule in docs/geo-loop.md 'Date rule'."]
+urls = ["https://citata.ai/guides/property-management-license-by-state", "https://citata.ai/guides/landlord-laws-2027", "https://citata.ai/guides/rentvine-vs-appfolio-vs-buildium-vs-doorloop"]
+result = 0
+learned = "The 14-day refresh habit has not faked dates so far: every re-date had a real change. The risk was the missing note, not the date. The test now blocks a bulk re-date without notes. No metric moves from this change; it guards H07 against rater guidelines 9.4."
+status = "running"
+
+[[experiment]]
 id = "H12-E1"
 hypothesis = "H12"
 start = "2026-12-07"
