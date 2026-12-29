@@ -1,13 +1,20 @@
 # Shared setup for tools/library/*.sh. Runs from launchd: no login shell, so set PATH here.
-export PATH="/Users/admin/.local/share/mise/shims:/Users/admin/.local/share/mise/installs/bun/latest/bin:/opt/homebrew/bin:/Users/admin/.local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+if [ "$(uname -s)" = Darwin ]; then
+  export PATH="/Users/admin/.local/share/mise/shims:/Users/admin/.local/share/mise/installs/bun/latest/bin:/opt/homebrew/bin:/Users/admin/.local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+fi
 REPO=${CITATA_PUBLISHER:-/Users/admin/.citata-library-publisher}
-LOGDIR="$HOME/Library/Logs/citata-library"
+LOGDIR=${CITATA_LIBRARY_STATE:-"$HOME/Library/Logs/citata-library"}
 mkdir -p "$LOGDIR"
 cd "$REPO" || exit 1
 log() { echo "$(date '+%F %T') [$JOB] $*"; }
 # One job at a time in the publisher worktree (macOS has no flock).
 LOCK=/tmp/citata-library.lock
 lock() {
+  if [ -n "${CITATA_LIBRARY_STATE:-}" ]; then
+    exec 9>"$CITATA_LIBRARY_STATE/library.lock"
+    flock --wait 3600 9 || { log "lock busy for 60 min"; exit 1; }
+    return
+  fi
   for _ in $(seq 1 120); do mkdir "$LOCK" 2>/dev/null && { trap 'rmdir "$LOCK"' EXIT; return 0; }; sleep 30; done
   log "lock busy for 60 min, give up"; exit 1
 }

@@ -81,9 +81,11 @@ def main():
         entry = f'  "{slug}": {{\n    img: "{img}",\n    alt: "{esc(alt)}",\n  }},\n'
         i = covers.index("\n};", covers.index("guideCovers"))
         open(COVERS, "w").write(covers[: i + 1] + entry + covers[i + 1 :])
+        model = os.environ.get("CITATA_COVER_IMAGE_MODEL")
+        model = f"{model} via CLIProxyAPI; Lanczos" if model else "gemini-3-pro-image via omp; Real-ESRGAN x4"
         with open(PROMPTS, "a") as f:
             f.write(f'\n[[image]]\nfile = "img/{img}-*.webp"\nprompt = "{esc(prompt)}"\n'
-                    f'model = "gemini-3-pro-image via omp (tools/library/covers.sh); Real-ESRGAN x4"\n'
+                    f'model = "{esc(model)}"\n'
                     f'date = "{datetime.date.today()}"\n')
     elif cmd == "stats":
         q = drafts()
