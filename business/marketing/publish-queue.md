@@ -211,3 +211,13 @@ Pages that went to stage and then to prod. Rule: `docs/growth-loop.md` "Publish 
 - Publish: say "publish" so the Utah update is live before 2027-01-01 (the library publisher also merges `stage` into `main` with its next batch).
 - B053: still needs a ChatGPT login in Ardia «Агенти» (skipped today).
 - Still open: H13 Clutch and G2 prices, B012 Bing Webmaster key, B038 ChatGPT Business Hub claim, H10 pitches, next KR after CTT-O6.
+
+## Tick 2026-12-29 (B061 date honesty audit)
+
+- https://stage.citata.ai/guides/property-management-license-by-state (and 7 more library pages). H07 (H07-E13). Audit of every `updated` move in git: 13, all real. 8 live pages with a moved date now show a "What changed" note; a new test blocks a moved date without a note. On stage. Not merged to `main` by this run (no "publish" from Tao); the library publisher carries it with its next batch.
+
+## Asks for Tao (tick 2026-12-29)
+
+- B053: still needs a ChatGPT login in Ardia «Агенти» (skipped today).
+- B012: still needs a Bing Webmaster API key or login (skipped today).
+- Still open: H13 Clutch and G2 prices, B038 ChatGPT Business Hub claim, H10 pitches, next KR after CTT-O6.

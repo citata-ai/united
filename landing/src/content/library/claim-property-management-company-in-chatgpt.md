@@ -24,6 +24,9 @@ faq:
     a: "Yes. The admin who claimed the business can add teammates and give an agency access in Business Hub. Each person uses their own ChatGPT account, and you should not forward a personal claim invitation."
   - q: "Do I have to claim each office separately?"
     a: "Yes. OpenAI says claiming the main brand does not claim its locations, and central management across brands and locations is not available yet."
+changes:
+  - date: "2026-12-08"
+    note: "Read OpenAI's help page again: new local listings are generally unavailable, eligible online businesses can add a profile, and insights cover 7 or 28 days."
 sources:
   - label: "OpenAI: Introducing Businesses in ChatGPT (2026-11-10)"
     url: "https://openai.com/index/introducing-businesses-chatgpt/"

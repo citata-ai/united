@@ -602,8 +602,8 @@ kind = "audit"
 title = "Date honesty audit of the library: every page whose `updated` date moved must have a real change and a change note; reset dates where the change was trivial"
 demand = "Google rater guidelines 2026-12-10, section 9.4: fake dates that make old content look new get Low or Lowest. Our H07 bet is a 14-day refresh rule, and the library publisher has written 1,095 pages, so a bulk re-date would put the whole bet at risk."
 score = 7
-status = "idea"
-note = "Scout 2026-12-24. Use git log per file: compare the diff size on the commit that moved `updated`. Data only plus a rule in docs/geo-loop.md; no page text change unless a date is wrong."
+status = "staged"
+note = "Scout 2026-12-24. Use git log per file: compare the diff size on the commit that moved `updated`. Data only plus a rule in docs/geo-loop.md; no page text change unless a date is wrong. Tick 2026-12-29: done. 13 re-dates, all real; 7 live pages lacked a change note. Added `changes` field, notes, landing/library-dates.test.ts and tools/library/date_audit.py (H07-E13)."
 
 [[item]]
 id = "B062"

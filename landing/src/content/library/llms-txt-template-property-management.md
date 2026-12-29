@@ -28,6 +28,9 @@ faq:
     a: "No. Mintlify and Anthropic made llms-full.txt for large documentation sets, where one file holds all the docs. A property manager with 20 to 90 pages gets nothing extra from it."
   - q: "Where do I put the llms.txt file?"
     a: "Put it at the site root, for example https://www.example.com/llms.txt (llmstxt.org). On WordPress, Wix or Astro, upload it as a static file and open the URL in a browser to check it."
+changes:
+  - date: "2026-12-10"
+    note: "Added ClearLead's llms.txt check of 70 markets and our 30-day /llms.txt fetch count."
 sources:
   - label: "Citata.ai: AI-readiness of 144 property manager sites that AI cites (2026-10-24)"
     url: "https://citata.ai/research/ai-readiness-property-managers-2026"

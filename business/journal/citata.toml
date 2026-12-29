@@ -631,3 +631,11 @@ kind = "site"
 title = "Guide: Property management license by state, Utah license from 2027-01-01 added (B063)"
 ref = "https://citata.ai/guides/property-management-license-by-state"
 result = "Utah section from the Division of Real Estate (24-hour course, exam, fingerprints, affiliation, trust accounts, rule pending), state and license tables, FAQ. H07-E12. On stage."
+
+[[entry]]
+date = "2026-12-29"
+side = "internal"
+kind = "site"
+title = "Library date honesty audit and visible change notes (B061)"
+ref = "https://citata.ai/guides/property-management-license-by-state"
+result = "13 re-dates in git, all real. 8 live pages got a 'What changed' note (new changes field). Test blocks a moved date without a note. H07-E13. On stage."

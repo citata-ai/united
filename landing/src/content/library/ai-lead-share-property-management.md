@@ -22,6 +22,9 @@ faq:
     a: "Some AI apps do not pass a referrer, so GA4 files the visit as direct. On its own site, Goodjuju found that GA4 credited 7 AI leads but form records showed at least 13."
   - q: "How many AI leads should a 100-door company expect?"
     a: "No study gives a number by door count. If your site gets 20 owner leads a month and you match the fall 2026 average share of 3.4%, AI gives about 0 to 1 lead a month."
+changes:
+  - date: "2026-12-19"
+    note: "Added Goodjuju's December 2026 claim that about 11% of owner leads come from AI, and why it does not compare with the 3.4% figure."
 sources:
   - label: "Goodjuju Marketing: Property management owner lead source studies 2026 (read 2026-10-19)"
     url: "https://gogoodjuju.com/property-management-lead-source-report-2026/"

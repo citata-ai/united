@@ -90,10 +90,20 @@ Each weekly run also appends one `measure` entry to `business/journal/citata.tom
 | 2026-12-23 | Research /research/homepage-text-property-manager-websites-2026 (B045, H03-E3): home page words and JSON-LD on 168 cited manager sites; median words named 1,593 vs not named 1,522 (1.05x, not ClearLead's 3x); JSON-LD 91% vs 74%; CSV + tool `tools/ai-visibility/homepage_text.py`; Google rank part open; on stage | research |
 | 2026-12-24 | Guide /guides/google-updates-property-management-websites (B060, H07-E11): draft refreshed and made visible; November and December 2026 core, December 2026 spam, January 2027 pre-announce (freshness), rater guidelines 2026-12-10 section 9.4 fake dates; Search Console owner pages vs rest check; change notes; on stage | refresh |
 | 2026-12-25 | Guide /guides/property-management-license-by-state (B063, H07-E12): Utah property manager license from 2027-01-01 added (Utah DRE update 2026-11-05 and FAQ 2026-08-26: 24-hour course, exam, fingerprints, principal broker affiliation, trust account rule, rule R162-2i pending); 8 states; on stage | refresh |
+| 2026-12-29 | Date honesty audit of the library (B061, H07-E13): 13 re-dates in git history, all real (3 to 94 changed lines), 0 trivial; 8 live pages with `updated` after `published` now show a "What changed" note (new `changes` field); `landing/library-dates.test.ts` blocks a moved date without a note; audit `tools/library/date_audit.py`; on stage | audit |
 
 Technical score after the deploy: 58 → 72/100. Open items from the audit: page dates and author in markup, About page, WebSite schema, Wikidata / LinkedIn / Crunchbase in `sameAs`.
 
 Score after the second deploy (2026-10-18): 96/100. Added: About page, WebSite / Article / Person schema, dates and author, Markdown copy of each page (`Accept: text/markdown`), `llms-full.txt`, `/.well-known/ai.txt`, `/ai/*.json`, RSS. The last 4 points need 3 knowledge-graph profiles in `sameAs` (LinkedIn, Crunchbase, Wikidata). The LINK BUILD thread owns them.
+
+## Date rule (2026-12-29)
+
+Google rater guidelines (2026-12-10, section 9.4) rate fake dates that make old content look new as Low or Lowest. So:
+
+- Move `updated` only for a real change: a new fact, number, source, section or FAQ. A typo, a link fix or a source label is not a reason.
+- Each move of `updated` on a live library page gets a `changes` entry with the same date and one sentence on what changed. The page shows it under "What changed".
+- The first publish sets `published` and `updated` to the same day. No note is needed.
+- `landing/library-dates.test.ts` enforces the note. `python3 tools/library/date_audit.py` checks git history for trivial re-dates (fewer than 3 other changed lines).
 
 ## Search consoles (2026-10-18)
 
