@@ -3,10 +3,10 @@ title: "Owner Distributions: Payout Day, Method and Reserves — Citata.ai"
 description: "Pay owners after rent clears and the trust account is reconciled, on a fixed day in the agreement. Compare payout days, ACH vs check, and reserve rules."
 headline: "When and How to Pay Owner Distributions"
 dek: "Pay after funds clear, not when rent posts. A payout calendar, a reserve example and state rules."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-29"
+updated: "2026-12-29"
 answer: "Pay owner distributions on a fixed day written in the management agreement, after rent has cleared and you have reconciled the trust account. A payout a few banking days after the rent grace period ends lets returns for insufficient funds arrive before you send money out. Pay by ACH, hold the reserve the agreement sets, and never pay an owner from another owner's funds."
-visible: false
+visible: true
 cluster: "pm-business"
 kind: "guide"
 priority: 3
