@@ -24,6 +24,9 @@ faq:
     a: "Texas Occupations Code 1101.002 defines a broker to include a person who, for pay, controls the acceptance or deposit of rent from a resident of a single-family residential unit. Leasing real estate for another person is also broker activity."
   - q: "Is there a state with no license rule for residential property management?"
     a: "Some 50-state lists name states with no rule, but the lists conflict. We did not confirm any such state in the statute text, so we do not name one. Ask your state real estate commission."
+changes:
+  - date: "2026-12-25"
+    note: "Added Utah's property manager license, in force from 2027-01-01. The guide now covers 8 states."
 sources:
   - label: "Arizona Revised Statutes 32-2101: Definitions (real estate broker)"
     url: "https://www.azleg.gov/ars/32/02101.htm"

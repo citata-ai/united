@@ -24,6 +24,9 @@ faq:
     a: "Yes, as a start. In our test of 50 US cities, ChatGPT, Gemini and Claude named 8.8 companies per answer, and Expertise.com was a source in 93 of 150 answers (our data, 2026-10-19). When we asked again 14 days later, only 58% of the names came back. Ask more than once, and always check the license and reviews yourself."
   - q: "What is a normal property management fee in 2026?"
     a: "iPropertyManagement's survey of 80 metro areas, updated 2026-09-23, puts the average monthly fee at 8.49% of rent, with a range of 3.75% to 14.0%. Flat-fee managers average $101.04 per unit per month. A quote far outside these ranges needs a clear reason."
+changes:
+  - date: "2026-11-11"
+    note: "Added data from our 50-city AI index, 2026 fee benchmarks and a blank scorecard."
 sources:
   - label: "Florida Statutes: section 475.01, Definitions (real estate brokers)"
     url: "https://www.flsenate.gov/Laws/Statutes/2025/475.01"

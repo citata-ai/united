@@ -28,6 +28,9 @@ faq:
     a: "From 2027-07-01, a landlord with more than 4 rental units must give written notice of a renewal rent increase at least 90 days before the lease ends. Today the rule is 60 days. The notice must give the tenant at least 30 days to answer."
   - q: "Did Virginia change its security deposit cap for 2027?"
     a: "No. HB 678 (Chapter 1066) changes the rent increase notice, not the deposit. The cap stays at 2 months of rent under Va. Code § 55.1-1226. A bill to cut it to 1 month, SB 349, was continued to the 2027 session."
+changes:
+  - date: "2026-11-27"
+    note: "Added California SB 1296 and SB 1365 and the HUD NSPIRE rules."
 sources:
   - label: "California Legislature: SB 1296, Chapter 1025, Statutes of 2026, chaptered text (read 2026-11-27)"
     url: "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1296"
