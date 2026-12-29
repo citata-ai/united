@@ -3,10 +3,10 @@ title: "Oregon Security Deposit Law: 31-Day Return, Deductions — Citata.ai"
 description: "Oregon landlords must return a deposit or send a written accounting within 31 days. No state cap. A wrongful hold costs twice the amount. Portland adds limits."
 headline: "Oregon Security Deposit Law for Landlords"
 dek: "No state cap, a 31-day deadline and a double penalty, plus Portland's stricter city rules."
-published: "2026-10-19"
+published: "2026-12-29"
 updated: "2026-12-29"
 answer: "ORS 90.300 sets no dollar cap on a security deposit in Oregon. Within 31 days after the tenancy ends and the tenant gives back possession, the landlord must return the deposit or send a written accounting of each claim. The landlord may deduct only unpaid rent, other lease defaults and damage beyond ordinary wear and tear. A landlord who misses the rule or acts in bad faith can owe twice the amount withheld."
-visible: false
+visible: true
 cluster: "state-law"
 kind: "data"
 priority: 3
