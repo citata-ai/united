@@ -936,6 +936,22 @@ export const guideCovers: Record<string, { img: string; alt: string }> = {
     img: "guide-perplexity-property-management-v1",
     alt: "A pop engraving under a lilac sky: an orange-toga property manager sets an hourglass beside matching models of a red-tiled rental courtyard as a Roman scholar points a visitor toward the models.",
   },
+  "pest-control-landlord-or-tenant": {
+    img: "guide-pest-control-landlord-or-tenant-v1",
+    alt: "A pop engraving under a coral sky: A Roman landlord in an orange toga aims a modern sprayer at roaches by a cracked threshold as his tenant points them out, with coins resting between them.",
+  },
+  "phoenix-rental-registration-and-rental-tax": {
+    img: "guide-phoenix-rental-registration-and-rental-tax-v1",
+    alt: "A pop engraving under a yellow sky: A landlord in an orange toga holds a tablet at the assessor’s desk while a tax collector waves a tenant past a terracotta-tiled doorway.",
+  },
+  "portland-oregon-landlord-rules-relocation-fair": {
+    img: "guide-portland-oregon-landlord-rules-relocation-fair-v1",
+    alt: "A pop engraving under a cyan sky: an orange-toga landlord holds a calculator and hands a purse to a departing tenant as renters queue beside a shallow deposit bowl at a red-tiled Roman entryway.",
+  },
+  "prescreening-questions-before-a-showing": {
+    img: "guide-prescreening-questions-before-a-showing-v1",
+    alt: "A pop engraving under a lilac sky: a landlord in an orange toga holds a clipboard as he speaks with the first of several prospective renters beside a blue mosaic threshold.",
+  },
 };
 
 export const coverSrcset = (img: string) =>
