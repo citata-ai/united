@@ -952,6 +952,22 @@ export const guideCovers: Record<string, { img: string; alt: string }> = {
     img: "guide-prescreening-questions-before-a-showing-v1",
     alt: "A pop engraving under a lilac sky: a landlord in an orange toga holds a clipboard as he speaks with the first of several prospective renters beside a blue mosaic threshold.",
   },
+  "property-management-business-plan": {
+    img: "guide-property-management-business-plan-v1",
+    alt: "A pop engraving under a coral sky: a Roman property manager in an orange toga sets aside a share of rent from each blue apartment door, with a red stapler beside his coin bowl.",
+  },
+  "property-management-crm-for-owner-leads": {
+    img: "guide-property-management-crm-for-owner-leads-v1",
+    alt: "A pop engraving under a yellow sky: A property manager in an orange toga greets villa owners along a Roman arcade while renters queue separately, with a dark-screen smartphone beside him and a terracotta roof overhead.",
+  },
+  "property-management-fees-houston": {
+    img: "guide-property-management-fees-houston-v1",
+    alt: "A pop engraving under a cyan sky: a property manager in an orange toga points to a fixed stack of coins and a share set aside from the rent pile, with a face-down calculator beside them and a terracotta-roofed villa behind him.",
+  },
+  "property-management-fees-miami": {
+    img: "guide-property-management-fees-miami-v1",
+    alt: "A pop engraving under a lilac sky: an orange-toga property manager holds a pocket calculator beside rows of rent and fee coins at a Roman villa with a dolphin mosaic.",
+  },
 };
 
 export const coverSrcset = (img: string) =>
