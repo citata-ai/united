@@ -936,6 +936,38 @@ export const guideCovers: Record<string, { img: string; alt: string }> = {
     img: "guide-perplexity-property-management-v1",
     alt: "A pop engraving under a lilac sky: an orange-toga property manager sets an hourglass beside matching models of a red-tiled rental courtyard as a Roman scholar points a visitor toward the models.",
   },
+  "pest-control-landlord-or-tenant": {
+    img: "guide-pest-control-landlord-or-tenant-v1",
+    alt: "A pop engraving under a coral sky: A Roman landlord in an orange toga aims a modern sprayer at roaches by a cracked threshold as his tenant points them out, with coins resting between them.",
+  },
+  "phoenix-rental-registration-and-rental-tax": {
+    img: "guide-phoenix-rental-registration-and-rental-tax-v1",
+    alt: "A pop engraving under a yellow sky: A landlord in an orange toga holds a tablet at the assessor’s desk while a tax collector waves a tenant past a terracotta-tiled doorway.",
+  },
+  "portland-oregon-landlord-rules-relocation-fair": {
+    img: "guide-portland-oregon-landlord-rules-relocation-fair-v1",
+    alt: "A pop engraving under a cyan sky: an orange-toga landlord holds a calculator and hands a purse to a departing tenant as renters queue beside a shallow deposit bowl at a red-tiled Roman entryway.",
+  },
+  "prescreening-questions-before-a-showing": {
+    img: "guide-prescreening-questions-before-a-showing-v1",
+    alt: "A pop engraving under a lilac sky: a landlord in an orange toga holds a clipboard as he speaks with the first of several prospective renters beside a blue mosaic threshold.",
+  },
+  "property-management-business-plan": {
+    img: "guide-property-management-business-plan-v1",
+    alt: "A pop engraving under a coral sky: a Roman property manager in an orange toga sets aside a share of rent from each blue apartment door, with a red stapler beside his coin bowl.",
+  },
+  "property-management-crm-for-owner-leads": {
+    img: "guide-property-management-crm-for-owner-leads-v1",
+    alt: "A pop engraving under a yellow sky: A property manager in an orange toga greets villa owners along a Roman arcade while renters queue separately, with a dark-screen smartphone beside him and a terracotta roof overhead.",
+  },
+  "property-management-fees-houston": {
+    img: "guide-property-management-fees-houston-v1",
+    alt: "A pop engraving under a cyan sky: a property manager in an orange toga points to a fixed stack of coins and a share set aside from the rent pile, with a face-down calculator beside them and a terracotta-roofed villa behind him.",
+  },
+  "property-management-fees-miami": {
+    img: "guide-property-management-fees-miami-v1",
+    alt: "A pop engraving under a lilac sky: an orange-toga property manager holds a pocket calculator beside rows of rent and fee coins at a Roman villa with a dolphin mosaic.",
+  },
 };
 
 export const coverSrcset = (img: string) =>

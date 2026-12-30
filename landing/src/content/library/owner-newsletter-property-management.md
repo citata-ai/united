@@ -3,10 +3,10 @@ title: "Owner Newsletter Template for Property Management Companies — Citata.a
 description: "A free monthly owner newsletter template for property managers: the 5 sections owners read, where to get local rent numbers, referral asks and ideal length."
 headline: "Owner Newsletter Template for Property Managers"
 dek: "Five short sections, one local number with a source, and one clear ask."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-30"
+updated: "2026-12-30"
 answer: "A monthly owner newsletter should hold 5 short sections: one local market number with its source, one law or rule update, one maintenance or cost tip, one company update, and one ask, such as a referral. Get local rent numbers from your own leases plus public data like HUD Fair Market Rents or the Zillow Observed Rent Index. Keep it to 300 to 500 words, so an owner can read it in 2 minutes. Follow CAN-SPAM: a postal address and a working opt-out in every issue."
-visible: false
+visible: true
 cluster: "pm-marketing"
 kind: "template"
 priority: 3
