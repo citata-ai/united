@@ -3,10 +3,10 @@ title: "Owner Repair Approval Limit: What Not-to-Exceed to Set — Citata.ai"
 description: "What repair approval limit a management agreement should set, when to call the owner first, how emergencies work, and how slow approvals hurt tenants."
 headline: "How to Set the Owner Repair Approval Limit"
 dek: "Real limits from agreements and 2 state board cases where managers broke them."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-30"
+updated: "2026-12-30"
 answer: "Most published limits sit in the low hundreds of dollars: one Oregon agreement used $400, and Green Residential uses $500 for new contracts. Set one written limit per repair, require owner approval above it, and write a clear emergency rule that lets you act first and report fast. Then measure how long owner approvals take, because a slow yes delays the tenant's repair and can break repair deadlines in state law."
-visible: false
+visible: true
 cluster: "pm-business"
 kind: "guide"
 priority: 3
