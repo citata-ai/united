@@ -904,6 +904,38 @@ export const guideCovers: Record<string, { img: string; alt: string }> = {
     img: "guide-how-many-reviews-property-management-needs-v1",
     alt: "A pop engraving under a yellow sky: a Roman property manager in an orange toga holds a modern house key beside small tiled rental houses, comparing laurel-stamped token piles with three neighboring managers as a tenant adds a fresh mint-green token.",
   },
+  "owner-landing-page-template": {
+    img: "guide-owner-landing-page-template-v1",
+    alt: "A pop engraving under a coral sky: a property manager in an orange toga shows an owner comparable homes on a tablet beside a Roman rental house with blue shutters.",
+  },
+  "owner-lead-form-best-practices": {
+    img: "guide-owner-lead-form-best-practices-v1",
+    alt: "A pop engraving under a yellow sky: A Roman property manager in an orange toga gestures from a villa’s blue front door to five shallow bowls as the owner places a pebble in the first, with a face-down phone beside the last.",
+  },
+  "owner-newsletter-property-management": {
+    img: "guide-owner-newsletter-property-management-v1",
+    alt: "A pop engraving under a cyan sky: a property manager in an orange toga hands a landlord a folded newsletter beside five carved pictures, a terracotta drainpipe, and a face-down smartphone.",
+  },
+  "owner-repair-approval-limit": {
+    img: "guide-owner-repair-approval-limit-v1",
+    alt: "A pop engraving under a lilac sky: A Roman property manager in an orange toga gestures toward a stack of coins as a messenger runs to notify the owner and a tradesman with a cordless drill rushes to a burst courtyard pipe.",
+  },
+  "pay-per-lead-vs-owned-leads": {
+    img: "guide-pay-per-lead-vs-owned-leads-v1",
+    alt: "A pop engraving under a coral sky: an orange-toga property manager pays a broker for one introduction as neighbors usher more owners through an arched villa doorway, with a face-down smartphone on a marble bench.",
+  },
+  "payroll-percent-of-revenue": {
+    img: "guide-payroll-percent-of-revenue-v1",
+    alt: "A pop engraving under a yellow sky: A Roman property manager in an orange toga weighs a smaller bowl of payroll coins against a larger bowl of rental income beside an arched doorway.",
+  },
+  "pennsylvania-rent-increase-and-notice-rules": {
+    img: "guide-pennsylvania-rent-increase-and-notice-rules-v1",
+    alt: "A pop engraving under a cyan sky: A Roman landlord in an orange toga weighs rent coins as tenants with a lease scroll and sealed notices gather by an arched apartment doorway.",
+  },
+  "perplexity-property-management": {
+    img: "guide-perplexity-property-management-v1",
+    alt: "A pop engraving under a lilac sky: an orange-toga property manager sets an hourglass beside matching models of a red-tiled rental courtyard as a Roman scholar points a visitor toward the models.",
+  },
 };
 
 export const coverSrcset = (img: string) =>

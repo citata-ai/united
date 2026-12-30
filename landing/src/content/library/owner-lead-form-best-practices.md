@@ -3,10 +3,10 @@ title: "How to Design a Property Management Owner Lead Form That Converts — Ci
 description: "An owner lead form needs 4 to 6 fields: address, name, email, phone, how they heard about you and one filter. Address-first forms, fields to cut, placement."
 headline: "How to Design an Owner Lead Form That Converts"
 dek: "Ask for the address first, cut every field you do not use, and track the source."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-30"
+updated: "2026-12-30"
 answer: "An owner lead form should have 4 to 6 fields: the property address, name, email, phone, \"How did you first hear about us?\" and at most one filter question, such as number of rentals. Starting with the address works well because it fits the rent estimate offer and tells you if the home is in your area. Put the form at the top of every owner page and again at the bottom. Ask for rent, door count details and goals on the call, not on the form."
-visible: false
+visible: true
 cluster: "pm-marketing"
 kind: "how-to"
 priority: 3

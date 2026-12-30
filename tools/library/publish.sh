@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/usr/bin/env bash
 # Publish the next library drafts on the schedule in schedule.toml (docs/content-library.md).
 # launchd runs it at 06:00, 14:00 and 22:00. Flow: make N drafts visible on stage -> test + build ->
 # push stage -> wait for the stage deploy -> check 200 -> merge stage into main -> wait -> check 200.
@@ -9,7 +9,7 @@ lock
 sync_stage
 n=${CITATA_PUBLISH_COUNT:-$(python3 tools/library/library.py run-count)}
 [ "$n" -gt 0 ] || { log "nothing to publish in this slot"; exit 0; }
-out=$(cd landing && node scripts/publish-library.mjs "$n" --no-cover)
+out=$(cd landing && node scripts/publish-library.mjs "$n" --no-cover) || { log "cannot select drafts"; exit 1; }
 slugs=$(echo "$out" | sed -n 's#^published /guides/##p')
 [ -n "$slugs" ] || { log "no draft to publish; $out"; git push -q origin stage; exit 0; }
 k=$(echo "$slugs" | wc -l | tr -d ' ')

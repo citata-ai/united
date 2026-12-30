@@ -28,8 +28,6 @@ sources:
     url: "https://www.azleg.gov/ars/33/01329.htm"
   - label: "Arizona Legislature: ARS 33-1321, security deposits"
     url: "https://www.azleg.gov/ars/33/01321.htm"
-  - label: "Arizona Legislature: ARS 33-1414, prohibited provisions and late payment penalty"
-    url: "https://www.azleg.gov/ars/33/01414.htm"
   - label: "Arizona Department of Revenue: Residential rental guidelines"
     url: "https://azdor.gov/transaction-privilege-tax/residential-rental-guidelines"
   - label: "Maricopa County Assessor: Rental registration"
@@ -105,11 +103,6 @@ Worked example at the FY2027 Phoenix 2-bedroom FMR:
 | Monthly rent | $1,734 |
 | Maximum deposit, 1.5 months | $2,601 |
 | If you wrongly keep $600 | You owe $600 plus $1,200 in damages |
-
-Two more lease rules from ARS 33-1414:
-
-- **Late fees** need at least 5 days of grace after the due date before a penalty applies.
-- **Guest fees** are banned for a guest who stays no more than 14 days in a calendar month.
 
 Checklist for a Phoenix rental owner:
 
