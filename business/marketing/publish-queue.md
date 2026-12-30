@@ -221,3 +221,12 @@ Pages that went to stage and then to prod. Rule: `docs/growth-loop.md` "Publish 
 - B053: still needs a ChatGPT login in Ardia «Агенти» (skipped today).
 - B012: still needs a Bing Webmaster API key or login (skipped today).
 - Still open: H13 Clutch and G2 prices, B038 ChatGPT Business Hub claim, H10 pitches, next KR after CTT-O6.
+
+## Tick 2026-12-30 (B048 landlord laws 2027)
+
+- https://stage.citata.ai/guides/landlord-laws-2027. H07 (H07-E14). From 7 to 17 rules: San Francisco, Colorado, Tennessee and Utah added, more rules for California, Virginia and Washington, Illinois checked against the Public Acts. On stage. Not merged to `main` by this run (no "publish" from Tao); the library publisher carries it with its next batch. Time-bound: best live before 2027-01-01.
+
+## Asks for Tao (tick 2026-12-30)
+
+- Publish: say "publish" so the page is live before 2027-01-01 (the library publisher also merges `stage` into `main` with its next batch).
+- Still open: B053 ChatGPT login in Ardia «Агенти», B012 Bing Webmaster key, H13 Clutch and G2 prices, B038 ChatGPT Business Hub claim, H10 pitches, next KR after CTT-O6.
