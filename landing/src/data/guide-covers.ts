@@ -920,6 +920,22 @@ export const guideCovers: Record<string, { img: string; alt: string }> = {
     img: "guide-owner-repair-approval-limit-v1",
     alt: "A pop engraving under a lilac sky: A Roman property manager in an orange toga gestures toward a stack of coins as a messenger runs to notify the owner and a tradesman with a cordless drill rushes to a burst courtyard pipe.",
   },
+  "pay-per-lead-vs-owned-leads": {
+    img: "guide-pay-per-lead-vs-owned-leads-v1",
+    alt: "A pop engraving under a coral sky: an orange-toga property manager pays a broker for one introduction as neighbors usher more owners through an arched villa doorway, with a face-down smartphone on a marble bench.",
+  },
+  "payroll-percent-of-revenue": {
+    img: "guide-payroll-percent-of-revenue-v1",
+    alt: "A pop engraving under a yellow sky: A Roman property manager in an orange toga weighs a smaller bowl of payroll coins against a larger bowl of rental income beside an arched doorway.",
+  },
+  "pennsylvania-rent-increase-and-notice-rules": {
+    img: "guide-pennsylvania-rent-increase-and-notice-rules-v1",
+    alt: "A pop engraving under a cyan sky: A Roman landlord in an orange toga weighs rent coins as tenants with a lease scroll and sealed notices gather by an arched apartment doorway.",
+  },
+  "perplexity-property-management": {
+    img: "guide-perplexity-property-management-v1",
+    alt: "A pop engraving under a lilac sky: an orange-toga property manager sets an hourglass beside matching models of a red-tiled rental courtyard as a Roman scholar points a visitor toward the models.",
+  },
 };
 
 export const coverSrcset = (img: string) =>
