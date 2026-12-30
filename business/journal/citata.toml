@@ -639,3 +639,11 @@ kind = "site"
 title = "Library date honesty audit and visible change notes (B061)"
 ref = "https://citata.ai/guides/property-management-license-by-state"
 result = "13 re-dates in git, all real. 8 live pages got a 'What changed' note (new changes field). Test blocks a moved date without a note. H07-E13. On stage."
+
+[[entry]]
+date = "2026-12-30"
+side = "internal"
+kind = "site"
+title = "Guide: New landlord laws in 2027, refreshed to 8 states, San Francisco and HUD (B048)"
+ref = "https://citata.ai/guides/landlord-laws-2027"
+result = "7 to 17 rules, 14 of them start 2027-01-01. Illinois, San Francisco, Colorado and Virginia read in primary text. H07-E14. On stage."

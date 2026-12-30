@@ -418,6 +418,16 @@ learned = "The 14-day refresh habit has not faked dates so far: every re-date ha
 status = "running"
 
 [[experiment]]
+id = "H07-E14"
+hypothesis = "H07"
+start = "2026-12-30"
+actions = ["B048 (2026-12-30): refresh of /guides/landlord-laws-2027 (updated 2026-11-27), from 7 to 17 rows. Added San Francisco Ordinance 219-26, Colorado HB26-1196, Tennessee Public Chapter 606, Utah license (link to our guide), Virginia 55.1-1258 and 55.1-1240, California AB 2025 and AB 747, Washington flood and smart access rules. Illinois now cites the text of Public Acts 104-0479 and 104-0514, not law firm summaries. 3 new FAQ. Not primary: AB 2025 (leginfo 403; Recording Law quotes the bill), Washington flood and smart access (Washington Law Help), Tennessee final chapter PDF (403; adopted amendment HA0604 and the bill page read)."]
+urls = ["https://citata.ai/guides/landlord-laws-2027"]
+result = 0
+learned = "Measure in the January 2027 weekly runs: GSC impressions for 2027 landlord law queries, AI bot fetches of the page, and AI answers that cite it."
+status = "running"
+
+[[experiment]]
 id = "H12-E1"
 hypothesis = "H12"
 start = "2026-12-07"
