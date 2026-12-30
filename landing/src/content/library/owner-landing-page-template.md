@@ -3,10 +3,10 @@ title: "Owner Landing Page Template for Property Management Companies — Citata
 description: "A free owner landing page template for property managers: the 8 blocks, how long the page should be, which offer to lead with, and how to test changes."
 headline: "Owner Landing Page Template for Property Managers"
 dek: "Eight blocks in a set order, one offer, and a test plan sized to your traffic."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-30"
+updated: "2026-12-30"
 answer: "A strong owner landing page has one offer, a headline that names the city and the owner's goal, proof near the top, a full fee table, a short form and answers to the top owner questions. Make it long enough to answer the questions that stop an owner from calling, often 600 to 1,200 words. Lead with a free rental analysis or rent estimate. Test one change at a time, and judge it by owner leads, not clicks."
-visible: false
+visible: true
 cluster: "pm-marketing"
 kind: "template"
 priority: 3
