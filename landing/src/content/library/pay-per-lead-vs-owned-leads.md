@@ -3,10 +3,10 @@ title: "Pay-Per-Lead vs Owned Leads for Property Managers — Citata.ai"
 description: "Bought leads start fast but stop when you stop paying. Owned channels cost more at first and get cheaper per lead. How to price both and mix them by door goal."
 headline: "Buy Owner Leads or Build Your Own Lead Sources"
 dek: "Bought leads stop the day you stop paying. Owned channels keep working, but start slow."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-31"
+updated: "2026-12-31"
 answer: "Buy leads when you need owner calls this quarter and you can answer them in minutes. Build owned channels (your site, Google Business Profile, reviews, referrals) for the long run, because they keep working after you stop paying. In a 2026 study of 35 property management companies, Google Search and the Map Pack brought 50.6% of owner leads, and paid search brought 1.2%. Most companies do best with a small paid budget on top of owned channels they grow each month."
-visible: false
+visible: true
 cluster: "pm-marketing"
 kind: "comparison"
 priority: 3
