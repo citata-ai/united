@@ -690,6 +690,9 @@ describe("POST /_r (consented friction-only rrweb replay)", () => {
     ).toEqual({
       href: "https://citata.ai/support/[redacted-email]/%",
     });
+    expect(sanitizeReplayNode({ href: "https://citata.ai/%FF%2B13125550199" })).toEqual({
+      href: "https://citata.ai/\uFFFD[redacted-phone]",
+    });
   });
 
   it("redacts PII in path across AE, D1, and R2 and fails closed (503) when D1 rate limit errors or returns null", async () => {

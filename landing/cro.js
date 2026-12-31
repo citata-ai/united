@@ -419,11 +419,11 @@ export function stripUrlQuery(raw) {
  */
 export function redactPath(pathname) {
   const decoded = pathname.replace(/(?:%[0-9a-fA-F]{2})+/g, (seq) => {
-    try {
-      return decodeURIComponent(seq);
-    } catch {
-      return seq;
+    const bytes = new Uint8Array(seq.length / 3);
+    for (let i = 0; i < bytes.length; i += 1) {
+      bytes[i] = Number.parseInt(seq.slice(i * 3 + 1, i * 3 + 3), 16);
     }
+    return new TextDecoder("utf-8").decode(bytes);
   });
   return redactPiiText(decoded);
 }
