@@ -52,6 +52,7 @@ const redactPii = (text: string): string =>
       const digits = match.replace(/\D/g, "");
       return digits.length >= 13 && digits.length <= 19 ? "[redacted-card]" : match;
     })
+    .replace(/(?<!\w)\+\d{7,15}(?!\w)/g, "[redacted-phone]")
     .replace(
       /(?<!\w)(?:\+?\d{1,3}[\s.-])?(?:\(\d{3}\)|\d{3})[\s.-]\d{3}[\s.-]\d{4}(?!\w)/g,
       "[redacted-phone]",
@@ -209,13 +210,19 @@ const start = () => {
   stopRecording = record({
     emit(event, isCheckout) {
       if (!active) return;
-      if (isCheckout) {
-        segments.push([]);
-        if (segments.length > 2) segments.shift();
+      const ev = event as RrwebEventLike;
+      // rrweb@2.4.2 fires isCheckout=true on both Meta (4) and FullSnapshot (2);
+      // open a new rolling segment once per checkout on Meta (4) only.
+      if (isCheckout && ev.type === 4) {
+        const cur = segments[segments.length - 1];
+        if (cur && cur.length > 0) {
+          segments.push([]);
+          if (segments.length > 2) segments.shift();
+        }
       }
       const current = segments[segments.length - 1];
       if (!current) return;
-      current.push(event as RrwebEventLike);
+      current.push(ev);
       if (current.length > MAX_EVENTS_PER_UPLOAD) {
         segments[segments.length - 1] = compactEvents(current, MAX_EVENTS_PER_UPLOAD, false);
       }

@@ -8,7 +8,7 @@
  * is the old interim path.
  */
 import { classify, isTracked } from "./ai-traffic.js";
-import { appendVary, handleReplay, handleTelemetry } from "./cro.js";
+import { appendVary, handleReplay, handleTelemetry, redactPath } from "./cro.js";
 import { foldedMetros } from "./section8-folded.js";
 
 /**
@@ -174,18 +174,12 @@ function record(request, url, status, env) {
   });
   if (!hit) return;
   const country = /** @type {{ country?: string }} */ (request.cf ?? {}).country ?? "";
+  const safePath = redactPath(url.pathname);
   // blob order is the query schema: blob1 kind, blob2 source, blob3 via, blob4 path, blob5 country, blob6 referer.
   env.AI_TRAFFIC?.writeDataPoint({
     indexes: [hit.kind],
-    blobs: [
-      hit.kind,
-      hit.source,
-      hit.via,
-      url.pathname,
-      country,
-      request.headers.get("referer") ?? "",
-    ],
+    blobs: [hit.kind, hit.source, hit.via, safePath, country, request.headers.get("referer") ?? ""],
     doubles: [1, status],
   });
-  console.log(JSON.stringify({ event: "ai_traffic", ...hit, path: url.pathname, status, country }));
+  console.log(JSON.stringify({ event: "ai_traffic", ...hit, path: safePath, status, country }));
 }

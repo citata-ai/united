@@ -678,26 +678,26 @@ describe("POST /_r (consented friction-only rrweb replay)", () => {
     expect(Number(fifthSameIp.headers.get("retry-after"))).toBeGreaterThan(0);
   });
 
-  it("scrubs PII helper cleanly, including PII embedded in URL paths", () => {
-    expect(redactPiiText("Contact jane.doe@corp.io at (312) 555-0199")).toBe(
-      "Contact [redacted-email] at [redacted-phone]",
+  it("scrubs PII helper cleanly, including E.164 phones and malformed percent-encoded paths", () => {
+    expect(redactPiiText("Contact jane.doe@corp.io at (312) 555-0199 or +13125550199")).toBe(
+      "Contact [redacted-email] at [redacted-phone] or [redacted-phone]",
     );
     expect(sanitizeReplayNode({ href: "https://citata.ai/about?email=a@b.com#top" })).toEqual({
       href: "https://citata.ai/about",
     });
     expect(
-      sanitizeReplayNode({ href: "https://citata.ai/support/test%40example.com?x=1" }),
+      sanitizeReplayNode({ href: "https://citata.ai/support/test%40example.com/%?x=1" }),
     ).toEqual({
-      href: "https://citata.ai/support/[redacted-email]",
+      href: "https://citata.ai/support/[redacted-email]/%",
     });
   });
 
-  it("redacts PII in path across AE, D1, and R2 and fails closed (503) when D1 rate limit errors", async () => {
+  it("redacts PII in path across AE, D1, and R2 and fails closed (503) when D1 rate limit errors or returns null", async () => {
     const { env, aePoints, d1Calls, r2Puts } = mockDeps();
     const tRes = await handleTelemetry(
       makeTelemetryRequest({
         sid: "pii-path-1",
-        path: "/support/test%40example.com",
+        path: "/support/test%40example.com/%/+13125550199",
         events: [{ t: "pv" }],
       }),
       T_URL,
@@ -706,13 +706,13 @@ describe("POST /_r (consented friction-only rrweb replay)", () => {
       { telemetryLimiter: createRateLimiter() },
     );
     expect(tRes.status).toBe(204);
-    expect(aePoints[0]?.blobs?.[2]).toBe("/support/[redacted-email]");
-    expect(d1Calls[0]?.args[3]).toBe("/support/[redacted-email]");
+    expect(aePoints[0]?.blobs?.[2]).toBe("/support/[redacted-email]/%/[redacted-phone]");
+    expect(d1Calls[0]?.args[3]).toBe("/support/[redacted-email]/%/[redacted-phone]");
 
     const rRes = await handleReplay(
       makeReplayRequest({
         ...validReplayPayload,
-        path: "/support/test@example.com",
+        path: "/support/test@example.com/+13125550199",
       }),
       R_URL,
       env,
@@ -721,8 +721,39 @@ describe("POST /_r (consented friction-only rrweb replay)", () => {
     );
     expect(rRes.status).toBe(202);
     expect(r2Puts[0]?.key).not.toContain("test@example.com");
+    expect(r2Puts[0]?.key).not.toContain("13125550199");
     expect(r2Puts[0]?.body).not.toContain("test@example.com");
-    expect(r2Puts[0]?.body).toContain("/support/[redacted-email]");
+    expect(r2Puts[0]?.body).not.toContain("+13125550199");
+    expect(r2Puts[0]?.body).toContain("/support/[redacted-email]/[redacted-phone]");
+
+    // D1 bound and returning null/malformed row -> fail closed with 503
+    const nullRowD1Env = {
+      ...env,
+      CRO_LEDGER: {
+        prepare() {
+          return {
+            bind() {
+              return {
+                async run() {
+                  return { success: true };
+                },
+                async first() {
+                  return null;
+                },
+              };
+            },
+          };
+        },
+      },
+    };
+    const nullRes = await handleReplay(
+      makeReplayRequest(validReplayPayload),
+      R_URL,
+      nullRowD1Env,
+      undefined,
+      { ipLimiter: createRateLimiter(), sessionLimiter: createRateLimiter() },
+    );
+    expect(nullRes.status).toBe(503);
 
     // D1 bound and throwing -> fail closed with 503 instead of bypassing global rate limits
     const brokenD1Env = {

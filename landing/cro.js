@@ -150,7 +150,9 @@ export async function checkD1RateLimit(db, bucketKey, limit, windowMs, now) {
     .bind(bucketKey, resetAt, now, now, resetAt);
   if (typeof stmt.first !== "function") return null;
   const row = await stmt.first();
-  if (!row || typeof row.count !== "number" || typeof row.reset_at !== "number") return null;
+  if (!row || typeof row.count !== "number" || typeof row.reset_at !== "number") {
+    throw new Error("d1_rate_limit_malformed_row");
+  }
   if (row.count > limit) {
     return {
       allowed: false,
@@ -379,7 +381,7 @@ export async function readBodyCapped(request, maxWireBytes, opts = {}) {
 }
 
 /**
- * Redact common PII patterns from arbitrary text strings.
+ * Redact common PII patterns from arbitrary text strings (emails, SSNs, cards, US/intl & E.164 phones).
  * @param {string} input
  */
 export function redactPiiText(input) {
@@ -390,6 +392,7 @@ export function redactPiiText(input) {
       const digits = match.replace(/\D/g, "");
       return digits.length >= 13 && digits.length <= 19 ? "[redacted-card]" : match;
     })
+    .replace(/(?<!\w)\+\d{7,15}(?!\w)/g, "[redacted-phone]")
     .replace(
       /(?<!\w)(?:\+?\d{1,3}[\s.-])?(?:\(\d{3}\)|\d{3})[\s.-]\d{3}[\s.-]\d{4}(?!\w)/g,
       "[redacted-phone]",
@@ -410,16 +413,18 @@ export function stripUrlQuery(raw) {
 }
 
 /**
- * Safely decode percent-encoding and redact PII (emails, phones, SSNs, cards) in URL path segments.
+ * Safely decode valid percent-encoded runs (even when malformed % exists elsewhere in the path)
+ * and redact PII (emails, phones, SSNs, cards) in URL path segments.
  * @param {string} pathname
  */
-function redactPath(pathname) {
-  let decoded = pathname;
-  try {
-    decoded = decodeURIComponent(pathname);
-  } catch {
-    // Keep original if malformed percent encoding.
-  }
+export function redactPath(pathname) {
+  const decoded = pathname.replace(/(?:%[0-9a-fA-F]{2})+/g, (seq) => {
+    try {
+      return decodeURIComponent(seq);
+    } catch {
+      return seq;
+    }
+  });
   return redactPiiText(decoded);
 }
 

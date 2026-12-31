@@ -114,26 +114,29 @@ export const Landing = Cloudflare.Website.StaticSite(
       assets: {
         htmlHandling: "auto-trailing-slash" as const,
         notFoundHandling: "404-page" as const,
-        // Run Worker on HTML/AI routes, /mechanism/* (?v= immutable cache), and CRO ingestion (/_t, /_r);
-        // other static assets stay fast at the edge.
-        runWorkerFirst: [
-          "/_t",
-          "/_r",
-          "/*",
-          "!/_astro/*",
-          "!/fonts/*",
-          "!/img/*",
-          "!/og/*",
-          "!/cro/*",
-          "!/data/*",
-          "!/favicon.ico",
-          "!/favicon.svg",
-          "!/apple-touch-icon.png",
-          "!/icon.svg",
-          "!/wordmark.svg",
-          "!/wordmark-dark.svg",
-          "!/wordmark-on-minium.svg",
-        ],
+        // Prod: run Worker only on HTML/AI routes, /mechanism/* (?v= immutable cache), and CRO ingestion (/_t, /_r);
+        // static assets stay fast at the edge. Non-prod stages keep runWorkerFirst: true so every asset gets X-Robots-Tag: noindex.
+        runWorkerFirst:
+          stage === "prod"
+            ? [
+                "/_t",
+                "/_r",
+                "/*",
+                "!/_astro/*",
+                "!/fonts/*",
+                "!/img/*",
+                "!/og/*",
+                "!/cro/*",
+                "!/data/*",
+                "!/favicon.ico",
+                "!/favicon.svg",
+                "!/apple-touch-icon.png",
+                "!/icon.svg",
+                "!/wordmark.svg",
+                "!/wordmark-dark.svg",
+                "!/wordmark-on-minium.svg",
+              ]
+            : true,
       },
       ...(process.env.ATTACH_DOMAIN === "1" && domain ? { domain } : {}),
       compatibility: { date: "2026-10-04" },
