@@ -230,3 +230,12 @@ Pages that went to stage and then to prod. Rule: `docs/growth-loop.md` "Publish 
 
 - Publish: say "publish" so the page is live before 2027-01-01 (the library publisher also merges `stage` into `main` with its next batch).
 - Still open: B053 ChatGPT login in Ardia «Агенти», B012 Bing Webmaster key, H13 Clutch and G2 prices, B038 ChatGPT Business Hub claim, H10 pitches, next KR after CTT-O6.
+
+## Tick 2026-12-31 (B065 December 2026 HAP not paid)
+
+- https://stage.citata.ai/guides/section-8-rent-limits/section-8-funding-2027 and `/payment-standard-cuts-2026`. H07 (H07-E15). Accuracy fix: prod says "December payments went out"; news reports show that Columbia Housing (SC) paid part and Jefferson Parish (LA) paid none. Added what an owner can and cannot do when HAP is late, and the Chattanooga vote of 2026-12-29. On stage. Not merged to `main` by this run (no "publish" from Tao); the library publisher carries it with its next batch.
+
+## Asks for Tao (tick 2026-12-31)
+
+- Publish: say "publish" to correct the line on prod now (the library publisher also merges `stage` into `main` with its next batch).
+- Still open: B053 ChatGPT login in Ardia «Агенти», B012 Bing Webmaster key, H13 Clutch and G2 prices, B038 ChatGPT Business Hub claim, H10 pitches, next KR after CTT-O6.

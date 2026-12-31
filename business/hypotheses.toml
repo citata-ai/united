@@ -428,6 +428,16 @@ learned = "Measure in the January 2027 weekly runs: GSC impressions for 2027 lan
 status = "running"
 
 [[experiment]]
+id = "H07-E15"
+hypothesis = "H07"
+start = "2026-12-31"
+actions = ["B065 (2026-12-31): accuracy fix of /guides/section-8-rent-limits/section-8-funding-2027. The line 'December payments went out' is gone. Added a table of 2 housing authorities with unpaid December 2026 HAP (Columbia Housing SC: part paid; Jefferson Parish LA: none paid), a section on what an owner can and cannot do when HAP is late (form HUD-52641 10/2026, 24 CFR 982.451, 982.310), 2 new FAQ and a change note. Payment standard tracker: Chattanooga board vote of 2026-12-29, January answer corrected. Left out: the 'more than 500 authorities' claim (no HUD source), 'about 1,600 landlords' (read only in a NewsBreak summary) and Wake County NC (other cause)."]
+urls = ["https://citata.ai/guides/section-8-rent-limits/section-8-funding-2027", "https://citata.ai/guides/section-8-rent-limits/payment-standard-cuts-2026"]
+result = 0
+learned = "Measure in the January 2027 weekly runs: GSC impressions for late HAP and December payment queries, AI bot fetches of both pages, and AI answers that cite them. Check both authorities again in the next tick on this page: remove or date the rows when they pay."
+status = "running"
+
+[[experiment]]
 id = "H12-E1"
 hypothesis = "H12"
 start = "2026-12-07"
