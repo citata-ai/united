@@ -1610,3 +1610,27 @@ file = "img/guide-property-management-guarantees-v1-*.webp"
 prompt = "Use the supplied image as the style reference: same neo-Renaissance pop engraving (crisp engraved line work and cross-hatching like a vintage postage stamp, one flat saturated sky color with no gradient, buildings and objects recolored in a fresh pop palette of pink, coral, lilac, mint, cobalt blue and cream). The sky is one flat sky cyan #2FA7E0 field, no clouds. Aspect ratio 16:9. No text, no letters, no numbers, no logos, no watermark, no frame, no border. New scene: Under a cyan sky in a Roman courtyard, a property manager in an orange toga uses a pocket calculator to tally the cost of his guarantee, then pushes a small stack of fee coins back toward a tenant. Behind them, a scuffed bronze door marks the rental."
 model = "gpt-image-2.6 via CLIProxyAPI; Lanczos"
 date = "2026-12-31"
+
+[[image]]
+file = "img/guide-property-management-not-showing-on-google-maps-v1-*.webp"
+prompt = "Use the supplied image as the style reference: same neo-Renaissance pop engraving (crisp engraved line work and cross-hatching like a vintage postage stamp, one flat saturated sky color with no gradient, buildings and objects recolored in a fresh pop palette of pink, coral, lilac, mint, cobalt blue and cream). The sky is one flat lilac #B9A3E3 field, no clouds. Aspect ratio 16:9. No text, no letters, no numbers, no logos, no watermark, no frame, no border. New scene: In a Roman forum, a property manager in an orange toga holds a smartphone with a dark screen while a traveler passes his building’s blue shutters and follows a crowd to a nearby rental. The manager opens his gate to greet visitors while a wax-sealed purse lies untouched at his feet."
+model = "gpt-image-2.6 via CLIProxyAPI; Lanczos"
+date = "2026-12-31"
+
+[[image]]
+file = "img/guide-property-management-seo-roi-v1-*.webp"
+prompt = "Use the supplied image as the style reference: same neo-Renaissance pop engraving (crisp engraved line work and cross-hatching like a vintage postage stamp, one flat saturated sky color with no gradient, buildings and objects recolored in a fresh pop palette of pink, coral, lilac, mint, cobalt blue and cream). The sky is one flat coral #FF6B5B field, no clouds. Aspect ratio 16:9. No text, no letters, no numbers, no logos, no watermark, no frame, no border. New scene: Under a coral sky, a Roman property manager in an orange toga asks arriving owners what brought them to his courtyard and counts how many hand him their keys. Beside a mosaic threshold, he uses a blank-screen calculator to compare the fees those owners will pay over several years with the coins he spent helping them find him."
+model = "gpt-image-2.6 via CLIProxyAPI; Lanczos"
+date = "2026-12-31"
+
+[[image]]
+file = "img/guide-property-management-services-page-template-v1-*.webp"
+prompt = "Use the supplied image as the style reference: same neo-Renaissance pop engraving (crisp engraved line work and cross-hatching like a vintage postage stamp, one flat saturated sky color with no gradient, buildings and objects recolored in a fresh pop palette of pink, coral, lilac, mint, cobalt blue and cream). The sky is one flat sun yellow #F2C230 field, no clouds. Aspect ratio 16:9. No text, no letters, no numbers, no logos, no watermark, no frame, no border. New scene: Under a yellow sky, a Roman property manager in an orange toga sorts pictorial service tokens into two columns on a stone table, one for services included in the monthly fee and one for extras, and sets a leasing key apart in its own dish. He picks up an unmarked modern tape measure and gestures toward the terracotta-roofed rental home, inviting the owner to start with a free rental assessment."
+model = "gpt-image-2.6 via CLIProxyAPI; Lanczos"
+date = "2026-12-31"
+
+[[image]]
+file = "img/guide-property-management-software-contract-red-flags-v1-*.webp"
+prompt = "Use the supplied image as the style reference: same neo-Renaissance pop engraving (crisp engraved line work and cross-hatching like a vintage postage stamp, one flat saturated sky color with no gradient, buildings and objects recolored in a fresh pop palette of pink, coral, lilac, mint, cobalt blue and cream). The sky is one flat sky cyan #2FA7E0 field, no clouds. Aspect ratio 16:9. No text, no letters, no numbers, no logos, no watermark, no frame, no border. New scene: Under a cyan sky, a Roman landlord in an orange toga reviews the contract scroll and its addenda with a scribe beside his rental building’s arched entryway. He leaves his signet ring on the table and holds up a USB drive to confirm he has a copy of the property records before sealing the agreement."
+model = "gpt-image-2.6 via CLIProxyAPI; Lanczos"
+date = "2026-12-31"
