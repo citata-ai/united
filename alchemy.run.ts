@@ -78,6 +78,15 @@ export const Landing = Cloudflare.Website.StaticSite(
         },
       ],
     });
+    // Edge rate-limit bindings for CRO ingestion (shared per POP, zero backing resource).
+    const CRO_TELEMETRY_LIMIT = Cloudflare.Workers.RateLimit("CRO_TELEMETRY_LIMIT", {
+      namespaceId: 2101,
+      simple: { limit: 120, period: 60 },
+    });
+    const CRO_REPLAY_LIMIT = Cloudflare.Workers.RateLimit("CRO_REPLAY_LIMIT", {
+      namespaceId: 2102,
+      simple: { limit: 4, period: 60 },
+    });
     const domain =
       stage === "prod"
         ? { name: "citata.ai", redirects: ["www.citata.ai"] }
@@ -97,13 +106,16 @@ export const Landing = Cloudflare.Website.StaticSite(
         CRO_EVENTS,
         CRO_LEDGER,
         CRO_REPLAYS,
+        CRO_TELEMETRY_LIMIT,
+        CRO_REPLAY_LIMIT,
         CITATA_STAGE: stage,
         CRO_TIER: "0",
       },
       assets: {
         htmlHandling: "auto-trailing-slash" as const,
         notFoundHandling: "404-page" as const,
-        // Run Worker only on HTML/AI routes and CRO ingestion (/_t, /_r); static assets stay at the edge.
+        // Run Worker on HTML/AI routes, /mechanism/* (?v= immutable cache), and CRO ingestion (/_t, /_r);
+        // other static assets stay fast at the edge.
         runWorkerFirst: [
           "/_t",
           "/_r",
@@ -112,7 +124,6 @@ export const Landing = Cloudflare.Website.StaticSite(
           "!/fonts/*",
           "!/img/*",
           "!/og/*",
-          "!/mechanism/*",
           "!/cro/*",
           "!/data/*",
           "!/favicon.ico",

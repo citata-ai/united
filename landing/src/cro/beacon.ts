@@ -1,7 +1,8 @@
 /**
- * First-party cookieless CRO Layer 1 beacon (~1.8-2.0 KB gzip).
+ * First-party cookieless CRO Layer 1 beacon (~2.2 KB gzip).
  * Zero dependencies, zero cookies, zero PII.
- * Lazy-loads /cro/replay.js ONLY when citata_cro_consent=1 cookie is explicitly set.
+ * Lazy-loads /cro/replay.js ONLY when citata_cro_consent=1 cookie is explicitly set,
+ * and syncs consent grant/revoke across tabs via BroadcastChannel + visibility/focus checks.
  */
 export {};
 
@@ -64,6 +65,9 @@ declare global {
 
   const q: Record<string, unknown>[] = [];
   let replayLoaded = false;
+  let lastConsent = getConsent();
+  const bc =
+    typeof BroadcastChannel !== "undefined" ? new BroadcastChannel("citata_cro_consent") : null;
 
   const friction = (reason: "rage_click" | "dead_click" | "js_error", sel = "") =>
     dispatchEvent(
@@ -109,15 +113,38 @@ declare global {
     d.head.appendChild(s);
   };
 
+  const clearSessionStore = () => {
+    try {
+      for (const k of ["_cs", "_cr", "_cu"]) sessionStorage.removeItem(k);
+    } catch {}
+  };
+
+  const syncConsentFromEnv = (next = getConsent()) => {
+    if (next === lastConsent) return;
+    lastConsent = next;
+    if (next === "0") clearSessionStore();
+    else if (next === "1") loadReplay();
+    dispatchEvent(new CustomEvent("citata:consent-change", { detail: { consent: next } }));
+  };
+
   const setConsent = (choice: "1" | "0") => {
     d.cookie = `citata_cro_consent=${choice}; Max-Age=15552000; Path=/; SameSite=Lax${location.protocol === "https:" ? "; Secure" : ""}`;
-    if (choice === "0") {
-      try {
-        for (const k of ["_cs", "_cr", "_cu"]) sessionStorage.removeItem(k);
-      } catch {}
-    } else loadReplay();
+    lastConsent = choice;
+    if (choice === "0") clearSessionStore();
+    else loadReplay();
+    bc?.postMessage(choice);
     dispatchEvent(new CustomEvent("citata:consent-change", { detail: { consent: choice } }));
   };
+
+  if (bc) {
+    bc.onmessage = (e) => {
+      if (e.data === "1" || e.data === "0") syncConsentFromEnv(e.data);
+    };
+  }
+  on(window, "focus", () => syncConsentFromEnv());
+  on(d, "visibilitychange", () => {
+    if (d.visibilityState === "visible") syncConsentFromEnv();
+  });
 
   window.__citataCro = { getConsent, setConsent, flush, sid, ref, utm };
   push({ t: "pv" });
@@ -150,9 +177,11 @@ declare global {
         return;
       }
 
-      const href = el.closest("a")?.getAttribute("href") ?? "";
-      if (sel.startsWith("cta-") || sel.includes("audit") || href.startsWith("mailto:")) {
-        push({ t: "cta_click", ...pt, goal: sel || "mailto_audit" });
+      const ctl = el.closest("a,button");
+      const href = ctl?.getAttribute("href") ?? "";
+      const ctlSel = ctl?.getAttribute("data-cro") ?? "";
+      if (ctl && (ctlSel.startsWith("cta-") || href.startsWith("mailto:"))) {
+        push({ t: "cta_click", ...pt, sel: ctlSel || sel, goal: ctlSel || "mailto_audit" });
         return;
       }
 
@@ -163,7 +192,7 @@ declare global {
       ) {
         deadN += 1;
         push({ t: "dead", ...pt, is_dead: 1 });
-        if (deadN >= 2 || sel) friction("dead_click", sel);
+        if (deadN >= 2) friction("dead_click", sel);
         return;
       }
 
@@ -261,11 +290,16 @@ declare global {
     { passive: true },
   );
 
-  // Core Web Vitals (LCP, CLS, INP).
+  // Standard Web Vitals: LCP, CLS (1s gap / 5s max session windows), INP (per-interactionId p98).
   let lcp = 0;
-  let cls = 0;
-  let inp = 0;
+  let clsMax = 0;
+  let clsWin = 0;
+  let clsStart = 0;
+  let clsLast = 0;
+  let clsObserved = false;
+  const interactions = new Map<number, number>();
   let ended = false;
+
   if (typeof PerformanceObserver !== "undefined") {
     const obs = (
       type: string,
@@ -274,6 +308,7 @@ declare global {
     ) => {
       try {
         new PerformanceObserver(cb).observe({ type, buffered: true, ...extra });
+        if (type === "layout-shift") clsObserved = true;
       } catch {}
     };
     obs("largest-contentful-paint", (l) => {
@@ -288,24 +323,45 @@ declare global {
           !e.hadRecentInput &&
           typeof e.value === "number"
         ) {
-          cls += e.value;
+          const ts = e.startTime;
+          if (clsWin && ts - clsLast < 1000 && ts - clsStart < 5000) {
+            clsWin += e.value;
+          } else {
+            clsWin = e.value;
+            clsStart = ts;
+          }
+          clsLast = ts;
+          if (clsWin > clsMax) clsMax = clsWin;
         }
       }
     });
     obs(
       "event",
       (l) => {
-        for (const e of l.getEntries()) if (e.duration > inp) inp = Math.round(e.duration);
+        for (const e of l.getEntries()) {
+          if ("interactionId" in e && typeof e.interactionId === "number" && e.interactionId > 0) {
+            const prev = interactions.get(e.interactionId) ?? 0;
+            if (e.duration > prev) interactions.set(e.interactionId, Math.round(e.duration));
+          }
+        }
       },
       { durationThreshold: 40 },
     );
   }
 
+  const computeInp = () => {
+    if (!interactions.size) return 0;
+    const sorted = [...interactions.values()].sort((a, b) => b - a);
+    const idx = Math.min(sorted.length - 1, Math.floor(sorted.length / 50));
+    return sorted[idx] ?? 0;
+  };
+
   const end = () => {
     if (!ended) {
       ended = true;
       if (lcp) push({ t: "cwv", cwv: "LCP", val: lcp });
-      if (cls) push({ t: "cwv", cwv: "CLS", val: +cls.toFixed(4) });
+      if (clsObserved && lcp) push({ t: "cwv", cwv: "CLS", val: +clsMax.toFixed(4) });
+      const inp = computeInp();
       if (inp) push({ t: "cwv", cwv: "INP", val: inp });
       if (maxS > lastB) push({ t: "scroll", scroll_pct: maxS });
     }

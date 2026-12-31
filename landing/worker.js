@@ -13,16 +13,20 @@ import { foldedMetros } from "./section8-folded.js";
 
 /**
  * @typedef {{ writeDataPoint(p: { blobs?: string[], doubles?: number[], indexes?: string[] }): void }} AnalyticsEngine
- * @typedef {{ prepare(sql: string): { bind(...args: unknown[]): { run(): Promise<unknown> } } }} D1Database
+ * @typedef {{ prepare(sql: string): { bind(...args: unknown[]): { run(): Promise<unknown>, first?(): Promise<Record<string, unknown> | null> } } }} D1Database
  * @typedef {{ put(key: string, value: string | ArrayBuffer | ReadableStream, options?: Record<string, unknown>): Promise<unknown> }} R2Bucket
+ * @typedef {{ limit(options: { key: string }): Promise<{ success: boolean }> }} CfRateLimit
  * @typedef {{
  *   ASSETS: { fetch: typeof fetch },
  *   AI_TRAFFIC?: AnalyticsEngine,
  *   CRO_EVENTS?: AnalyticsEngine,
  *   CRO_LEDGER?: D1Database,
  *   CRO_REPLAYS?: R2Bucket,
+ *   CRO_TELEMETRY_LIMIT?: CfRateLimit,
+ *   CRO_REPLAY_LIMIT?: CfRateLimit,
  *   CITATA_STAGE?: string,
  *   CRO_TIER?: string,
+ *   CRO_MONTHLY_VISITS?: string,
  * }} Env
  * @typedef {{ waitUntil?(p: Promise<unknown>): void }} ExecCtx
  */

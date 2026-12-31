@@ -356,6 +356,10 @@ const nav = [
         manage.addEventListener("click", () => {
           bar.hidden = !bar.hidden;
         });
+        addEventListener("citata:consent-change", () => {
+          bar.hidden = true;
+          sync();
+        });
         sync();
       })();
     </script>

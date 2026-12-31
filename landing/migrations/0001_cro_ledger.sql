@@ -1,5 +1,6 @@
 -- First-party CRO Layer 1 ledger (citata_cro_ledger).
--- Unsampled exposures and conversions ready for Tier 1/2 Bayesian A/B testing.
+-- Unsampled exposures and conversions ready for Tier 1/2 Bayesian A/B testing,
+-- plus shared atomic rate-limit counters for POST /_r replay uploads.
 -- Tier 0 (active for the first 60 days while <400 visits/mo) records only
 -- exp_id = 'tier0' and variant = 'control' with zero traffic splitting.
 
@@ -36,3 +37,12 @@ CREATE TABLE IF NOT EXISTS conversions (
 
 CREATE INDEX IF NOT EXISTS idx_conversions_exp_goal
   ON conversions (exp_id, variant, goal, converted_at);
+
+CREATE TABLE IF NOT EXISTS cro_rate_limits (
+  bucket_key TEXT PRIMARY KEY,
+  count INTEGER NOT NULL,
+  reset_at INTEGER NOT NULL
+);
+
+CREATE INDEX IF NOT EXISTS idx_cro_rate_limits_reset
+  ON cro_rate_limits (reset_at);

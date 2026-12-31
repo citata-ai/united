@@ -1,6 +1,7 @@
 /**
  * First-party OSS CRO Layer 1 + consented friction-only MIT rrweb ingestion.
- * Pure Cloudflare Worker module (no external runtime dependencies, testable in Node/Vitest).
+ * Pure Cloudflare Worker module (no external runtime dependencies, testable in Node/Vitest,
+ * safe under workerd strict global-scope rules — no crypto calls at module import time).
  *
  * Endpoints:
  *   POST /_t  Cookieless behavioral telemetry -> Analytics Engine (citata_cro_events) + D1 (citata_cro_ledger)
@@ -20,6 +21,7 @@ export const TELEMETRY_RATE_LIMIT = 120;
 export const TELEMETRY_RATE_WINDOW_MS = 60_000;
 
 export const REPLAY_MAX_BYTES = 256 * 1024;
+export const REPLAY_MAX_UNCOMPRESSED_BYTES = 2 * 1024 * 1024;
 export const REPLAY_MAX_EVENTS = 500;
 export const REPLAY_IP_RATE_LIMIT = 4;
 export const REPLAY_IP_RATE_WINDOW_MS = 10 * 60_000;
@@ -30,9 +32,15 @@ export const TIER0_POLICY = Object.freeze({
   tier: 0,
   expId: "tier0",
   variant: "control",
+  launchDateUtcMs: Date.UTC(2026, 11, 31, 0, 0, 0),
   minMonthlyVisitsForSplit: 400,
   minDaysBeforeSplit: 60,
 });
+
+// rrweb@2.4.2 IncrementalSource constants (verified against @rrweb/record/dist/record.cjs).
+export const RRWEB_EVENT_INCREMENTAL = 3;
+export const RRWEB_SOURCE_MUTATION = 0;
+export const RRWEB_SOURCE_INPUT = 5;
 
 const ALLOWED_EVENTS = new Set([
   "pv",
@@ -51,21 +59,33 @@ const CONVERSION_EVENTS = new Set(["cta_click", "form_start", "form_submit"]);
 const ALLOWED_CWV = new Set(["LCP", "CLS", "INP"]);
 const ALLOWED_DEVICES = new Set(["desktop", "tablet", "mobile"]);
 const ALLOWED_FRICTION_REASONS = new Set(["rage_click", "dead_click", "js_error"]);
+const URL_ATTRS = new Set(["href", "src", "action", "formaction", "data-base"]);
+const MASKED_ATTRS = new Set(["value"]);
 
 const MAX_RATE_KEYS = 2048;
 const MAX_SANITIZE_DEPTH = 40;
-const ISOLATE_SALT = randomHex(8);
+
+// Lazily initialized inside request handlers (Cloudflare workerd forbids crypto.getRandomValues in global scope).
+let isolateSalt = "";
+function getIsolateSalt() {
+  if (!isolateSalt) isolateSalt = randomHex(8);
+  return isolateSalt;
+}
 
 /**
  * @typedef {{ writeDataPoint(p: { blobs?: string[], doubles?: number[], indexes?: string[] }): void }} AnalyticsEngine
- * @typedef {{ prepare(sql: string): { bind(...args: unknown[]): { run(): Promise<unknown> } } }} D1Database
+ * @typedef {{ prepare(sql: string): { bind(...args: unknown[]): { run(): Promise<unknown>, first?(): Promise<Record<string, unknown> | null> } } }} D1Database
  * @typedef {{ put(key: string, value: string | ArrayBuffer | ReadableStream, options?: Record<string, unknown>): Promise<unknown> }} R2Bucket
+ * @typedef {{ limit(options: { key: string }): Promise<{ success: boolean }> }} CfRateLimit
  * @typedef {{
  *   CRO_EVENTS?: AnalyticsEngine,
  *   CRO_LEDGER?: D1Database,
  *   CRO_REPLAYS?: R2Bucket,
+ *   CRO_TELEMETRY_LIMIT?: CfRateLimit,
+ *   CRO_REPLAY_LIMIT?: CfRateLimit,
  *   CITATA_STAGE?: string,
  *   CRO_TIER?: string,
+ *   CRO_MONTHLY_VISITS?: string,
  * }} CroEnv
  * @typedef {{ waitUntil?(p: Promise<unknown>): void }} ExecCtx
  * @typedef {{ check(key: string, limit: number, windowMs: number, now?: number): { allowed: boolean, remaining: number, retryAfterSec: number } }} RateLimiter
@@ -80,7 +100,6 @@ export function createRateLimiter() {
       const existing = buckets.get(key);
       if (!existing || now >= existing.resetAt) {
         if (buckets.size >= MAX_RATE_KEYS) {
-          // Evict oldest key first to keep memory strictly bounded per isolate.
           const firstKey = buckets.keys().next().value;
           if (firstKey !== undefined) buckets.delete(firstKey);
         }
@@ -109,6 +128,39 @@ const defaultReplayIpLimiter = createRateLimiter();
 const defaultReplaySessionLimiter = createRateLimiter();
 
 /**
+ * Atomic D1-backed rate limiter across all Worker isolates/POPs.
+ * Falls back cleanly when D1 is absent or does not implement `.first()`.
+ * @param {D1Database | undefined} db
+ * @param {string} bucketKey
+ * @param {number} limit
+ * @param {number} windowMs
+ * @param {number} now
+ */
+export async function checkD1RateLimit(db, bucketKey, limit, windowMs, now) {
+  if (!db) return null;
+  const resetAt = now + windowMs;
+  const stmt = db
+    .prepare(
+      "INSERT INTO cro_rate_limits (bucket_key, count, reset_at) VALUES (?, 1, ?) " +
+        "ON CONFLICT(bucket_key) DO UPDATE SET " +
+        "count = CASE WHEN reset_at <= ? THEN 1 ELSE count + 1 END, " +
+        "reset_at = CASE WHEN reset_at <= ? THEN ? ELSE reset_at END " +
+        "RETURNING count, reset_at",
+    )
+    .bind(bucketKey, resetAt, now, now, resetAt);
+  if (typeof stmt.first !== "function") return null;
+  const row = await stmt.first();
+  if (!row || typeof row.count !== "number" || typeof row.reset_at !== "number") return null;
+  if (row.count > limit) {
+    return {
+      allowed: false,
+      retryAfterSec: Math.max(1, Math.ceil((row.reset_at - now) / 1000)),
+    };
+  }
+  return { allowed: true, retryAfterSec: 0 };
+}
+
+/**
  * Resolve active traffic tier. Defaults strictly to Tier 0.
  * @param {CroEnv | undefined} env
  */
@@ -118,27 +170,6 @@ export function resolveTier(env) {
   const parsed = Number(raw);
   if (!Number.isInteger(parsed) || parsed < 0 || parsed > 2) return 0;
   return parsed;
-}
-
-/**
- * Tier 0 guardrail: forces control variant and blocks any A/B split.
- * @param {CroEnv | undefined} env
- * @param {string | undefined} requestedExpId
- * @param {string | undefined} requestedVariant
- */
-export function resolveExperimentState(env, requestedExpId, requestedVariant) {
-  const tier = resolveTier(env);
-  if (tier === 0) {
-    return {
-      tier: 0,
-      expId: TIER0_POLICY.expId,
-      variant: TIER0_POLICY.variant,
-      splitAllowed: false,
-    };
-  }
-  const expId = cleanSlug(requestedExpId, 48) || TIER0_POLICY.expId;
-  const variant = cleanSlug(requestedVariant, 32) || TIER0_POLICY.variant;
-  return { tier, expId, variant, splitAllowed: true };
 }
 
 /**
@@ -154,6 +185,37 @@ export function canStartSplitTest({ tier, monthlyVisits, daysSinceLaunch }) {
     return { allowed: false, reason: "min_400_monthly_visits_not_met" };
   }
   return { allowed: true, reason: "ok" };
+}
+
+/**
+ * Tier 0 guardrail enforced in runtime code:
+ * Blocks any A/B split when CRO_TIER === 0 OR when the 60-day / 400-visit gate is not satisfied.
+ * @param {CroEnv | undefined} env
+ * @param {string | undefined} requestedExpId
+ * @param {string | undefined} requestedVariant
+ * @param {number} [now]
+ */
+export function resolveExperimentState(env, requestedExpId, requestedVariant, now = Date.now()) {
+  const tier = resolveTier(env);
+  const daysSinceLaunch = Math.floor((now - TIER0_POLICY.launchDateUtcMs) / 86_400_000);
+  const monthlyVisits = Number(env?.CRO_MONTHLY_VISITS ?? 0);
+  const gate = canStartSplitTest({
+    tier,
+    monthlyVisits: Number.isFinite(monthlyVisits) ? monthlyVisits : 0,
+    daysSinceLaunch,
+  });
+  if (!gate.allowed) {
+    return {
+      tier: 0,
+      expId: TIER0_POLICY.expId,
+      variant: TIER0_POLICY.variant,
+      splitAllowed: false,
+      blockReason: gate.reason,
+    };
+  }
+  const expId = cleanSlug(requestedExpId, 48) || TIER0_POLICY.expId;
+  const variant = cleanSlug(requestedVariant, 32) || TIER0_POLICY.variant;
+  return { tier, expId, variant, splitAllowed: true, blockReason: "ok" };
 }
 
 /**
@@ -219,26 +281,13 @@ export function validateSameOriginPost(request, url) {
 }
 
 /**
- * Read request body as UTF-8 string with a strict byte ceiling (handles chunked bodies too).
- * @param {Request} request
+ * Read a ReadableStream into bytes with a strict ceiling (handles chunked and compressed streams).
+ * @param {ReadableStream<Uint8Array>} stream
  * @param {number} maxBytes
- * @returns {Promise<{ ok: true, text: string, bytes: number } | { ok: false, status: number, error: string }>}
+ * @returns {Promise<{ ok: true, bytes: Uint8Array } | { ok: false, status: number, error: string }>}
  */
-export async function readBodyCapped(request, maxBytes) {
-  const declared = request.headers.get("content-length");
-  if (declared !== null) {
-    const parsed = Number(declared);
-    if (!Number.isFinite(parsed) || parsed < 0) {
-      return { ok: false, status: 400, error: "invalid_content_length" };
-    }
-    if (parsed > maxBytes) {
-      return { ok: false, status: 413, error: "payload_too_large" };
-    }
-  }
-  if (!request.body) {
-    return { ok: false, status: 400, error: "empty_body" };
-  }
-  const reader = request.body.getReader();
+async function readStreamCapped(stream, maxBytes) {
+  const reader = stream.getReader();
   /** @type {Uint8Array[]} */
   const chunks = [];
   let total = 0;
@@ -266,7 +315,67 @@ export async function readBodyCapped(request, maxBytes) {
     combined.set(chunk, offset);
     offset += chunk.byteLength;
   }
-  return { ok: true, text: new TextDecoder().decode(combined), bytes: total };
+  return { ok: true, bytes: combined };
+}
+
+/**
+ * Read request body as UTF-8 string with strict wire and (optional gzip) decompressed ceilings.
+ * @param {Request} request
+ * @param {number} maxWireBytes
+ * @param {{ allowGzip?: boolean, maxUncompressedBytes?: number }} [opts]
+ * @returns {Promise<{ ok: true, text: string, bytes: number } | { ok: false, status: number, error: string }>}
+ */
+export async function readBodyCapped(request, maxWireBytes, opts = {}) {
+  const declared = request.headers.get("content-length");
+  if (declared !== null) {
+    const parsed = Number(declared);
+    if (!Number.isFinite(parsed) || parsed < 0) {
+      return { ok: false, status: 400, error: "invalid_content_length" };
+    }
+    if (parsed > maxWireBytes) {
+      return { ok: false, status: 413, error: "payload_too_large" };
+    }
+  }
+  if (!request.body) {
+    return { ok: false, status: 400, error: "empty_body" };
+  }
+
+  const encoding = (request.headers.get("content-encoding") ?? "").trim().toLowerCase();
+  if (encoding && encoding !== "identity") {
+    if (!opts.allowGzip || encoding !== "gzip") {
+      return { ok: false, status: 415, error: "unsupported_content_encoding" };
+    }
+  }
+
+  const rawResult = await readStreamCapped(request.body, maxWireBytes);
+  if (!rawResult.ok) return rawResult;
+
+  if (encoding === "gzip") {
+    if (typeof DecompressionStream === "undefined") {
+      return { ok: false, status: 415, error: "gzip_unsupported" };
+    }
+    const maxUncompressed = opts.maxUncompressedBytes ?? maxWireBytes;
+    const gunzipped = new Blob([rawResult.bytes])
+      .stream()
+      .pipeThrough(new DecompressionStream("gzip"));
+    const decompressed = await readStreamCapped(gunzipped, maxUncompressed);
+    if (!decompressed.ok) {
+      return decompressed.status === 413
+        ? { ok: false, status: 413, error: "decompressed_payload_too_large" }
+        : { ok: false, status: 400, error: "invalid_gzip" };
+    }
+    return {
+      ok: true,
+      text: new TextDecoder().decode(decompressed.bytes),
+      bytes: rawResult.bytes.byteLength,
+    };
+  }
+
+  return {
+    ok: true,
+    text: new TextDecoder().decode(rawResult.bytes),
+    bytes: rawResult.bytes.byteLength,
+  };
 }
 
 /**
@@ -301,8 +410,31 @@ export function stripUrlQuery(raw) {
 }
 
 /**
- * Defense-in-depth server-side scrubber for rrweb events before R2 persistence.
- * Ensures input values are masked and emails/phones/SSNs/cards/URL queries are redacted.
+ * Sanitize an HTML attributes map (snapshot node or rrweb Mutation attribute update).
+ * @param {Record<string, unknown>} attrs
+ * @param {boolean} maskValue
+ * @param {number} depth
+ */
+function sanitizeAttributes(attrs, maskValue, depth) {
+  /** @type {Record<string, unknown>} */
+  const next = {};
+  for (const [ak, av] of Object.entries(attrs)) {
+    const lower = ak.toLowerCase();
+    if (maskValue && MASKED_ATTRS.has(lower)) {
+      next[ak] = "***";
+    } else if (URL_ATTRS.has(lower) && typeof av === "string") {
+      next[ak] = stripUrlQuery(av);
+    } else {
+      next[ak] = sanitizeReplayNode(av, depth + 1);
+    }
+  }
+  return next;
+}
+
+/**
+ * Defense-in-depth server-side scrubber for rrweb@2.4.2 events before R2 persistence.
+ * Ensures input values (FullSnapshot, IncrementalSource.Input=5, IncrementalSource.Mutation=0)
+ * are masked and emails/phones/SSNs/cards/URL query strings are redacted.
  * @param {unknown} node
  * @param {number} [depth]
  * @returns {unknown}
@@ -319,39 +451,30 @@ export function sanitizeReplayNode(node, depth = 0) {
   const out = {};
   const tagName = typeof obj.tagName === "string" ? obj.tagName.toLowerCase() : "";
   const isInputNode = tagName === "input" || tagName === "textarea" || tagName === "select";
+  const dataObj =
+    typeof obj.data === "object" && obj.data !== null && !Array.isArray(obj.data)
+      ? /** @type {Record<string, unknown>} */ (obj.data)
+      : null;
   const isIncrementalInput =
-    obj.type === 3 &&
-    typeof obj.data === "object" &&
-    obj.data !== null &&
-    /** @type {Record<string, unknown>} */ (obj.data).source === 5;
+    obj.type === RRWEB_EVENT_INCREMENTAL && dataObj?.source === RRWEB_SOURCE_INPUT;
   const isIncrementalMutation =
-    obj.type === 3 &&
-    typeof obj.data === "object" &&
-    obj.data !== null &&
-    /** @type {Record<string, unknown>} */ (obj.data).source === 2;
+    obj.type === RRWEB_EVENT_INCREMENTAL && dataObj?.source === RRWEB_SOURCE_MUTATION;
 
   for (const [key, value] of Object.entries(obj)) {
     if (key === "href" || key === "url") {
       out[key] = typeof value === "string" ? stripUrlQuery(value) : value;
       continue;
     }
-    if (isInputNode && key === "attributes" && value && typeof value === "object") {
-      const attrs = /** @type {Record<string, unknown>} */ (value);
-      /** @type {Record<string, unknown>} */
-      const nextAttrs = {};
-      for (const [ak, av] of Object.entries(attrs)) {
-        if (ak.toLowerCase() === "value") {
-          nextAttrs[ak] = "***";
-        } else {
-          nextAttrs[ak] = sanitizeReplayNode(av, depth + 1);
-        }
-      }
-      out[key] = nextAttrs;
+    if (key === "attributes" && value && typeof value === "object" && !Array.isArray(value)) {
+      out[key] = sanitizeAttributes(
+        /** @type {Record<string, unknown>} */ (value),
+        isInputNode,
+        depth,
+      );
       continue;
     }
-    if (isIncrementalInput && key === "data" && value && typeof value === "object") {
-      const data = /** @type {Record<string, unknown>} */ (value);
-      const nextData = sanitizeReplayNode(data, depth + 1);
+    if (isIncrementalInput && key === "data" && dataObj) {
+      const nextData = sanitizeReplayNode(dataObj, depth + 1);
       if (nextData && typeof nextData === "object" && !Array.isArray(nextData)) {
         const nextObj = /** @type {Record<string, unknown>} */ (nextData);
         if ("text" in nextObj) nextObj.text = "***";
@@ -359,18 +482,24 @@ export function sanitizeReplayNode(node, depth = 0) {
       out[key] = nextData;
       continue;
     }
-    if (isIncrementalMutation && key === "data" && value && typeof value === "object") {
-      const data = /** @type {Record<string, unknown>} */ (value);
-      const nextData = sanitizeReplayNode(data, depth + 1);
+    if (isIncrementalMutation && key === "data" && dataObj) {
+      const nextData = sanitizeReplayNode(dataObj, depth + 1);
       if (nextData && typeof nextData === "object" && !Array.isArray(nextData)) {
         const nextObj = /** @type {Record<string, unknown>} */ (nextData);
         if (Array.isArray(nextObj.attributes)) {
           for (const item of nextObj.attributes) {
             if (item && typeof item === "object" && !Array.isArray(item)) {
-              const attrs = /** @type {Record<string, unknown>} */ (item).attributes;
-              if (attrs && typeof attrs === "object" && !Array.isArray(attrs)) {
-                const attrMap = /** @type {Record<string, unknown>} */ (attrs);
-                if ("value" in attrMap) attrMap.value = "***";
+              const itemObj = /** @type {Record<string, unknown>} */ (item);
+              if (
+                itemObj.attributes &&
+                typeof itemObj.attributes === "object" &&
+                !Array.isArray(itemObj.attributes)
+              ) {
+                itemObj.attributes = sanitizeAttributes(
+                  /** @type {Record<string, unknown>} */ (itemObj.attributes),
+                  true,
+                  depth + 1,
+                );
               }
             }
           }
@@ -437,11 +566,23 @@ export async function handleTelemetry(request, url, env, ctx, opts = {}) {
   }
 
   const now = opts.now ?? Date.now();
-  const limiter = opts.telemetryLimiter ?? defaultTelemetryLimiter;
-  const ipKey = await hashKey(clientIp(request), ISOLATE_SALT);
-  const limit = limiter.check(ipKey, TELEMETRY_RATE_LIMIT, TELEMETRY_RATE_WINDOW_MS, now);
-  if (!limit.allowed) {
-    return jsonResponse({ error: "rate_limited" }, 429, undefined, limit.retryAfterSec);
+  const dayKey = new Date(now).toISOString().slice(0, 10);
+  const ipHash = await hashKey(
+    clientIp(request),
+    env.CRO_TELEMETRY_LIMIT ? dayKey : getIsolateSalt(),
+  );
+
+  if (env.CRO_TELEMETRY_LIMIT) {
+    const cfQuota = await env.CRO_TELEMETRY_LIMIT.limit({ key: `t:${ipHash}` });
+    if (!cfQuota.success) {
+      return jsonResponse({ error: "rate_limited" }, 429, undefined, 60);
+    }
+  } else {
+    const limiter = opts.telemetryLimiter ?? defaultTelemetryLimiter;
+    const limit = limiter.check(ipHash, TELEMETRY_RATE_LIMIT, TELEMETRY_RATE_WINDOW_MS, now);
+    if (!limit.allowed) {
+      return jsonResponse({ error: "rate_limited" }, 429, undefined, limit.retryAfterSec);
+    }
   }
 
   const bodyResult = await readBodyCapped(request, TELEMETRY_MAX_BYTES);
@@ -487,13 +628,13 @@ export async function handleTelemetry(request, url, env, ctx, opts = {}) {
     env,
     typeof batch.exp_id === "string" ? batch.exp_id : undefined,
     typeof batch.variant === "string" ? batch.variant : undefined,
+    now,
   );
   const deviceClass = normalizeDevice(batch.device_class);
   const vw = clampNumber(batch.vw, 0, 10_000, 0);
   const docH = clampNumber(batch.doc_h, 0, 200_000, 0);
   const country = /** @type {{ country?: string }} */ (request.cf ?? {}).country ?? "";
   const sid = typeof batch.sid === "string" ? cleanSlug(batch.sid, 64) : "";
-  const dayKey = new Date(now).toISOString().slice(0, 10);
   const visitorHash = sid ? await hashKey(sid, dayKey) : "";
 
   /** @type {Promise<unknown>[]} */
@@ -607,6 +748,8 @@ export async function handleTelemetry(request, url, env, ctx, opts = {}) {
 
 /**
  * Handle POST /_r (consented friction-only MIT rrweb replay upload -> R2).
+ * Supports gzip-compressed JSON bodies with strict wire (256 KB) and decompressed (2 MiB) caps,
+ * plus shared edge RateLimit + atomic D1 IP/session rate limiting.
  * @param {Request} request
  * @param {URL} url
  * @param {CroEnv} env
@@ -636,16 +779,41 @@ export async function handleReplay(request, url, env, _ctx, opts = {}) {
   }
 
   const now = opts.now ?? Date.now();
-  const ipLimiter = opts.ipLimiter ?? defaultReplayIpLimiter;
-  const sessionLimiter = opts.sessionLimiter ?? defaultReplaySessionLimiter;
+  const dayKey = new Date(now).toISOString().slice(0, 10);
+  const ipHash = await hashKey(clientIp(request), dayKey);
 
-  const ipKey = await hashKey(clientIp(request), ISOLATE_SALT);
-  const ipQuota = ipLimiter.check(ipKey, REPLAY_IP_RATE_LIMIT, REPLAY_IP_RATE_WINDOW_MS, now);
-  if (!ipQuota.allowed) {
-    return jsonResponse({ error: "rate_limited" }, 429, undefined, ipQuota.retryAfterSec);
+  // Layer 1 shared POP burst guard (native CF RateLimit binding).
+  if (env.CRO_REPLAY_LIMIT) {
+    const cfQuota = await env.CRO_REPLAY_LIMIT.limit({ key: `r:${ipHash}` });
+    if (!cfQuota.success) {
+      return jsonResponse({ error: "rate_limited" }, 429, undefined, 60);
+    }
   }
 
-  const bodyResult = await readBodyCapped(request, REPLAY_MAX_BYTES);
+  // Layer 2 global atomic IP rate limit (D1) or isolate fallback when D1 is unbound.
+  const d1IpQuota = await checkD1RateLimit(
+    env.CRO_LEDGER,
+    `r:ip:${ipHash}`,
+    REPLAY_IP_RATE_LIMIT,
+    REPLAY_IP_RATE_WINDOW_MS,
+    now,
+  ).catch(() => null);
+  if (d1IpQuota) {
+    if (!d1IpQuota.allowed) {
+      return jsonResponse({ error: "rate_limited" }, 429, undefined, d1IpQuota.retryAfterSec);
+    }
+  } else {
+    const ipLimiter = opts.ipLimiter ?? defaultReplayIpLimiter;
+    const ipQuota = ipLimiter.check(ipHash, REPLAY_IP_RATE_LIMIT, REPLAY_IP_RATE_WINDOW_MS, now);
+    if (!ipQuota.allowed) {
+      return jsonResponse({ error: "rate_limited" }, 429, undefined, ipQuota.retryAfterSec);
+    }
+  }
+
+  const bodyResult = await readBodyCapped(request, REPLAY_MAX_BYTES, {
+    allowGzip: true,
+    maxUncompressedBytes: REPLAY_MAX_UNCOMPRESSED_BYTES,
+  });
   if (!bodyResult.ok) {
     return jsonResponse({ error: bodyResult.error }, bodyResult.status);
   }
@@ -688,19 +856,39 @@ export async function handleReplay(request, url, env, _ctx, opts = {}) {
   if (!sid) {
     return jsonResponse({ error: "session_id_required" }, 400);
   }
-  const sessionQuota = sessionLimiter.check(
-    sid,
+  const sidHash = await hashKey(sid, dayKey);
+  const d1SessionQuota = await checkD1RateLimit(
+    env.CRO_LEDGER,
+    `r:sid:${sidHash}`,
     REPLAY_SESSION_LIMIT,
     REPLAY_SESSION_WINDOW_MS,
     now,
-  );
-  if (!sessionQuota.allowed) {
-    return jsonResponse(
-      { error: "session_replay_limit" },
-      429,
-      undefined,
-      sessionQuota.retryAfterSec,
+  ).catch(() => null);
+  if (d1SessionQuota) {
+    if (!d1SessionQuota.allowed) {
+      return jsonResponse(
+        { error: "session_replay_limit" },
+        429,
+        undefined,
+        d1SessionQuota.retryAfterSec,
+      );
+    }
+  } else {
+    const sessionLimiter = opts.sessionLimiter ?? defaultReplaySessionLimiter;
+    const sessionQuota = sessionLimiter.check(
+      sidHash,
+      REPLAY_SESSION_LIMIT,
+      REPLAY_SESSION_WINDOW_MS,
+      now,
     );
+    if (!sessionQuota.allowed) {
+      return jsonResponse(
+        { error: "session_replay_limit" },
+        429,
+        undefined,
+        sessionQuota.retryAfterSec,
+      );
+    }
   }
 
   const path = normalizePath(typeof payload.path === "string" ? payload.path : "/");
@@ -718,15 +906,15 @@ export async function handleReplay(request, url, env, _ctx, opts = {}) {
     env,
     typeof payload.exp_id === "string" ? payload.exp_id : undefined,
     typeof payload.variant === "string" ? payload.variant : undefined,
+    now,
   );
   const deviceClass = normalizeDevice(payload.device_class);
-  const day = new Date(now).toISOString().slice(0, 10);
   const pathSlug =
     path
       .replace(/^\/+|\/+$/g, "")
       .replace(/[^a-zA-Z0-9_-]+/g, "_")
       .slice(0, 64) || "home";
-  const key = `replays/${day}/${pathSlug}/${now}-${randomHex(6)}.json`;
+  const key = `replays/${dayKey}/${pathSlug}/${now}-${randomHex(6)}.json`;
 
   const sanitizedEvents = sanitizeReplayNode(payload.events);
   const storedRecord = {
