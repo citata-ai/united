@@ -3,10 +3,10 @@ title: "How to Get Cited by Perplexity as a Property Manager — Citata.ai"
 description: "How Perplexity finds and cites property management companies: its own index, PerplexityBot, Yelp data and directories. Plus a 20-minute test to check your citations."
 headline: "How Property Managers Get Cited by Perplexity"
 dek: "Perplexity runs its own web index and shows numbered sources. Here is how to get in."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-31"
+updated: "2026-12-31"
 answer: "Perplexity searches the web in real time and shows numbered citations under each answer. Perplexity says its index covers hundreds of billions of pages and powers its answer engine. To get cited, allow PerplexityBot in robots.txt, publish clear landlord pages with exact facts, and keep your Yelp, Expertise.com and other directory profiles complete. Then test the same owner questions in Perplexity each month and log which sources it cites."
-visible: false
+visible: true
 cluster: "ai-search"
 kind: "how-to"
 priority: 3
