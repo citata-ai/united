@@ -21,7 +21,7 @@ const engines = [
 ];
 ---
 
-<div class="prompt-tester rounded border border-rule bg-page p-5 sm:p-6" data-templates={JSON.stringify(templates)}>
+<div class="prompt-tester rounded border border-rule bg-page p-5 sm:p-6" data-cro="section-prompt-tester" data-templates={JSON.stringify(templates)}>
   <div class="flex flex-col gap-3 sm:flex-row sm:items-end">
     <label class="flex-1">
       <span class="meta">Your city</span>
@@ -30,6 +30,7 @@ const engines = [
         value={city}
         maxlength="60"
         autocomplete="address-level2"
+        data-cro="prompt-city-input"
         class="pt-city mt-1 block h-10 w-full rounded border border-rule-strong bg-parchment px-3 text-[15px] outline-none focus:border-minium"
       />
     </label>
@@ -47,6 +48,7 @@ const engines = [
               <a
                 class="pt-link link"
                 data-base={e.url}
+                data-cro={`prompt-engine-${e.name.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`}
                 href={e.url + encodeURIComponent(t.replace("{city}", city))}
                 aria-label={`Ask ${e.name}: ${t.replace("{city}", city)} (opens in a new tab)`}
                 target="_blank"
@@ -55,7 +57,7 @@ const engines = [
                 {e.name} ↗
               </a>
             ))}
-            <button type="button" class="pt-copy cursor-pointer text-muted hover:text-ink">
+            <button type="button" data-cro="prompt-copy-btn" class="pt-copy cursor-pointer text-muted hover:text-ink">
               Copy
             </button>
           </div>

@@ -1,11 +1,24 @@
-# Cloudflare Workers static assets: cache rules. Hashed and versioned files are immutable.
+# Cloudflare Workers static assets: cache and security rules for edge-served files.
 /_astro/*
   Cache-Control: public, max-age=31536000, immutable
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
 /fonts/*
   Cache-Control: public, max-age=31536000, immutable
+  X-Content-Type-Options: nosniff
 /img/*
   Cache-Control: public, max-age=2592000
+  X-Content-Type-Options: nosniff
 /og/*
   Cache-Control: public, max-age=2592000
+  X-Content-Type-Options: nosniff
 /mechanism/*
   Cache-Control: public, max-age=86400
+  X-Content-Type-Options: nosniff
+/cro/*
+  Cache-Control: public, max-age=86400
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+/data/*
+  Cache-Control: public, max-age=86400
+  X-Content-Type-Options: nosniff

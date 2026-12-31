@@ -48,9 +48,35 @@ export const Landing = Cloudflare.Website.StaticSite(
   "Landing",
   Effect.gen(function* () {
     const stage = yield* Alchemy.Stage;
+    const safeStage = stage.replace(/[^a-zA-Z0-9_]/g, "_");
     // AI crawlers and AI referrals (landing/ai-traffic.js). Query: docs/ai-traffic.md.
     const AI_TRAFFIC = yield* Cloudflare.AnalyticsEngine.Dataset("AiTraffic", {
       dataset: "citata_ai_traffic",
+    });
+    // First-party CRO Layer 1 telemetry (landing/cro.js). Tier 0 enforced (no A/B splits).
+    const CRO_EVENTS = yield* Cloudflare.AnalyticsEngine.Dataset("CroEvents", {
+      dataset: stage === "prod" ? "citata_cro_events" : `citata_cro_events_${safeStage}`,
+    });
+    // Unsampled CRO exposure/conversion ledger (schema ready for Tier 1/2; Tier 0 now).
+    const CRO_LEDGER = yield* Cloudflare.D1.Database("CroLedger", {
+      name: stage === "prod" ? "citata_cro_ledger" : `citata_cro_ledger_${safeStage}`,
+      migrations: fileURLToPath(new URL("./landing/migrations", import.meta.url)),
+    });
+    // Consented friction-only MIT rrweb replays (POST /_r), private, 30-day expiry.
+    const CRO_REPLAYS = yield* Cloudflare.R2.Bucket("CroReplays", {
+      name: workerName("citata-cro-replays", stage),
+      publicAccess: false,
+      forceDestroy: stage !== "prod",
+      lifecycleRules: [
+        {
+          id: "expire-cro-replays-30d",
+          enabled: true,
+          prefix: "replays/",
+          deleteObjectsTransition: {
+            condition: { type: "Age", maxAge: 60 * 60 * 24 * 30 },
+          },
+        },
+      ],
     });
     const domain =
       stage === "prod"
@@ -64,13 +90,39 @@ export const Landing = Cloudflare.Website.StaticSite(
       command: "bun run build",
       outdir: "dist",
       dev: { command: "bun run dev" },
-      // www redirect, AI-traffic records, Markdown answers, security and cache headers.
+      // www redirect, AI-traffic & CRO records, Markdown answers, security and cache headers.
       main: fileURLToPath(new URL("./landing/worker.js", import.meta.url)),
-      env: { AI_TRAFFIC, CITATA_STAGE: stage },
+      env: {
+        AI_TRAFFIC,
+        CRO_EVENTS,
+        CRO_LEDGER,
+        CRO_REPLAYS,
+        CITATA_STAGE: stage,
+        CRO_TIER: "0",
+      },
       assets: {
         htmlHandling: "auto-trailing-slash" as const,
         notFoundHandling: "404-page" as const,
-        runWorkerFirst: true,
+        // Run Worker only on HTML/AI routes and CRO ingestion (/_t, /_r); static assets stay at the edge.
+        runWorkerFirst: [
+          "/_t",
+          "/_r",
+          "/*",
+          "!/_astro/*",
+          "!/fonts/*",
+          "!/img/*",
+          "!/og/*",
+          "!/mechanism/*",
+          "!/cro/*",
+          "!/data/*",
+          "!/favicon.ico",
+          "!/favicon.svg",
+          "!/apple-touch-icon.png",
+          "!/icon.svg",
+          "!/wordmark.svg",
+          "!/wordmark-dark.svg",
+          "!/wordmark-on-minium.svg",
+        ],
       },
       ...(process.env.ATTACH_DOMAIN === "1" && domain ? { domain } : {}),
       compatibility: { date: "2026-10-04" },
