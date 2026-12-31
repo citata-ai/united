@@ -3,10 +3,10 @@ title: "Pennsylvania Rent Increase and Notice Rules for Landlords — Citata.ai"
 description: "Pennsylvania has no statewide rent cap or separate rent-increase notice in the 1951 Act. Lease terms and local rules matter; notice to quit is a separate rule."
 headline: "Pennsylvania Rent Increase and Notice Rules"
 dek: "What the Landlord and Tenant Act of 1951 says, and does not say, read on 2026-10-19."
-published: "2026-10-19"
-updated: "2026-12-29"
+published: "2026-12-31"
+updated: "2026-12-31"
 answer: "The Pennsylvania Landlord and Tenant Act of 1951 sets no cap on rent and no special notice period for a rent increase. To end a month-to-month or other lease of 1 year or less, the landlord gives 15 days' written notice to quit; for a lease over 1 year, 30 days. A lease may set a different notice, and during a fixed term the lease controls the rent. Philadelphia adds a good cause rule and 30 days' written notice for leases under 1 year."
-visible: false
+visible: true
 cluster: "state-law"
 kind: "data"
 priority: 3
