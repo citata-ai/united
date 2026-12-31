@@ -1558,12 +1558,6 @@ model = "gpt-image-2.6 via CLIProxyAPI; Lanczos"
 date = "2026-12-30"
 
 [[image]]
-file = "img/guide-portland-oregon-landlord-rules-relocation-fair-v1-*.webp"
-prompt = "Use the supplied image as the style reference: same neo-Renaissance pop engraving (crisp engraved line work and cross-hatching like a vintage postage stamp, one flat saturated sky color with no gradient, buildings and objects recolored in a fresh pop palette of pink, coral, lilac, mint, cobalt blue and cream). The sky is one flat sky cyan #2FA7E0 field, no clouds. Aspect ratio 16:9. No text, no letters, no numbers, no logos, no watermark, no frame, no border. New scene: At a Roman apartment building with a red-tiled entryway, a landlord in an orange toga uses a modern pocket calculator with its display turned away to check a proposed rent increase. He hands a departing tenant a relocation purse while prospective renters wait in arrival order beside a shallow bowl for capped deposits."
-model = "gpt-image-2.6 via CLIProxyAPI; Lanczos"
-date = "2026-12-30"
-
-[[image]]
 file = "img/guide-prescreening-questions-before-a-showing-v1-*.webp"
 prompt = "Use the supplied image as the style reference: same neo-Renaissance pop engraving (crisp engraved line work and cross-hatching like a vintage postage stamp, one flat saturated sky color with no gradient, buildings and objects recolored in a fresh pop palette of pink, coral, lilac, mint, cobalt blue and cream). The sky is one flat lilac #B9A3E3 field, no clouds. Aspect ratio 16:9. No text, no letters, no numbers, no logos, no watermark, no frame, no border. New scene: In a Roman courtyard, a landlord in an orange toga uses a modern clipboard to ask each prospective renter the same questions in the same order before showing an apartment with a blue mosaic threshold. The clipboard faces him, with no writing visible."
 model = "gpt-image-2.6 via CLIProxyAPI; Lanczos"
@@ -1592,3 +1586,27 @@ file = "img/guide-property-management-fees-miami-v1-*.webp"
 prompt = "Use the supplied image as the style reference: same neo-Renaissance pop engraving (crisp engraved line work and cross-hatching like a vintage postage stamp, one flat saturated sky color with no gradient, buildings and objects recolored in a fresh pop palette of pink, coral, lilac, mint, cobalt blue and cream). The sky is one flat lilac #B9A3E3 field, no clouds. Aspect ratio 16:9. No text, no letters, no numbers, no logos, no watermark, no frame, no border. New scene: In a Roman courtyard under a lilac sky, a property manager in an orange toga uses an unmarked pocket calculator to compare the small stacks of coins that ten peers take from equal piles of rent; the middle-sized fee stack appears most often. A mosaic dolphin decorates the rental villa’s threshold."
 model = "gpt-image-2.6 via CLIProxyAPI; Lanczos"
 date = "2026-12-30"
+
+[[image]]
+file = "img/guide-portland-oregon-landlord-rules-relocation-fair-v1-*.webp"
+prompt = "Use the supplied image as the style reference: same neo-Renaissance pop engraving (crisp engraved line work and cross-hatching like a vintage postage stamp, one flat saturated sky color with no gradient, buildings and objects recolored in a fresh pop palette of pink, coral, lilac, mint, cobalt blue and cream). The sky is one flat lilac #B9A3E3 field, no clouds. Aspect ratio 16:9. No text, no letters, no numbers, no logos, no watermark, no frame, no border. New scene: In a Roman courtyard beneath a lilac sky, a landlord in an orange toga stops a rising stack of rent coins beneath a stone lintel and hands a pouch to a departing tenant beside a rolling suitcase. At the apartment’s mosaic threshold, applicants wait in a single line beside a shallow dish for deposits."
+model = "gpt-image-2.6 via CLIProxyAPI; Lanczos"
+date = "2026-12-31"
+
+[[image]]
+file = "img/guide-property-management-fees-phoenix-v1-*.webp"
+prompt = "Use the supplied image as the style reference: same neo-Renaissance pop engraving (crisp engraved line work and cross-hatching like a vintage postage stamp, one flat saturated sky color with no gradient, buildings and objects recolored in a fresh pop palette of pink, coral, lilac, mint, cobalt blue and cream). The sky is one flat coral #FF6B5B field, no clouds. Aspect ratio 16:9. No text, no letters, no numbers, no logos, no watermark, no frame, no border. New scene: Under a coral sky, a Roman property manager in an orange toga sorts thirteen fee trays: nine hold fixed stacks of coins, while four hold small shares taken from larger piles of rent. A face-down smartphone rests beside the trays, and a rental villa with a terracotta-tiled roof stands behind him."
+model = "gpt-image-2.6 via CLIProxyAPI; Lanczos"
+date = "2026-12-31"
+
+[[image]]
+file = "img/guide-property-management-franchise-costs-v1-*.webp"
+prompt = "Use the supplied image as the style reference: same neo-Renaissance pop engraving (crisp engraved line work and cross-hatching like a vintage postage stamp, one flat saturated sky color with no gradient, buildings and objects recolored in a fresh pop palette of pink, coral, lilac, mint, cobalt blue and cream). The sky is one flat sun yellow #F2C230 field, no clouds. Aspect ratio 16:9. No text, no letters, no numbers, no logos, no watermark, no frame, no border. New scene: Beneath a yellow sky, a Roman property manager in an orange toga stands beside a rental villa with a red-tiled roof, a pocket calculator at his elbow. He slides one large pile of coins across a stone counter while two smaller rows of piles stretch beside it, showing the upfront franchise fee and the recurring royalty and brand fund payments."
+model = "gpt-image-2.6 via CLIProxyAPI; Lanczos"
+date = "2026-12-31"
+
+[[image]]
+file = "img/guide-property-management-guarantees-v1-*.webp"
+prompt = "Use the supplied image as the style reference: same neo-Renaissance pop engraving (crisp engraved line work and cross-hatching like a vintage postage stamp, one flat saturated sky color with no gradient, buildings and objects recolored in a fresh pop palette of pink, coral, lilac, mint, cobalt blue and cream). The sky is one flat sky cyan #2FA7E0 field, no clouds. Aspect ratio 16:9. No text, no letters, no numbers, no logos, no watermark, no frame, no border. New scene: Under a cyan sky in a Roman courtyard, a property manager in an orange toga uses a pocket calculator to tally the cost of his guarantee, then pushes a small stack of fee coins back toward a tenant. Behind them, a scuffed bronze door marks the rental."
+model = "gpt-image-2.6 via CLIProxyAPI; Lanczos"
+date = "2026-12-31"

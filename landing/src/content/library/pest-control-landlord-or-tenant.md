@@ -25,14 +25,14 @@ faq:
 sources:
   - label: "Florida Statutes: 83.51 Landlord's obligation to maintain premises"
     url: "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0000-0099/0083/Sections/0083.51.html"
-  - label: "California Civil Code 1941.1 (via FindLaw)"
-    url: "https://codes.findlaw.com/ca/civil-code/civ-sect-1941-1/"
-  - label: "California Civil Code 1954.602 (via FindLaw)"
-    url: "https://codes.findlaw.com/ca/civil-code/civ-sect-1954-602/"
+  - label: "California Legislature: Civil Code 1941.1"
+    url: "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1941.1"
+  - label: "California Legislature: Civil Code 1954.602"
+    url: "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1954.602"
   - label: "California Civil Code 1954.603 (via FindLaw)"
     url: "https://codes.findlaw.com/ca/civil-code/civ-sect-1954-603/"
-  - label: "California Civil Code 1954.605 (via FindLaw)"
-    url: "https://codes.findlaw.com/ca/civil-code/civ-sect-1954-605/"
+  - label: "California Legislature: Civil Code 1954.605"
+    url: "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1954.605"
   - label: "Arizona Revised Statutes 33-1319: Bedbug control"
     url: "https://www.azleg.gov/ars/33/01319.htm"
   - label: "EPA: What Landlords Need to Know about Bed Bugs"
@@ -49,7 +49,7 @@ There is no single national rule. This table shows three state examples.
 
 | State | Base rule | Bed bug rule | Statute |
 |---|---|---|---|
-| California | A unit is untenantable if areas under the landlord's control are not kept free of rodents and vermin at the start of the lease | Landlord may not show or rent a vacant unit the landlord knows has a current bed bug infestation; written bed bug notice before a new tenancy | Civil Code 1941.1, 1954.602, 1954.603 |
+| California | A unit is untenantable if the building is not free of rodents and vermin at the start of the lease, or if the landlord does not keep the areas under their control free of them | Landlord may not show or rent a vacant unit the landlord knows has a current bed bug infestation; written bed bug notice before a new tenancy | Civil Code 1941.1, 1954.602, 1954.603 |
 | Florida | Landlord must provide for extermination of rats, mice, roaches, ants, wood-destroying organisms and bed bugs, unless the lease says otherwise in writing. Does not apply to single-family homes and duplexes | Included in the extermination list | Florida Statutes 83.51(2)(a) |
 | Arizona | General duties under the landlord-tenant act | Landlord gives bed bug education and may not lease a unit known to have bed bugs; tenant must report bed bugs in writing. Excludes single-family homes | Arizona Revised Statutes 33-1319 |
 

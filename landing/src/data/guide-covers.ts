@@ -944,10 +944,6 @@ export const guideCovers: Record<string, { img: string; alt: string }> = {
     img: "guide-phoenix-rental-registration-and-rental-tax-v1",
     alt: "A pop engraving under a yellow sky: A landlord in an orange toga holds a tablet at the assessor’s desk while a tax collector waves a tenant past a terracotta-tiled doorway.",
   },
-  "portland-oregon-landlord-rules-relocation-fair": {
-    img: "guide-portland-oregon-landlord-rules-relocation-fair-v1",
-    alt: "A pop engraving under a cyan sky: an orange-toga landlord holds a calculator and hands a purse to a departing tenant as renters queue beside a shallow deposit bowl at a red-tiled Roman entryway.",
-  },
   "prescreening-questions-before-a-showing": {
     img: "guide-prescreening-questions-before-a-showing-v1",
     alt: "A pop engraving under a lilac sky: a landlord in an orange toga holds a clipboard as he speaks with the first of several prospective renters beside a blue mosaic threshold.",
@@ -967,6 +963,22 @@ export const guideCovers: Record<string, { img: string; alt: string }> = {
   "property-management-fees-miami": {
     img: "guide-property-management-fees-miami-v1",
     alt: "A pop engraving under a lilac sky: an orange-toga property manager holds a pocket calculator beside rows of rent and fee coins at a Roman villa with a dolphin mosaic.",
+  },
+  "portland-oregon-landlord-rules-relocation-fair": {
+    img: "guide-portland-oregon-landlord-rules-relocation-fair-v1",
+    alt: "A pop engraving under a lilac sky: A Roman landlord in an orange toga caps a stack of rent coins at a stone lintel and pays a departing tenant beside a rolling suitcase, while applicants queue by a shallow deposit dish at a mosaic threshold.",
+  },
+  "property-management-fees-phoenix": {
+    img: "guide-property-management-fees-phoenix-v1",
+    alt: "A pop engraving under a coral sky: a Roman property manager in an orange toga compares nine flat-fee coin stacks with four shares of rent beside a face-down smartphone and a terracotta-roofed villa.",
+  },
+  "property-management-franchise-costs": {
+    img: "guide-property-management-franchise-costs-v1",
+    alt: "A pop engraving under a yellow sky: A Roman property manager in an orange toga pushes a large pile of coins across a stone counter beside two rows of smaller piles, with a pocket calculator at his elbow and a red-tiled rental villa behind him.",
+  },
+  "property-management-guarantees": {
+    img: "guide-property-management-guarantees-v1",
+    alt: "A pop engraving under a cyan sky: A Roman property manager in an orange toga tallies guarantee costs on a pocket calculator and returns a small stack of fee coins to a tenant beside a scuffed bronze door.",
   },
 };
 

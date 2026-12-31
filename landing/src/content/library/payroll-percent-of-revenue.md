@@ -3,10 +3,10 @@ title: "Payroll as a Percent of Revenue for Property Managers — Citata.ai"
 description: "Staff cost as a share of revenue tells you more than doors per manager. How to calculate payroll percent, what range is healthy, and how it moves as you grow."
 headline: "Payroll Percent of Revenue for a Property Management Company"
 dek: "Doors per manager hides the real staff count. Dollars of payroll per dollar of revenue does not."
-published: "2026-10-19"
-updated: "2026-10-19"
+published: "2026-12-31"
+updated: "2026-12-31"
 answer: "Divide your total staff cost (wages plus payroll taxes and benefits) by your total revenue for the same 12 months. Ben White of Ailo puts the industry average staff cost at 40% to 50% of potential revenue, and says well-run firms sit lower. Use one definition every month, so the trend means something, and track it next to doors per manager, not in place of a profit check."
-visible: false
+visible: true
 cluster: "pm-business"
 kind: "data"
 priority: 3

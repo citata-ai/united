@@ -23,10 +23,10 @@ faq:
   - q: "Why should every renter get the same questions?"
     a: "Using the same written questions for everyone is your best record that you treated renters the same. It also makes it easy to compare renters on facts, not on impressions."
 sources:
-  - label: "Cornell LII: 42 U.S. Code 3604, Discrimination in the sale or rental of housing"
-    url: "https://www.law.cornell.edu/uscode/text/42/3604"
-  - label: "California Government Code 12955 (via FindLaw)"
-    url: "https://codes.findlaw.com/ca/government-code/gov-sect-12955/"
+  - label: "U.S. Code (GovInfo): 42 U.S.C. 3604, Discrimination in the sale or rental of housing"
+    url: "https://www.govinfo.gov/link/uscode/42/3604"
+  - label: "California Legislature: Government Code 12955"
+    url: "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=12955"
   - label: "Washington State Legislature: RCW 59.18.255 Source of income"
     url: "https://app.leg.wa.gov/RCW/default.aspx?cite=59.18.255"
 ---
