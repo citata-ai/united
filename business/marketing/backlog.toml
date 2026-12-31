@@ -613,7 +613,7 @@ title = "Research: how often property management marketing vendors re-date their
 demand = "First-party data we already hold in business/marketing/competitors/sitemaps/. Last two weeks: ClearLead 73 and 49 lastmod changes, Goodjuju 65 and 22, with 4 and 3 new URLs. Rater guidelines 2026-12-10 made dates a live topic."
 score = 6
 status = "idea"
-note = "Scout 2026-12-24. A lastmod change is not proof of a fake date: the page may have changed. Report counts only, never call a vendor dishonest. Check a sample of 10 re-dated pages with the Wayback Machine before any claim about visible change. Names are public companies; still put the draft in Asks for Tao before publish (publish rule: names in a new way)."
+note = "Scout 2026-12-24. A lastmod change is not proof of a fake date: the page may have changed. Report counts only, never call a vendor dishonest. Check a sample of 10 re-dated pages with the Wayback Machine before any claim about visible change. Names are public companies; still put the draft in Asks for Tao before publish (publish rule: names in a new way). Scout 2026-12-31: 11th snapshot added. Lastmod changes this week: ClearLead 9, Goodjuju 2, PMW 1, Citant 17, with 0 new URLs at all four. Upkeep Media has a first snapshot only."
 
 [[item]]
 id = "B063"
@@ -631,6 +631,46 @@ hypothesis = "H12"
 kind = "refresh"
 title = "Refresh /library/ai-visibility-tools-property-management: re-check every price and free tier, add free AI citation checks that PM agencies now offer, and our own 2026-12-21 answer counts for 'Is there a free AI visibility audit?'"
 demand = "AI visibility 2026-12-21: pm-how group 0 of 16 answers name or cite us; one pm-how prompt asks for a free AI visibility audit. Page last updated 2026-11-07 (over the 14-day H07 rule). Kihan Marketing (adjacent) now sells a 'free AI citations check' page for property managers."
+score = 7
+status = "idea"
+note = "Scout 2026-12-24. Read each vendor's pricing page in the tick. We sell a free audit too: say so once, plainly, and list it with the same facts as the others. Scout 2026-12-31: score 6 to 7. Upkeep Media (direct) offers a free AI visibility report for property managers (vip.upkeepmedia.com/visibility: ChatGPT, Gemini, Claude, top 3 cities, score out of 100, by email). CiteVantage (real estate agents) offers a free audit page for property managers. Add both."
+
+[[item]]
+id = "B065"
+hypothesis = "H07"
+kind = "refresh"
+title = "Section 8 landlords not paid for December 2026: refresh /guides/section-8-rent-limits/section-8-funding-2027 and the payment standard tracker with the housing authorities that paid late or in part, and what an owner can and cannot do"
+demand = "The live page says 'December payments went out', from a NAHRO note of 2026-12-08. Later news shows exceptions: Columbia Housing, SC (shortfall, rest of December unpaid, News19 2026-12-24) and Jefferson Parish, LA (no December HAP, WWL 2026-12-21; about 1,600 landlords). Chattanooga voted payment standard changes on 2026-12-29."
+score = 9
+status = "idea"
+note = "Scout 2026-12-31. Accuracy fix first: reword the 'went out' line and FAQ. Columbia says full funding resumes in January 2027. 'More than 500 authorities' is a claim by a Jefferson Parish spokesperson, not a HUD count, and a 2025 story used a similar number: do not print it as fact. Wake County NC is late for a different reason (portability paperwork, 16 families): keep it out of the shortfall list. Our 2027-01-29 Category 1 deadline is right (PIH 2026-12 read again 2026-12-31); some summaries say 2027-01-09. Check each authority's own site in the tick. Lease rule: the owner may not end the tenancy because the authority did not pay its share (HAP contract, Part C, section 5(d), as quoted by Columbia Housing)."
+
+[[item]]
+id = "B066"
+hypothesis = "H07"
+kind = "refresh"
+title = "Publish the draft /library/form-1099-for-landlords with the $2,000 threshold: who files what in January 2027 (self-managing landlord, owner with a manager, manager), with a small decision table"
+demand = "Forms for 2026 payments are due from 2027-01-31, and the threshold moved from $600 to $2,000 for payments made after 2025-12-31. The live manager page (1099-forms-for-property-managers) has it; the landlord page is a hidden draft from 2026-10-19 with no amount. Search 2026-12-31 shows 8 vendor guides on this question."
+score = 7
+status = "idea"
+note = "Scout 2026-12-31. Read the IRS instructions for Forms 1099-MISC and 1099-NEC in the tick; vendor guides are leads only. Link both pages to each other. Ship by 2027-01-15 so owners can still act. Do not repeat the manager page: this one is for the owner."
+
+[[item]]
+id = "B067"
+hypothesis = "H07"
+kind = "refresh"
+title = "Update the AI share of owner leads table in /guides/why-owner-leads-are-dropping: Goodjuju now says about 19%, its own GA4 study says 3.4%, Upkeep Media says 1.6%"
+demand = "Our table (read 2026-12-19) stops at 'about 11%'. On 2026-12-31 gogoodjuju.com/property-management-leads/ says about 19% across clients and 3.4% (43 of 1,262 leads, 35 companies) on the same page. This guide is the page AI cites most from our site besides / and /about (3 answers, 2026-12-21)."
+score = 7
+status = "idea"
+note = "Scout 2026-12-31. Say why the numbers differ: the 19% has no sample, dates or method on the page, and earlier Goodjuju text counts Google's AI too. Do not call it a trend or a false claim. Real change plus change note (H07 rule)."
+
+[[item]]
+id = "B068"
+hypothesis = "H03"
+kind = "research"
+title = "Test: can ChatGPT, Gemini and Claude find errors in a property manager's owner statement? One made-up statement with 10 planted errors, 3 engines, 3 runs each, results as k of n"
+demand = "BiggerPockets thread 1324153 (mid-December 2026, 17 replies, 1,185 views): owners ask how to use AI on bills and statements, and one reply warns that AI misses simple list checks. We have owner-statement-how-to-read and monthly-owner-statement-checklist, but no test data."
 score = 6
 status = "idea"
-note = "Scout 2026-12-24. Read each vendor's pricing page in the tick. We sell a free audit too: say so once, plainly, and list it with the same facts as the others."
+note = "Scout 2026-12-31. First-party data that no competitor has. Label the statement as made up; no client data. Publish the file, the prompt and the raw counts. Link from the two statement pages. Use engines we already run in tools/ai-visibility."
