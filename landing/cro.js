@@ -397,16 +397,30 @@ export function redactPiiText(input) {
 }
 
 /**
- * Strip query string and hash from a URL so tokens/emails in URLs are never persisted.
+ * Strip query string and hash from a URL and redact any PII embedded in its path.
  * @param {string} raw
  */
 export function stripUrlQuery(raw) {
   try {
     const parsed = new URL(raw);
-    return `${parsed.origin}${parsed.pathname}`;
+    return `${parsed.origin}${redactPath(parsed.pathname)}`;
   } catch {
-    return raw.split(/[?#]/)[0] ?? "";
+    return redactPath(raw.split(/[?#]/)[0] ?? "");
   }
+}
+
+/**
+ * Safely decode percent-encoding and redact PII (emails, phones, SSNs, cards) in URL path segments.
+ * @param {string} pathname
+ */
+function redactPath(pathname) {
+  let decoded = pathname;
+  try {
+    decoded = decodeURIComponent(pathname);
+  } catch {
+    // Keep original if malformed percent encoding.
+  }
+  return redactPiiText(decoded);
 }
 
 /**
@@ -790,14 +804,20 @@ export async function handleReplay(request, url, env, _ctx, opts = {}) {
     }
   }
 
-  // Layer 2 global atomic IP rate limit (D1) or isolate fallback when D1 is unbound.
-  const d1IpQuota = await checkD1RateLimit(
-    env.CRO_LEDGER,
-    `r:ip:${ipHash}`,
-    REPLAY_IP_RATE_LIMIT,
-    REPLAY_IP_RATE_WINDOW_MS,
-    now,
-  ).catch(() => null);
+  // Layer 2 global atomic IP rate limit (D1). Fail closed (503) if D1 is bound and fails.
+  let d1IpQuota = null;
+  try {
+    d1IpQuota = await checkD1RateLimit(
+      env.CRO_LEDGER,
+      `r:ip:${ipHash}`,
+      REPLAY_IP_RATE_LIMIT,
+      REPLAY_IP_RATE_WINDOW_MS,
+      now,
+    );
+  } catch (err) {
+    console.error(JSON.stringify({ event: "cro_replay_ip_ratelimit_err", err: String(err) }));
+    return jsonResponse({ error: "rate_limit_unavailable" }, 503);
+  }
   if (d1IpQuota) {
     if (!d1IpQuota.allowed) {
       return jsonResponse({ error: "rate_limited" }, 429, undefined, d1IpQuota.retryAfterSec);
@@ -857,13 +877,19 @@ export async function handleReplay(request, url, env, _ctx, opts = {}) {
     return jsonResponse({ error: "session_id_required" }, 400);
   }
   const sidHash = await hashKey(sid, dayKey);
-  const d1SessionQuota = await checkD1RateLimit(
-    env.CRO_LEDGER,
-    `r:sid:${sidHash}`,
-    REPLAY_SESSION_LIMIT,
-    REPLAY_SESSION_WINDOW_MS,
-    now,
-  ).catch(() => null);
+  let d1SessionQuota = null;
+  try {
+    d1SessionQuota = await checkD1RateLimit(
+      env.CRO_LEDGER,
+      `r:sid:${sidHash}`,
+      REPLAY_SESSION_LIMIT,
+      REPLAY_SESSION_WINDOW_MS,
+      now,
+    );
+  } catch (err) {
+    console.error(JSON.stringify({ event: "cro_replay_sid_ratelimit_err", err: String(err) }));
+    return jsonResponse({ error: "rate_limit_unavailable" }, 503);
+  }
   if (d1SessionQuota) {
     if (!d1SessionQuota.allowed) {
       return jsonResponse(
@@ -959,7 +985,7 @@ export async function handleReplay(request, url, env, _ctx, opts = {}) {
 
 /** @param {string} raw */
 function normalizePath(raw) {
-  const clean = raw.split(/[?#]/)[0] ?? "/";
+  const clean = redactPath(raw.split(/[?#]/)[0] ?? "/");
   const prefixed = clean.startsWith("/") ? clean : `/${clean}`;
   return prefixed.replace(/\/{2,}/g, "/").slice(0, 160);
 }

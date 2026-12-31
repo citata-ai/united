@@ -10,8 +10,17 @@ interface Props {
   type?: "website" | "article";
   /** Last content update, YYYY-MM-DD. Shown to crawlers as article:modified_time. */
   modified?: string;
+  /** Disable first-party CRO telemetry on error pages (e.g. 404). */
+  cro?: boolean;
 }
-const { title, description, image = "/og/property-management-v2.jpg", type = "website", modified } = Astro.props;
+const {
+  title,
+  description,
+  image = "/og/property-management-v2.jpg",
+  type = "website",
+  modified,
+  cro = true,
+} = Astro.props;
 import { platforms } from "../data/platforms.ts";
 
 // "Ask AI about Citata.ai" (like propertymanagement.com): each engine opens with a ready question
@@ -180,8 +189,7 @@ const nav = [
     <script type="speculationrules" is:inline>
       {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":"[rel~=nofollow]"}}]},"eagerness":"moderate"}]}
     </script>
-    <!-- First-party cookieless CRO Layer 1 beacon (~1.8 KB gzip, zero cookies). -->
-    <script defer src="/cro/beacon.js"></script>
+    {cro && <script defer src="/cro/beacon.js"></script>}
     <slot name="head" />
   </head>
   <body class="font-sans text-base leading-normal antialiased">
@@ -229,14 +237,16 @@ const nav = [
               <p class="mt-5 font-mono text-[12px] leading-relaxed text-muted">
                 © {new Date().getFullYear()} Citata.ai<br />WarmDevs OÜ, Tallinn<br /><em class="not-italic"><span aria-hidden="true">☀&#xFE0E;</span> Aetas aurea redit</em>
               </p>
-              <button
-                type="button"
-                id="cro-consent-manage"
-                data-cro-consent="manage"
-                class="mt-3 cursor-pointer font-mono text-[11px] tracking-[0.04em] text-muted underline underline-offset-2 hover:text-ink"
-              >
-                Session replay: off (settings)
-              </button>
+              {cro && (
+                <button
+                  type="button"
+                  id="cro-consent-manage"
+                  data-cro-consent="manage"
+                  class="mt-3 cursor-pointer font-mono text-[11px] tracking-[0.04em] text-muted underline underline-offset-2 hover:text-ink"
+                >
+                  Session replay: off (settings)
+                </button>
+              )}
           </div>
           {
             footerCols.map((col) => (
@@ -294,74 +304,78 @@ const nav = [
       />
     </footer>
 
-    <!-- Non-modal consent preference bar for optional masked friction-only replays. Hidden until opened or undecided. -->
-    <aside
-      id="cro-consent-bar"
-      data-cro-consent="bar"
-      role="region"
-      aria-label="Session replay preference"
-      hidden
-      class="fixed right-4 bottom-4 z-40 max-w-sm rounded-md border border-rule-strong bg-page p-4 text-[13px] text-ink"
-    >
-      <p class="leading-snug">
-        Allow masked session replays when a click breaks? Inputs are never recorded.
-      </p>
-      <div class="mt-3 flex flex-wrap gap-2">
-        <button type="button" data-cro-consent="accept" class="btn-secondary cursor-pointer !px-3 !py-1.5 !text-[12px]">
-          Allow replays
-        </button>
-        <button
-          type="button"
-          data-cro-consent="decline"
-          class="cursor-pointer rounded border border-rule-strong bg-parchment px-3 py-1.5 text-[12px] font-medium text-ink transition-colors hover:border-ink"
+    {cro && (
+      <>
+        <!-- Non-modal consent preference bar for optional masked friction-only replays. Hidden until opened or undecided. -->
+        <aside
+          id="cro-consent-bar"
+          data-cro-consent="bar"
+          role="region"
+          aria-label="Session replay preference"
+          hidden
+          class="fixed right-4 bottom-4 z-40 max-w-sm rounded-md border border-rule-strong bg-page p-4 text-[13px] text-ink"
         >
-          No thanks
-        </button>
-      </div>
-    </aside>
+          <p class="leading-snug">
+            Allow masked session replays when a click breaks? Inputs are never recorded.
+          </p>
+          <div class="mt-3 flex flex-wrap gap-2">
+            <button type="button" data-cro-consent="accept" class="btn-secondary cursor-pointer !px-3 !py-1.5 !text-[12px]">
+              Allow replays
+            </button>
+            <button
+              type="button"
+              data-cro-consent="decline"
+              class="cursor-pointer rounded border border-rule-strong bg-parchment px-3 py-1.5 text-[12px] font-medium text-ink transition-colors hover:border-ink"
+            >
+              No thanks
+            </button>
+          </div>
+        </aside>
 
-    <script is:inline>
-      (() => {
-        const bar = document.getElementById("cro-consent-bar");
-        const manage = document.getElementById("cro-consent-manage");
-        if (!bar || !manage) return;
-        const readCookie = () => {
-          for (const part of document.cookie.split(";")) {
-            const idx = part.indexOf("=");
-            if (idx === -1) continue;
-            if (part.slice(0, idx).trim() === "citata_cro_consent") {
-              const val = part.slice(idx + 1).trim();
-              return val === "1" || val === "0" ? val : "";
-            }
-          }
-          return "";
-        };
-        const sync = () => {
-          const val = readCookie();
-          manage.textContent =
-            val === "1" ? "Session replay: on (change)" : "Session replay: off (settings)";
-        };
-        const choose = (val) => {
-          if (window.__citataCro && typeof window.__citataCro.setConsent === "function") {
-            window.__citataCro.setConsent(val);
-          } else {
-            const secure = location.protocol === "https:" ? "; Secure" : "";
-            document.cookie = `citata_cro_consent=${val}; Max-Age=15552000; Path=/; SameSite=Lax${secure}`;
-          }
-          bar.hidden = true;
-          sync();
-        };
-        bar.querySelector('[data-cro-consent="accept"]')?.addEventListener("click", () => choose("1"));
-        bar.querySelector('[data-cro-consent="decline"]')?.addEventListener("click", () => choose("0"));
-        manage.addEventListener("click", () => {
-          bar.hidden = !bar.hidden;
-        });
-        addEventListener("citata:consent-change", () => {
-          bar.hidden = true;
-          sync();
-        });
-        sync();
-      })();
-    </script>
+        <script is:inline>
+          (() => {
+            const bar = document.getElementById("cro-consent-bar");
+            const manage = document.getElementById("cro-consent-manage");
+            if (!bar || !manage) return;
+            const readCookie = () => {
+              for (const part of document.cookie.split(";")) {
+                const idx = part.indexOf("=");
+                if (idx === -1) continue;
+                if (part.slice(0, idx).trim() === "citata_cro_consent") {
+                  const val = part.slice(idx + 1).trim();
+                  return val === "1" || val === "0" ? val : "";
+                }
+              }
+              return "";
+            };
+            const sync = () => {
+              const val = readCookie();
+              manage.textContent =
+                val === "1" ? "Session replay: on (change)" : "Session replay: off (settings)";
+            };
+            const choose = (val) => {
+              if (window.__citataCro && typeof window.__citataCro.setConsent === "function") {
+                window.__citataCro.setConsent(val);
+              } else {
+                const secure = location.protocol === "https:" ? "; Secure" : "";
+                document.cookie = `citata_cro_consent=${val}; Max-Age=15552000; Path=/; SameSite=Lax${secure}`;
+              }
+              bar.hidden = true;
+              sync();
+            };
+            bar.querySelector('[data-cro-consent="accept"]')?.addEventListener("click", () => choose("1"));
+            bar.querySelector('[data-cro-consent="decline"]')?.addEventListener("click", () => choose("0"));
+            manage.addEventListener("click", () => {
+              bar.hidden = !bar.hidden;
+            });
+            addEventListener("citata:consent-change", () => {
+              bar.hidden = true;
+              sync();
+            });
+            sync();
+          })();
+        </script>
+      </>
+    )}
   </body>
 </html>

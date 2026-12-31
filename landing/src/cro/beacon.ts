@@ -352,7 +352,11 @@ declare global {
   const computeInp = () => {
     if (!interactions.size) return 0;
     const sorted = [...interactions.values()].sort((a, b) => b - a);
-    const idx = Math.min(sorted.length - 1, Math.floor(sorted.length / 50));
+    const totalCount =
+      "interactionCount" in performance && typeof performance.interactionCount === "number"
+        ? Math.max(interactions.size, performance.interactionCount)
+        : interactions.size;
+    const idx = Math.min(sorted.length - 1, Math.floor(totalCount / 50));
     return sorted[idx] ?? 0;
   };
 

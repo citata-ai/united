@@ -678,12 +678,79 @@ describe("POST /_r (consented friction-only rrweb replay)", () => {
     expect(Number(fifthSameIp.headers.get("retry-after"))).toBeGreaterThan(0);
   });
 
-  it("scrubs PII helper cleanly", () => {
+  it("scrubs PII helper cleanly, including PII embedded in URL paths", () => {
     expect(redactPiiText("Contact jane.doe@corp.io at (312) 555-0199")).toBe(
       "Contact [redacted-email] at [redacted-phone]",
     );
     expect(sanitizeReplayNode({ href: "https://citata.ai/about?email=a@b.com#top" })).toEqual({
       href: "https://citata.ai/about",
     });
+    expect(
+      sanitizeReplayNode({ href: "https://citata.ai/support/test%40example.com?x=1" }),
+    ).toEqual({
+      href: "https://citata.ai/support/[redacted-email]",
+    });
+  });
+
+  it("redacts PII in path across AE, D1, and R2 and fails closed (503) when D1 rate limit errors", async () => {
+    const { env, aePoints, d1Calls, r2Puts } = mockDeps();
+    const tRes = await handleTelemetry(
+      makeTelemetryRequest({
+        sid: "pii-path-1",
+        path: "/support/test%40example.com",
+        events: [{ t: "pv" }],
+      }),
+      T_URL,
+      env,
+      undefined,
+      { telemetryLimiter: createRateLimiter() },
+    );
+    expect(tRes.status).toBe(204);
+    expect(aePoints[0]?.blobs?.[2]).toBe("/support/[redacted-email]");
+    expect(d1Calls[0]?.args[3]).toBe("/support/[redacted-email]");
+
+    const rRes = await handleReplay(
+      makeReplayRequest({
+        ...validReplayPayload,
+        path: "/support/test@example.com",
+      }),
+      R_URL,
+      env,
+      undefined,
+      { ipLimiter: createRateLimiter(), sessionLimiter: createRateLimiter() },
+    );
+    expect(rRes.status).toBe(202);
+    expect(r2Puts[0]?.key).not.toContain("test@example.com");
+    expect(r2Puts[0]?.body).not.toContain("test@example.com");
+    expect(r2Puts[0]?.body).toContain("/support/[redacted-email]");
+
+    // D1 bound and throwing -> fail closed with 503 instead of bypassing global rate limits
+    const brokenD1Env = {
+      ...env,
+      CRO_LEDGER: {
+        prepare() {
+          return {
+            bind() {
+              return {
+                async run() {
+                  throw new Error("D1 unavailable");
+                },
+                async first() {
+                  throw new Error("D1 unavailable");
+                },
+              };
+            },
+          };
+        },
+      },
+    };
+    const errRes = await handleReplay(
+      makeReplayRequest(validReplayPayload),
+      R_URL,
+      brokenD1Env,
+      undefined,
+      { ipLimiter: createRateLimiter(), sessionLimiter: createRateLimiter() },
+    );
+    expect(errRes.status).toBe(503);
   });
 });

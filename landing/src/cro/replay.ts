@@ -3,9 +3,12 @@
  * Lazy-loaded ONLY after explicit user opt-in (citata_cro_consent=1).
  *
  * Guarantees:
- * - Single start/stop controller: stops + wipes buffer immediately on revoke (including cross-tab)
+ * - Single start/stop controller: stops, wipes buffer, cancels pending captures, and aborts
+ *   any in-flight /_r upload via AbortController immediately on revoke (including cross-tab),
  *   and cleanly restarts if consent is granted again in the same tab.
- * - Preserves Meta (type 4) + FullSnapshot (type 2) so uploaded replays are always playable.
+ * - Re-verifies consent after async gzip compression before invoking fetch().
+ * - Defers snapshot capture by 80ms on friction so rrweb captures the triggering click, and
+ *   keeps a Meta (4) + FullSnapshot (2) with prior interactions even right after a 30s checkout.
  * - Uses slimDOMOptions + inlineImages:false + inlineStylesheet:false + gzip compression
  *   so large pages like /guides fit cleanly inside the 256 KB wire cap (and never uses keepalive
  *   which Chromium rejects above 64 KiB).
@@ -32,6 +35,7 @@ const MAX_UPLOADS_PER_SESSION = 2;
 const MAX_WIRE_BYTES = 240 * 1024;
 const MAX_UNCOMPRESSED_BYTES = 1900 * 1024;
 const MAX_EVENTS_PER_UPLOAD = 450;
+const TRIGGER_SETTLE_MS = 80;
 
 const encoder = new TextEncoder();
 
@@ -53,17 +57,36 @@ const redactPii = (text: string): string =>
       "[redacted-phone]",
     );
 
-/** Keep Meta (type 4) + FullSnapshot (type 2) prefix, plus the newest incremental tail. */
-const compactEvents = (events: RrwebEventLike[], maxEvents: number): RrwebEventLike[] => {
+/**
+ * Keep Meta (type 4) + FullSnapshot (type 2) plus incremental events.
+ * Prefers the newest FullSnapshot that has incremental interactions after it; if a 30s checkout
+ * just happened with no new incrementals yet, falls back to the earlier FullSnapshot in the
+ * 2-segment window so preceding friction interactions are preserved.
+ */
+const compactEvents = (
+  events: RrwebEventLike[],
+  maxEvents: number,
+  preferWithTail = true,
+): RrwebEventLike[] => {
   if (events.length === 0) return [];
-  let snapshotIdx = -1;
-  for (let i = events.length - 1; i >= 0; i -= 1) {
-    if (events[i]?.type === 2) {
-      snapshotIdx = i;
-      break;
+  const snapshots: number[] = [];
+  for (let i = 0; i < events.length; i += 1) {
+    if (events[i]?.type === 2) snapshots.push(i);
+  }
+  if (snapshots.length === 0) return [];
+
+  let snapshotIdx = snapshots[snapshots.length - 1] ?? 0;
+  if (preferWithTail) {
+    for (let s = snapshots.length - 1; s >= 0; s -= 1) {
+      const idx = snapshots[s] ?? 0;
+      const hasIncremental = events.slice(idx + 1).some((ev) => ev.type === 3);
+      if (hasIncremental) {
+        snapshotIdx = idx;
+        break;
+      }
     }
   }
-  if (snapshotIdx === -1) return [];
+
   const startIdx =
     snapshotIdx > 0 && events[snapshotIdx - 1]?.type === 4 ? snapshotIdx - 1 : snapshotIdx;
   const header = events.slice(startIdx, snapshotIdx + 1);
@@ -89,6 +112,8 @@ let stopRecording: (() => void) | undefined;
 let active = false;
 let uploads = 0;
 let lastUploadAt = 0;
+const pendingTimers = new Set<ReturnType<typeof setTimeout>>();
+const inFlight = new Set<AbortController>();
 
 const onFriction = (event: Event) => {
   if (!active || !hasConsent() || uploads >= MAX_UPLOADS_PER_SESSION) return;
@@ -100,57 +125,81 @@ const onFriction = (event: Event) => {
   const reason = detail?.reason;
   if (reason !== "rage_click" && reason !== "dead_click" && reason !== "js_error") return;
 
-  const candidateEvents = compactEvents(segments.flat(), MAX_EVENTS_PER_UPLOAD);
-  if (candidateEvents.length === 0) return;
-
-  const cro = window.__citataCro;
-  const basePayload = {
-    sid: detail?.sid || cro?.sid || "",
-    path: detail?.path || location.pathname,
-    reason,
-    ref: detail?.ref || cro?.ref || "",
-    utm_source: detail?.utm || cro?.utm || "",
-    vw: innerWidth,
-    doc_h: Math.max(document.documentElement.scrollHeight, innerHeight),
-    device_class: innerWidth < 768 ? "mobile" : innerWidth < 1024 ? "tablet" : "desktop",
-    meta: { maskAllInputs: true, rrweb: true },
-  };
-
   uploads += 1;
   lastUploadAt = now;
 
-  void (async () => {
-    const latestOnly = compactEvents(segments[segments.length - 1] ?? [], MAX_EVENTS_PER_UPLOAD);
-    const snapshotOnly = compactEvents(latestOnly, 2);
-    const attempts = [candidateEvents, latestOnly, snapshotOnly];
+  // Defer 80ms so rrweb's bubble-phase listener captures the triggering click before snapshotting.
+  const timer = setTimeout(() => {
+    pendingTimers.delete(timer);
+    if (!active || !hasConsent()) return;
 
-    for (const evs of attempts) {
-      if (evs.length === 0) continue;
-      const rawBytes = new Uint8Array(
-        encoder.encode(JSON.stringify({ ...basePayload, events: evs })),
-      );
-      if (rawBytes.byteLength > MAX_UNCOMPRESSED_BYTES) continue;
+    const candidateEvents = compactEvents(segments.flat(), MAX_EVENTS_PER_UPLOAD, true);
+    if (candidateEvents.length === 0) return;
 
-      const compressed = await gzipBytes(rawBytes);
-      const wireBody: Uint8Array<ArrayBuffer> = compressed ?? rawBytes;
-      if (wireBody.byteLength > MAX_WIRE_BYTES) continue;
+    const cro = window.__citataCro;
+    const basePayload = {
+      sid: detail?.sid || cro?.sid || "",
+      path: detail?.path || location.pathname,
+      reason,
+      ref: detail?.ref || cro?.ref || "",
+      utm_source: detail?.utm || cro?.utm || "",
+      vw: innerWidth,
+      doc_h: Math.max(document.documentElement.scrollHeight, innerHeight),
+      device_class: innerWidth < 768 ? "mobile" : innerWidth < 1024 ? "tablet" : "desktop",
+      meta: { maskAllInputs: true, rrweb: true },
+    };
 
-      const headers: Record<string, string> = {
-        "Content-Type": "application/json",
-        "X-CRO-Consent": "1",
-      };
-      if (compressed) headers["Content-Encoding"] = "gzip";
+    const controller = new AbortController();
+    inFlight.add(controller);
 
-      // Do NOT set keepalive: Chromium rejects keepalive bodies above 64 KiB.
-      await fetch("/_r", {
-        method: "POST",
-        credentials: "same-origin",
-        headers,
-        body: wireBody,
-      }).catch(() => {});
-      return;
-    }
-  })();
+    void (async () => {
+      try {
+        const latestOnly = compactEvents(
+          segments[segments.length - 1] ?? [],
+          MAX_EVENTS_PER_UPLOAD,
+          false,
+        );
+        const snapshotOnly = compactEvents(latestOnly, 2, false);
+        const attempts = [candidateEvents, latestOnly, snapshotOnly];
+
+        for (const evs of attempts) {
+          if (!active || !hasConsent() || controller.signal.aborted) return;
+          if (evs.length === 0) continue;
+
+          const rawBytes = new Uint8Array(
+            encoder.encode(JSON.stringify({ ...basePayload, events: evs })),
+          );
+          if (rawBytes.byteLength > MAX_UNCOMPRESSED_BYTES) continue;
+
+          const compressed = await gzipBytes(rawBytes);
+          // Re-verify consent AFTER async gzip before transmitting any bytes.
+          if (!active || !hasConsent() || controller.signal.aborted) return;
+
+          const wireBody: Uint8Array<ArrayBuffer> = compressed ?? rawBytes;
+          if (wireBody.byteLength > MAX_WIRE_BYTES) continue;
+
+          const headers: Record<string, string> = {
+            "Content-Type": "application/json",
+            "X-CRO-Consent": "1",
+          };
+          if (compressed) headers["Content-Encoding"] = "gzip";
+
+          // Do NOT set keepalive: Chromium rejects keepalive bodies above 64 KiB.
+          await fetch("/_r", {
+            method: "POST",
+            credentials: "same-origin",
+            headers,
+            body: wireBody,
+            signal: controller.signal,
+          }).catch(() => {});
+          return;
+        }
+      } finally {
+        inFlight.delete(controller);
+      }
+    })();
+  }, TRIGGER_SETTLE_MS);
+  pendingTimers.add(timer);
 };
 
 const start = () => {
@@ -168,8 +217,7 @@ const start = () => {
       if (!current) return;
       current.push(event as RrwebEventLike);
       if (current.length > MAX_EVENTS_PER_UPLOAD) {
-        const compacted = compactEvents(current, MAX_EVENTS_PER_UPLOAD);
-        segments[segments.length - 1] = compacted;
+        segments[segments.length - 1] = compactEvents(current, MAX_EVENTS_PER_UPLOAD, false);
       }
     },
     checkoutEveryNms: 30_000,
@@ -215,6 +263,10 @@ const start = () => {
 const stop = () => {
   if (!active) return;
   active = false;
+  for (const t of pendingTimers) clearTimeout(t);
+  pendingTimers.clear();
+  for (const ac of inFlight) ac.abort();
+  inFlight.clear();
   stopRecording?.();
   stopRecording = undefined;
   segments = [];
