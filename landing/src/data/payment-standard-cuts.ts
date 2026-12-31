@@ -1,9 +1,10 @@
 // Housing authority payment standard cuts and voucher freezes, 2025–2026 (backlog B019, hypothesis H01).
 // One row = one change that the source states. Agents read each source on 2026-10-22; rows 24-26 on 2026-11-28 (B035).
+// Chattanooga row read again 2026-12-31 (B065). `checked` is the last date all rows were read.
 // Add a row only with a housing authority notice, board record or local news report that states it.
 
 export const published = "2026-10-22";
-export const updated = "2026-12-15";
+export const updated = "2026-12-31";
 export const checked = "2026-12-15";
 
 export interface Cut {
@@ -345,15 +346,14 @@ export const cuts: Cut[] = [
     kind: "cut",
     paused: false,
     action:
-      "Lower payment standards, because of a $2.4 million shortfall. The report does not give the new % of FMR.",
-    start: "2026-12-01",
-    appliesTo:
-      "Voucher holders who move. Families who stay in their homes have until December 2028, unless HUD approves earlier implementation.",
+      "The board voted on 2026-12-29 to change payment standards, because of a possible $3 million shortfall. Median effect: about $200 more rent for the family, by ZIP code. The report does not give the new % of FMR. In November, the Times Free Press reported a first cut from 2026-12-01 for families who move (2026-11-14).",
+    start: "Second quarter of 2027",
+    appliesTo: "About 1,500 of more than 3,300 voucher families. Notices go out in January 2027.",
     sourceLabel:
-      "Chattanooga Times Free Press: housing vouchers could cover less rent starting Dec. 1 amid $2.4 million shortfall (2026-11-14)",
-    sourceShort: "Times Free Press, 2026-11-14",
+      "Local 3 News: Chattanooga Housing Authority approves voucher rent increases to address $3M budget shortfall (December 2026)",
+    sourceShort: "Local 3 News, December 2026",
     sourceUrl:
-      "https://www.timesfreepress.com/news/2026/nov/14/chattanooga-housing-vouchers-could-cover-less-rent-starting-dec-1-amid-2-4-million-shortfall/",
+      "https://www.local3news.com/local-news/chattanooga-housing-authority-approves-voucher-rent-increases-to-address-3m-budget-shortfall/article_c8bf44dc-5164-40f2-9662-6d7293505b89.html",
   },
   {
     pha: "Decatur Housing Authority (DHA)",

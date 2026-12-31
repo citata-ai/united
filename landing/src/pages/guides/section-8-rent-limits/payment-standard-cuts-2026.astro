@@ -20,11 +20,17 @@ const fm = {
   dek: "Which housing authorities pay less than before, from when, and for which tenants.",
   published,
   updated,
-  answer: `Yes, Section 8 keeps paying landlords in January 2027: a second stopgap law (${stopgap.bill}, signed ${stopgap.signed}) funds HUD at 2026 rates through ${stopgap.end}. But many housing authorities now pay less than before, because their 2026 HUD funding does not cover the full cost of all vouchers. ${hud.answer} We list ${cuts.length} housing authorities with a sourced change: ${lowered} lowered the payment standard, ${proposed} proposed a cut, and ${paused} stopped or paused new vouchers (some did both). For a tenant who stays in the unit, the housing authority can apply a cut no earlier than 2 years after it starts, with 12 months' written notice (24 CFR 982.505).`,
+  changes: [
+    {
+      date: "2026-12-31",
+      note: "Chattanooga: added the board vote of 2026-12-29. January answer: added that two housing authorities still owed December 2026 payments. The other rows were last read on 2026-12-15.",
+    },
+  ],
+  answer: `Yes, Section 8 is funded for January 2027: a second stopgap law (${stopgap.bill}, signed ${stopgap.signed}) funds HUD at 2026 rates through ${stopgap.end}. But many housing authorities now pay less than before, because their 2026 HUD funding does not cover the full cost of all vouchers. ${hud.answer} We list ${cuts.length} housing authorities with a sourced change: ${lowered} lowered the payment standard, ${proposed} proposed a cut, and ${paused} stopped or paused new vouchers (some did both). For a tenant who stays in the unit, the housing authority can apply a cut no earlier than 2 years after it starts, with 12 months' written notice (24 CFR 982.505).`,
   faq: [
     {
       q: "Will Section 8 pay landlords in January 2027?",
-      a: `Yes. The first stopgap (${stopgap.firstLaw}) ended on ${stopgap.firstEnd}. The Senate passed a second stopgap ${stopgap.senateVote} on ${stopgap.firstEnd}, and the President signed it (${stopgap.bill}) on ${stopgap.signed}. It funds HUD at 2026 rates and conditions through ${stopgap.end}, and it has no new rule for Housing Choice Vouchers. A housing authority in shortfall can still cut payment standards or stop new vouchers. Congress must act again by ${stopgap.end}.`,
+      a: `Yes, the money is in law, but a housing authority in shortfall can pay late. The first stopgap (${stopgap.firstLaw}) ended on ${stopgap.firstEnd}. The Senate passed a second stopgap ${stopgap.senateVote} on ${stopgap.firstEnd}, and the President signed it (${stopgap.bill}) on ${stopgap.signed}. It funds HUD at 2026 rates and conditions through ${stopgap.end}, and it has no new rule for Housing Choice Vouchers. A housing authority in shortfall can still cut payment standards or stop new vouchers. Congress must act again by ${stopgap.end}.`,
     },
     {
       q: "Why are housing authorities cutting Section 8 payment standards?",
@@ -116,7 +122,11 @@ const headings = [
     <strong>Yes, until {stopgap.end}.</strong> On {stopgap.signed} the President signed a second stopgap law,
     {stopgap.bill} (<a href={stopgap.source.url}>White House</a>). It funds HUD at 2026 rates and under the terms of the
     first stopgap ({stopgap.firstLaw}) through {stopgap.end} (<a href={stopgap.summary.url}>House Appropriations
-    Committee summary</a>). Housing authorities keep paying HAP under current contracts.
+    Committee summary</a>). That is money for HAP under current contracts, not a promise of an on-time payment.
+  </p>
+  <p>
+    Two housing authorities still owed December 2026 HAP in late December: Columbia Housing (SC) and Jefferson Parish (LA).
+    See <a href="/guides/section-8-rent-limits/section-8-funding-2027#december">who did not pay and what an owner can do</a>.
   </p>
   <ul>
     <li><strong>{stopgap.firstEnd}.</strong> The first stopgap ended. The Senate passed the second one {stopgap.senateVote} that evening (<a href={stopgap.vote.url}>Government Executive</a>).</li>
