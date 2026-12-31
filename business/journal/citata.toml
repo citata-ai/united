@@ -647,3 +647,11 @@ kind = "site"
 title = "Guide: New landlord laws in 2027, refreshed to 8 states, San Francisco and HUD (B048)"
 ref = "https://citata.ai/guides/landlord-laws-2027"
 result = "7 to 17 rules, 14 of them start 2027-01-01. Illinois, San Francisco, Colorado and Virginia read in primary text. H07-E14. On stage."
+
+[[entry]]
+date = "2026-12-31"
+side = "internal"
+kind = "site"
+title = "Section 8 funding 2027 guide: December 2026 HAP status corrected, late HAP steps for owners (B065)"
+ref = "https://citata.ai/guides/section-8-rent-limits/section-8-funding-2027"
+result = "2 housing authorities with unpaid December HAP listed, owner rules from the HAP contract and 24 CFR, Chattanooga vote added to the tracker. H07-E15. On stage."

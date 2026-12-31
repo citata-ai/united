@@ -1,0 +1,21 @@
+# CRO log for citata.ai.
+# Every diagnostic pass, friction fix, and future experiment records one entry here.
+
+[status]
+site = "citata.ai"
+tier = 0
+active_splits = 0
+baseline_started = "2026-12-31"
+first_readout_after = "2027-01-14"
+earliest_ab_split_date = "2027-03-01"
+
+[[entries]]
+id = "cro-2026-12-31-layer1-baseline"
+date = "2026-12-31"
+tier = 0
+kind = "instrumentation"
+state = "pending_deploy"
+pages = ["/", "/guides", "/property-management"]
+summary = "Instrument 100% OSS CRO Layer 1 (CF Analytics Engine citata_cro_events + D1 citata_cro_ledger + consented friction-only MIT rrweb in R2 citata-cro-replays) with Tier 0 enforced."
+hypothesis = "Measure real scroll drop-off (especially /guides and /property-management), rage/dead clicks, CWV, and AI-referral conversions without splitting low traffic or adding third-party SaaS."
+next_action = "After 14 days of live data, pull SQL + rendered heatmaps for /, /guides, and /property-management and propose 1-2 friction fixes for Tao."

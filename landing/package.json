@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build && node scripts/nofollow.mjs && node scripts/markdown.mjs && bun build dist/mechanism/live.js --minify --target=browser --allow-overwrite --outfile=dist/mechanism/live.js",
+    "build": "astro build && node scripts/nofollow.mjs && node scripts/markdown.mjs && bun build dist/mechanism/live.js --minify --target=browser --allow-overwrite --outfile=dist/mechanism/live.js && bun build src/cro/beacon.ts --minify --target=browser --outfile=dist/cro/beacon.js && bun build src/cro/replay.ts --minify --target=browser --format=esm --outfile=dist/cro/replay.js",
     "preview": "astro preview --port 4321",
     "check": "astro check",
     "typecheck": "astro check",
@@ -12,6 +12,7 @@
     "indexnow": "node scripts/indexnow.mjs"
   },
   "dependencies": {
+    "@rrweb/record": "2.4.2",
     "@tailwindcss/vite": "4.3.3",
     "astro": "7.4.0",
     "tailwindcss": "4.3.3"

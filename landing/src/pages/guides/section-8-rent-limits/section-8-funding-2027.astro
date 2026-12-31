@@ -3,6 +3,7 @@
 // Facts read 2026-10-28 from CRS R49341, HUD Notices PIH 2026-12 (Rev. 2) and PIH 2026-25, the HUD 2026 Budget
 // Management Letter, 24 CFR 982.454 and NAHRO (2026-10-19). Second stopgap (H.R. 1520) added 2026-12-15 (B046).
 // B052 (2026-12-18): FY2027 AAFs (FR 2026-25534), 2027 OCAFs (FR 2026-25220), December HAP status and CR read from NAHRO.
+// B065 (2026-12-31): December 2026 HAP not paid in full at two housing authorities; HAP contract form HUD-52641 (10/2026) read.
 // Refresh when Congress passes full-year FY2027 THUD funding.
 // Rules: answer first, ASD-STE100, sources, no legal advice, Fair Housing (no text about who should rent where).
 import Guide from "../../../layouts/Guide.astro";
@@ -12,7 +13,7 @@ import { hud, stopgap } from "../../../data/payment-standard-cuts.ts";
 
 const path = "/guides/section-8-rent-limits/section-8-funding-2027";
 const published = "2026-10-28";
-const checked = "2026-12-18";
+const checked = "2026-12-31";
 
 const s = {
   crs: {
@@ -39,6 +40,34 @@ const s = {
     label: "NAHRO: HUD December HCV Housing Assistance Payments status (2026-12-08)",
     url: "https://www.nahro.org/news/hud-december-hcv-housing-assistance-payments-status/",
   },
+  state: {
+    label: "The State (via Yahoo): Some Columbia tenants facing holiday eviction because of housing authority delay (2026-12-23)",
+    url: "https://www.yahoo.com/news/us/articles/columbia-tenants-facing-holiday-eviction-110000067.html",
+  },
+  wltx: {
+    label: "WLTX News19 (via Yahoo): Columbia Housing's Section 8 payment delays (2026-12-24)",
+    url: "https://www.yahoo.com/news/us/articles/columbia-housings-section-8-payment-002145301.html",
+  },
+  wwl: {
+    label: "WWL Louisiana (via Yahoo): Federal funding shortfall delays Jefferson Parish's housing voucher payments (2026-12-21)",
+    url: "https://www.yahoo.com/news/us/articles/federal-funding-shortfall-sets-back-233022154.html",
+  },
+  wwlFirst: {
+    label: "WWL Louisiana (via Yahoo): Jefferson Parish housing voucher payments delayed (2026-12-19)",
+    url: "https://www.yahoo.com/news/us/articles/jefferson-parish-housing-voucher-payments-035205505.html",
+  },
+  hapForm: {
+    label: "HUD: form HUD-52641, Housing Assistance Payments Contract (10/2026)",
+    url: "https://www.hud.gov/sites/default/files/OCHCO/documents/52641ENG.pdf",
+  },
+  cfr451: {
+    label: "eCFR: 24 CFR 982.451, housing assistance payments contract",
+    url: "https://www.ecfr.gov/current/title-24/subtitle-B/chapter-IX/part-982/subpart-J/section-982.451",
+  },
+  cfr310: {
+    label: "Cornell LII: 24 CFR 982.310, owner termination of tenancy",
+    url: "https://www.law.cornell.edu/cfr/text/24/982.310",
+  },
   aaf: {
     label: "Federal Register: Section 8 HAP Program, Annual Adjustment Factors, FY2027 (2026-25534, 2026-12-16)",
     url: "https://www.federalregister.gov/documents/2026/12/16/2026-25534/section-8-housing-assistance-payments-program-annual-adjustment-factors-fiscal-year-2027",
@@ -64,13 +93,19 @@ const bn = (m: number) => `$${(m / 1000).toFixed(3)} billion`;
 const fm = {
   title: "Will Section 8 Keep Paying Landlords in 2027? — Citata.ai",
   description:
-    `Section 8 funding for FY2027: a second stopgap law pays HUD at 2026 rates to ${stopgap.end}. What a housing authority in shortfall may do, and what it means for HAP payments.`,
+    `Section 8 funding for FY2027: a second stopgap law pays HUD at 2026 rates to ${stopgap.end}. Two housing authorities still owed December HAP. What an owner can do.`,
   headline: "Will Section 8 Keep Paying Landlords in 2027?",
   dek: "FY2027 voucher funding is not final. Here is what is in law now, and the rules for a shortfall.",
   published,
   updated: checked,
+  changes: [
+    {
+      date: "2026-12-31",
+      note: "Corrected the December 2026 payment status. The page said that December payments went out. News reports show that Columbia Housing (SC) paid only part and Jefferson Parish (LA) paid none. Added a section on what an owner can and cannot do when HAP is late.",
+    },
+  ],
   answer:
-    `Yes for now, but full-year money for 2027 is not final. A second stopgap law (${stopgap.bill}, signed ${stopgap.signed}) funds HUD at 2026 rates and conditions through ${stopgap.end}, so housing authorities keep paying HAP under current contracts. A housing authority can end a HAP contract for lack of money only if it finds the funding insufficient under HUD rules (24 CFR 982.454), and HUD says preventing such terminations is its highest priority. The real risk for landlords is slower: fewer new vouchers and lower payment standards at housing authorities that run short.`,
+    `Yes for now, but full-year money for 2027 is not final. A second stopgap law (${stopgap.bill}, signed ${stopgap.signed}) funds HUD at 2026 rates and conditions through ${stopgap.end}, so there is money in law for HAP under current contracts. But a housing authority that runs short can pay late: in December 2026, Columbia Housing (SC) paid only part and Jefferson Parish (LA) paid none, by news reports of 2026-12-21 to 2026-12-24. A housing authority can end a HAP contract for lack of money only if it finds the funding insufficient under HUD rules (24 CFR 982.454), and HUD says preventing such terminations is its highest priority. The real risk for landlords is slower: fewer new vouchers and lower payment standards at housing authorities that run short.`,
   faq: [
     {
       q: "Is Section 8 funded for 2027?",
@@ -78,7 +113,15 @@ const fm = {
     },
     {
       q: "Did housing authorities get December 2026 HAP money?",
-      a: "Yes, in most cases. HUD told NAHRO that all December HAP \"should be in housing agency accounts\", with exceptions where a shortfall came up recently or where a housing authority disputes the amount (NAHRO, 2026-12-08).",
+      a: "Most should have, but not all. HUD told NAHRO that all December HAP \"should be in housing agency accounts\", with exceptions for a recent shortfall or a disputed amount (NAHRO, 2026-12-08). Later news shows two housing authorities that still owed December HAP: Columbia Housing, SC (WLTX, 2026-12-24) and Jefferson Parish, LA (WWL, 2026-12-21).",
+    },
+    {
+      q: "Can I evict a Section 8 tenant because the housing authority did not pay HAP?",
+      a: "No. Under 24 CFR 982.310(b), a missed housing authority payment is not a lease violation, and the owner may not end the tenancy for it during the lease term. The tenant does not owe the housing authority's share. The tenant still owes the tenant share.",
+    },
+    {
+      q: "Does the housing authority owe me a late fee on late HAP?",
+      a: "Sometimes. The HAP contract gives a penalty after the first two calendar months if local practice and law allow it, you charge it to assisted and unassisted tenants, and you charge it for late tenant rent. No penalty is due if HUD determines that the cause was beyond the housing authority's control (form HUD-52641, Part B, section 7).",
     },
     {
       q: "Do the FY2027 Annual Adjustment Factors raise my voucher rent?",
@@ -105,11 +148,13 @@ const fm = {
       a: "It asked for $35.565 billion for voucher renewals, and language to stop reissuing vouchers on turnover except in some cases (CRS R49341). The House committee bill (H.R. 9170) gives $35.453 billion and does not include that limit.",
     },
   ],
-  sources: [stopgap.source, stopgap.summary, s.nahroCr, s.nahroHap, s.aaf, s.ocaf, s.crs, hud.notice, s.pih25, hud.source, s.cfr454, s.cfr453, src.cfr505, s.nahro],
+  sources: [stopgap.source, stopgap.summary, s.nahroCr, s.nahroHap, s.state, s.wltx, s.wwl, s.wwlFirst, s.hapForm, s.cfr451, s.cfr310, s.aaf, s.ocaf, s.crs, hud.notice, s.pih25, hud.source, s.cfr454, s.cfr453, src.cfr505, s.nahro],
 };
 
 const headings = [
   { depth: 2, slug: "status", text: `FY2027 Section 8 funding status on ${checked}` },
+  { depth: 2, slug: "december", text: "Which housing authorities did not pay December 2026 HAP?" },
+  { depth: 2, slug: "late-hap", text: "What can an owner do when HAP is late?" },
   { depth: 2, slug: "numbers", text: "FY2027 voucher funding: request, House bill, 2026 level" },
   { depth: 2, slug: "factors", text: "2027 rent factors: AAF, OCAF and the renewal factor" },
   { depth: 2, slug: "hap", text: "Can a housing authority stop HAP payments?" },
@@ -126,7 +171,7 @@ const headings = [
   headings={headings}
   section={{ name: "Section 8 rent limits", href: "/guides/section-8-rent-limits", note: "HUD FY2027 data for landlords" }}
   about={["Section 8 Housing Choice Voucher program", "Housing assistance payment", "United States federal budget"]}
-  method={`How we made this page: AI agents read the CRS report, the HUD and Federal Register notices, NAHRO and the regulation linked below, and we quote them. Last checked ${checked}. Congress can change FY2027 funding at any time; we refresh this page when it does. This page is not legal advice.`}
+  method={`How we made this page: AI agents read the CRS report, the HUD and Federal Register notices, NAHRO, local news reports and the regulations linked below, and we quote them. Last checked ${checked}. Congress can change FY2027 funding at any time; we refresh this page when it does. This page is not legal advice.`}
 >
   <h2 id="status">FY2027 Section 8 funding status on {checked}</h2>
   <p>
@@ -141,9 +186,8 @@ const headings = [
     says the law gives "greater near-term stability" but "does not resolve final HUD funding levels".
   </p>
   <p>
-    December payments went out. HUD told NAHRO that all December 2026 HAP "should be in housing agency accounts". The
-    exceptions: a housing authority with a recent shortfall, or one that disputes the amount (<a href={s.nahroHap.url}>NAHRO,
-    2026-12-08</a>).
+    A stopgap law does not mean that every landlord gets paid on time. Some landlords still waited for December 2026 HAP
+    in the week before Christmas. See <a href="#december">the two housing authorities we found</a>.
   </p>
   <ul>
     <li><strong>House.</strong> The House Appropriations Committee approved its FY2027 HUD bill, H.R. 9170, on 2026-06-03 (CRS).</li>
@@ -151,6 +195,60 @@ const headings = [
     <li><strong>New Congress.</strong> The 119th Congress ends in early January. The 120th Congress meets on 2027-01-03 and must finish FY2027 HUD funding (NAHRO).</li>
     <li><strong>Next step.</strong> Congress must act by {stopgap.end}: a full-year bill or a third stopgap.</li>
   </ul>
+
+  <h2 id="december">Which housing authorities did not pay December 2026 HAP?</h2>
+  <p>
+    We found two housing authorities with December 2026 HAP still unpaid in news reports of 2026-12-21 to 2026-12-24.
+    Both blame a federal funding shortfall. We found no later report that either one paid the rest.
+  </p>
+  <table>
+    <thead>
+      <tr><th>Housing authority</th><th>December 2026 status</th><th>What it says comes next</th><th>Source</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Columbia Housing, Columbia, SC</td>
+        <td>Paid in part. Some payments came in during the month, others did not.</td>
+        <td>"Full program funding will resume January 2027." It pays the rest of December when HUD sends the money.</td>
+        <td><a href={s.state.url}>The State, 2026-12-23</a>; <a href={s.wltx.url}>WLTX, 2026-12-24</a></td>
+      </tr>
+      <tr>
+        <td>Jefferson Parish Housing Services Development District, LA</td>
+        <td>No December HAP paid.</td>
+        <td>It asked HUD for more money, and the request is under review. It gave no payment date.</td>
+        <td><a href={s.wwlFirst.url}>WWL, 2026-12-19</a>; <a href={s.wwl.url}>WWL, 2026-12-21</a></td>
+      </tr>
+    </tbody>
+  </table>
+  <p>
+    This list is not complete. On 2026-12-08, HUD told NAHRO that all December HAP "should be in housing agency accounts".
+    HUD named two exceptions: a recent shortfall, or a housing authority that disputes the amount
+    (<a href={s.nahroHap.url}>NAHRO</a>). We found no HUD list of housing authorities that paid late.
+  </p>
+  <p>
+    Housing authorities can apply for 2026 shortfall money until 2027-01-29 (<a href={hud.notice.url}>Notice PIH
+    2026-12</a>). HUD does not promise that the money covers every shortfall.
+  </p>
+
+  <h2 id="late-hap">What can an owner do when HAP is late?</h2>
+  <p>
+    An owner with late HAP has a claim against the housing authority, not against the tenant. The HAP contract says the
+    housing authority must pay "at the beginning of each month" and "promptly when due"
+    (<a href={s.hapForm.url}>form HUD-52641</a>, Part B, section 7).
+  </p>
+  <ul>
+    <li><strong>Do not end the tenancy for it.</strong> A missed HAP "is not a violation of the lease". During the lease term, the owner may not terminate the tenancy for it (<a href={s.cfr310.url}>24 CFR 982.310(b)</a>).</li>
+    <li><strong>Do not bill the tenant for the HAP share.</strong> The family "is not responsible" for that part of the rent (<a href={s.cfr451.url}>24 CFR 982.451(b)</a>). You must return any excess rent to the tenant.</li>
+    <li><strong>Collect the tenant share as usual.</strong> The tenant still owes the tenant share under the lease.</li>
+    <li><strong>Ask in writing.</strong> Ask for the unpaid amount per unit, the reason, and the expected date. Ask if the housing authority applied for HUD shortfall money.</li>
+    <li><strong>Check the late penalty.</strong> After the first two calendar months of the contract, the housing authority owes a penalty if three things are true. Local practice and law allow it, you charge it to assisted and unassisted tenants, and you charge it for late tenant rent.</li>
+    <li><strong>Know the limit.</strong> The housing authority owes no penalty if HUD determines that the cause was beyond its control. A federal shortfall can lead to that answer.</li>
+    <li><strong>Keep the unit in compliance.</strong> An owner who breaks the HAP contract can lose the right to payment.</li>
+  </ul>
+  <p>
+    Property managers: tell the owner before the owner statement goes out. Show the unpaid HAP as a housing authority
+    balance, not as tenant debt. For a large unpaid balance, ask a landlord-tenant attorney in your state.
+  </p>
 
   <h2 id="numbers">FY2027 voucher funding: request, House bill, 2026 level</h2>
   <p>

@@ -1,0 +1,70 @@
+# CRO taste and statistical guardrail contract for citata.ai.
+# Spec: /root/TAO/Allspark/wiki/research/agentic-cro-heatmaps-ab-testing-2026-12.md
+
+[identity]
+site = "citata.ai"
+design_source = "brand/DESIGN.md"
+voice_source = "brand/VOICE.md"
+tokens_source = "landing/src/styles/global.css"
+
+[traffic_policy]
+# Tier 0 enforced strictly for the first 60 days while <400 monthly visits.
+# No 50/50 A/B splits, no ab_* bucketing cookies, only Diagnose -> Fix.
+active_tier = 0
+start_date = "2026-12-31"
+earliest_split_date = "2027-03-01"
+min_days_before_split = 60
+min_monthly_visits_for_split = 400
+allow_ab_splits = false
+default_experiment_id = "tier0"
+default_variant = "control"
+
+[telemetry]
+stack = "oss-layer1-cloudflare"
+analytics_engine_dataset = "citata_cro_events"
+ai_traffic_dataset = "citata_ai_traffic"
+d1_ledger = "citata_cro_ledger"
+r2_replay_bucket = "citata-cro-replays"
+r2_replay_prefix = "replays/"
+r2_replay_retention_days = 30
+beacon_max_gzip_bytes = 3000
+replay_requires_cookie_consent = true
+replay_friction_only = true
+replay_mask_all_inputs = true
+
+[allowed_mutations]
+# Slots an agent may propose changes for after reviewing heatmaps and scroll data.
+copy_slots = [
+  "cta-hero-audit",
+  "cta-hero-how",
+  "cta-audit-bottom",
+  "cta-pm-hero-audit",
+  "cta-pm-hero-case-study",
+  "cta-guides-section8",
+]
+layout_moves = [
+  "reorder-sections",
+  "compact-guides-catalog",
+  "raise-cta-position",
+]
+tracked_pages = ["/", "/guides", "/property-management"]
+
+[invariants]
+forbid_token_edits = ["brand/DESIGN.md", "brand/VOICE.md", "landing/src/styles/global.css"]
+forbid_raw_hex_in_variants = true
+forbid_new_fonts = true
+forbid_off_origin_cro_scripts = true
+max_lcp_regression_ms = 150
+max_cls = 0.05
+
+[forbidden_patterns]
+# Taste rules from brand/DESIGN.md and brand/VOICE.md.
+no_entry_popups = true
+no_exit_intent_modals = true
+no_fake_urgency_timers = true
+no_unsourced_metrics = true
+no_pure_white_or_black = true
+no_lapis_or_ink_buttons = true
+no_hype_or_fear_copy = true
+no_dark_pattern_consent = true
+keep_editorial_parchment_palette = true
