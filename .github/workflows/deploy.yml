@@ -7,8 +7,7 @@
 name: deploy
 
 on:
-  push:
-    branches: [stage, main]
+  # Automated pushes now deploy via cosmobox site-cd (.husky/pre-push + site.toml).
   workflow_dispatch:
 
 concurrency:

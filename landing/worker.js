@@ -1,26 +1,59 @@
 /**
  * citata-landing: serve the static site; send www.citata.ai to citata.ai (301);
- * record AI traffic (AI crawlers and AI referrals) to Analytics Engine and logs.
+ * record AI traffic (AI crawlers and AI referrals) to Analytics Engine and logs;
+ * ingest first-party CRO Layer 1 telemetry (POST /_t) and consented friction-only
+ * rrweb replays (POST /_r).
  * On stage (CITATA_STAGE != "prod", e.g. stage.citata.ai) and on *.workers.dev add a noindex
- * header and do not record traffic. Deployed by Alchemy (alchemy.run.ts); wrangler.jsonc is the
- * old interim path.
+ * header and do not record prod AI traffic. Deployed by Alchemy (alchemy.run.ts); wrangler.jsonc
+ * is the old interim path.
  */
 import { classify, isTracked } from "./ai-traffic.js";
+import { appendVary, handleReplay, handleTelemetry, redactPath } from "./cro.js";
 import { foldedMetros } from "./section8-folded.js";
 
 /**
  * @typedef {{ writeDataPoint(p: { blobs?: string[], doubles?: number[], indexes?: string[] }): void }} AnalyticsEngine
- * @typedef {{ ASSETS: { fetch: typeof fetch }, AI_TRAFFIC?: AnalyticsEngine, CITATA_STAGE?: string }} Env
+ * @typedef {{ prepare(sql: string): { bind(...args: unknown[]): { run(): Promise<unknown>, first?(): Promise<Record<string, unknown> | null> } } }} D1Database
+ * @typedef {{ put(key: string, value: string | ArrayBuffer | ReadableStream, options?: Record<string, unknown>): Promise<unknown> }} R2Bucket
+ * @typedef {{ limit(options: { key: string }): Promise<{ success: boolean }> }} CfRateLimit
+ * @typedef {{
+ *   ASSETS: { fetch: typeof fetch },
+ *   AI_TRAFFIC?: AnalyticsEngine,
+ *   CRO_EVENTS?: AnalyticsEngine,
+ *   CRO_LEDGER?: D1Database,
+ *   CRO_REPLAYS?: R2Bucket,
+ *   CRO_TELEMETRY_LIMIT?: CfRateLimit,
+ *   CRO_REPLAY_LIMIT?: CfRateLimit,
+ *   CITATA_STAGE?: string,
+ *   CRO_TIER?: string,
+ *   CRO_MONTHLY_VISITS?: string,
+ * }} Env
+ * @typedef {{ waitUntil?(p: Promise<unknown>): void }} ExecCtx
  */
 
 export default {
-  /** @param {Request} request @param {Env} env */
-  async fetch(request, env) {
+  /** @param {Request} request @param {Env} env @param {ExecCtx} [ctx] */
+  async fetch(request, env, ctx) {
     const url = new URL(request.url);
     if (url.hostname === "www.citata.ai") {
       url.hostname = "citata.ai";
       return Response.redirect(url.toString(), 301);
     }
+    const isStageOrPreview =
+      url.hostname.endsWith(".workers.dev") ||
+      Boolean(env.CITATA_STAGE && env.CITATA_STAGE !== "prod");
+
+    if (url.pathname === "/_t") {
+      const res = await handleTelemetry(request, url, env, ctx);
+      if (isStageOrPreview) res.headers.set("X-Robots-Tag", "noindex, nofollow");
+      return res;
+    }
+    if (url.pathname === "/_r") {
+      const res = await handleReplay(request, url, env, ctx);
+      if (isStageOrPreview) res.headers.set("X-Robots-Tag", "noindex, nofollow");
+      return res;
+    }
+
     const moved = movedPath(url.pathname);
     if (moved) {
       // moved can hold a #fragment (a row of the hub table), so build the URL from it.
@@ -31,10 +64,7 @@ export default {
     const response = wantsMarkdown(request, url)
       ? await markdown(request, url, env)
       : await env.ASSETS.fetch(request);
-    if (
-      url.hostname.endsWith(".workers.dev") ||
-      (env.CITATA_STAGE && env.CITATA_STAGE !== "prod")
-    ) {
+    if (isStageOrPreview) {
       // Stage and preview hosts: keep them out of search indexes.
       const staged = secure(response, url.pathname, url.search);
       staged.headers.set("X-Robots-Tag", "noindex, nofollow");
@@ -69,13 +99,17 @@ export function movedPath(path) {
   return `${hub}${page.sub ? `/${page.sub}` : ""}${page.md ? ".md" : ""}`;
 }
 
-/** Security headers on every response (HSTS, no framing, no MIME sniffing, strict referrer). */
-function secure(/** @type {Response} */ response, /** @type {string} */ path, search = "") {
+/** Security headers on every response (HSTS, no framing, no MIME sniffing, strict referrer, Vary: Accept on HTML/Markdown). */
+export function secure(/** @type {Response} */ response, /** @type {string} */ path, search = "") {
   const out = new Response(response.body, response);
   out.headers.set("Strict-Transport-Security", "max-age=31536000");
   out.headers.set("X-Frame-Options", "SAMEORIGIN");
   out.headers.set("X-Content-Type-Options", "nosniff");
   out.headers.set("Referrer-Policy", "strict-origin-when-cross-origin");
+  const contentType = (out.headers.get("content-type") ?? "").toLowerCase();
+  if (contentType.includes("text/html") || contentType.includes("text/markdown")) {
+    appendVary(out.headers, "Accept");
+  }
   const cache = cacheControl(path, search);
   if (cache && response.ok) out.headers.set("Cache-Control", cache);
   return out;
@@ -140,18 +174,12 @@ function record(request, url, status, env) {
   });
   if (!hit) return;
   const country = /** @type {{ country?: string }} */ (request.cf ?? {}).country ?? "";
+  const safePath = redactPath(url.pathname);
   // blob order is the query schema: blob1 kind, blob2 source, blob3 via, blob4 path, blob5 country, blob6 referer.
   env.AI_TRAFFIC?.writeDataPoint({
     indexes: [hit.kind],
-    blobs: [
-      hit.kind,
-      hit.source,
-      hit.via,
-      url.pathname,
-      country,
-      request.headers.get("referer") ?? "",
-    ],
+    blobs: [hit.kind, hit.source, hit.via, safePath, country, request.headers.get("referer") ?? ""],
     doubles: [1, status],
   });
-  console.log(JSON.stringify({ event: "ai_traffic", ...hit, path: url.pathname, status, country }));
+  console.log(JSON.stringify({ event: "ai_traffic", ...hit, path: safePath, status, country }));
 }

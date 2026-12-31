@@ -10,3 +10,13 @@ if ! command -v mise >/dev/null 2>&1; then
 fi
 
 mise run gate2
+
+# Local-hook Site CD (runs on cosmobox or forwards via SSH from macmax).
+if command -v site-cd >/dev/null 2>&1; then
+  while read -r local_ref local_sha remote_ref remote_sha; do
+    branch="${remote_ref#refs/heads/}"
+    if [ "$branch" = "main" ] || [ "$branch" = "stage" ] || [ "${branch#preview-}" != "$branch" ]; then
+      site-cd push-hook "$branch" "$local_sha" "$remote_sha"
+    fi
+  done
+fi

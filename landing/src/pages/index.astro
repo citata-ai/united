@@ -126,15 +126,15 @@ const usd = (n: number) => (n === 0 ? "$0" : `$${n.toLocaleString("en-US")}`);
   <main>
   <!-- Hero: three-ink stamp engraving (brand/IMAGES.md). The white sky blends into the page (multiply).
        ≥1280px the text sits in the empty sky; below that, text first and the picture after it. -->
-  <section class="relative">
+  <section class="relative" data-cro="home-hero">
     <div class="wrap relative z-10 flex flex-col items-center pt-14 text-center xl:absolute xl:inset-x-0 xl:top-0 xl:pt-[3.4vw]">
       <p class="meta"><span class="text-minium">GEO + AEO</span> · for property management companies</p>
       <h1 class="mt-5 max-w-3xl text-[44px] leading-[1.02] sm:text-[56px] lg:text-[64px]">
         Get named when landlords ask AI for a property manager
       </h1>
       <div class="mt-9 flex flex-wrap items-center justify-center gap-3">
-        <a class="btn-primary !px-5 !py-3 !text-[15px]" href={auditHref}>Get a free AI visibility audit</a>
-        <a class="btn-secondary !border-ink !px-5 !py-3 !text-[15px] !text-ink hover:!bg-ink hover:!text-page" href="#engine">See how it works</a>
+        <a class="btn-primary !px-5 !py-3 !text-[15px]" href={auditHref} data-cro="cta-hero-audit">Get a free AI visibility audit</a>
+        <a class="btn-secondary !border-ink !px-5 !py-3 !text-[15px] !text-ink hover:!bg-ink hover:!text-page" href="#engine" data-cro="cta-hero-how">See how it works</a>
       </div>
     </div>
     <img
@@ -157,7 +157,7 @@ const usd = (n: number) => (n === 0 ? "$0" : `$${n.toLocaleString("en-US")}`);
 
   <div class="wrap">
     <!-- 01 The problem -->
-    <section aria-labelledby="why-h" class="py-16">
+    <section aria-labelledby="why-h" data-cro="home-problem" class="py-16">
       <p class="chapter" style="--chip:var(--color-coral)"><b>01</b>The problem</p>
       <div class="grid items-center gap-10 lg:grid-cols-[1fr_1.15fr]">
         <div>
@@ -184,7 +184,7 @@ const usd = (n: number) => (n === 0 ? "$0" : `$${n.toLocaleString("en-US")}`);
   </div>
 
   <!-- 02 How it works: its own tinted band -->
-  <section id="how" aria-labelledby="how-h" class="border-y border-rule bg-page py-16">
+  <section id="how" aria-labelledby="how-h" data-cro="home-how" class="border-y border-rule bg-page py-16">
     <div class="wrap">
       <p class="chapter" id="engine" style="--chip:var(--color-sky)"><b>02</b>How it works</p>
       <h2 id="how-h" class="text-[36px] leading-[1.05] sm:text-[44px]">Indexed → Found → Mentioned</h2>
@@ -227,18 +227,18 @@ const usd = (n: number) => (n === 0 ? "$0" : `$${n.toLocaleString("en-US")}`);
 
   <div class="wrap">
     <!-- 03 Try it -->
-    <section id="ask" aria-labelledby="try" class="grid gap-10 py-16 md:grid-cols-[1fr_1.3fr]">
+    <section id="ask" aria-labelledby="try" data-cro="home-try" class="grid gap-10 py-16 md:grid-cols-[1fr_1.3fr]">
       <div>
         <p class="chapter" style="--chip:var(--color-mint)"><b>03</b>Try it now</p>
         <h2 id="try" class="text-[36px] leading-[1.05] sm:text-[44px]">Ask AI what your landlords ask</h2>
         <p class="mt-4 max-w-[44ch] text-muted">Type your city and open a question. Are you in the answer?</p>
-        <a href="/property-management" class="link mt-5 inline-block">All landlord questions we track →</a>
+        <a href="/property-management" class="link mt-5 inline-block" data-cro="home-try-all-questions">All landlord questions we track →</a>
       </div>
       <PromptTester />
     </section>
 
     <!-- 04 Case study -->
-    <section aria-labelledby="proof" class="rounded-lg bg-sun/25 p-6 sm:p-10">
+    <section aria-labelledby="proof" data-cro="home-case-study" class="rounded-lg bg-sun/25 p-6 sm:p-10">
       <p class="chapter" style="--chip:var(--color-sun)"><b>04</b>Case study · in progress</p>
       <div class="grid items-center gap-10 md:grid-cols-[1.1fr_1fr]">
         <a href="/case-studies/fridman-properties" class="img-frame img-zoom block overflow-hidden">
@@ -257,13 +257,13 @@ const usd = (n: number) => (n === 0 ? "$0" : `$${n.toLocaleString("en-US")}`);
             }
           </ul>
           <p class="mt-6 text-[15px] text-muted">Baseline now, results at 90 days. Related party: the owner is CEO of MyRemotely, our partner.</p>
-          <a href="/case-studies/fridman-properties" class="btn-primary mt-6">Read the case study</a>
+          <a href="/case-studies/fridman-properties" class="btn-primary mt-6" data-cro="cta-home-case-study">Read the case study</a>
         </div>
       </div>
     </section>
 
     <!-- 05 Fit -->
-    <section aria-labelledby="fit-h" class="py-16">
+    <section aria-labelledby="fit-h" data-cro="home-fit" class="py-16">
       <p class="chapter" style="--chip:var(--color-lilac)"><b>05</b>Who it is for</p>
       <h2 id="fit-h" class="text-[36px] leading-[1.05] sm:text-[44px]">Only property management. On purpose.</h2>
       <div class="mt-8 grid gap-4 md:grid-cols-2">
@@ -284,14 +284,14 @@ const usd = (n: number) => (n === 0 ? "$0" : `$${n.toLocaleString("en-US")}`);
   </div>
 
   <!-- 06 Pricing -->
-  <section id="pricing" aria-labelledby="pricing-h" class="border-y border-rule bg-page py-16">
+  <section id="pricing" aria-labelledby="pricing-h" data-cro="home-pricing" class="border-y border-rule bg-page py-16">
     <div class="wrap">
       <p class="chapter" style="--chip:var(--color-sky)"><b>06</b>Pricing</p>
       <div class="flex flex-wrap items-end justify-between gap-4">
         <h2 id="pricing-h" class="text-[36px] leading-[1.05] sm:text-[44px]">Clear prices, in public</h2>
         <div role="radiogroup" aria-label="Billing" class="billing inline-flex rounded-full border border-rule bg-parchment p-1 text-[13px]">
-          <button type="button" role="radio" aria-checked="true" data-bill="month" class="bill-opt cursor-pointer rounded-full px-4 py-1.5">Month to month</button>
-          <button type="button" role="radio" aria-checked="false" data-bill="year" class="bill-opt cursor-pointer rounded-full px-4 py-1.5">12 months</button>
+          <button type="button" role="radio" aria-checked="true" data-bill="month" data-cro="pricing-toggle-month" class="bill-opt cursor-pointer rounded-full px-4 py-1.5">Month to month</button>
+          <button type="button" role="radio" aria-checked="false" data-bill="year" data-cro="pricing-toggle-year" class="bill-opt cursor-pointer rounded-full px-4 py-1.5">12 months</button>
         </div>
       </div>
       <p class="mt-3 text-muted">First prices. Stop any month.</p>
@@ -333,7 +333,7 @@ const usd = (n: number) => (n === 0 ? "$0" : `$${n.toLocaleString("en-US")}`);
 
   <div class="wrap">
     <!-- 07 FAQ -->
-    <section id="faq" aria-labelledby="faq-h" class="grid gap-10 py-16 lg:grid-cols-[1fr_1.6fr]">
+    <section id="faq" aria-labelledby="faq-h" data-cro="home-faq" class="grid gap-10 py-16 lg:grid-cols-[1fr_1.6fr]">
       <div>
         <p class="chapter" style="--chip:var(--color-coral)"><b>07</b>Questions</p>
         <h2 id="faq-h" class="text-[36px] leading-[1.05] sm:text-[44px]">GEO for property managers, answered</h2>
