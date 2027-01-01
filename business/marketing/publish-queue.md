@@ -250,3 +250,7 @@ Pages that went to stage and then to prod. Rule: `docs/growth-loop.md` "Publish 
 - Decide who merges `stage` into `main` while the library publisher is paused. The task prompt for ticks asks for "publish"; the publish rule in `docs/growth-loop.md` lets ticks publish.
 - Infisical answers HTTP 403 from cosmobox, so this run could not read AI traffic. The Monday measure run needs it (2027-01-04).
 - Still open: B053 ChatGPT login in Ardia «Агенти», B012 Bing Webmaster key, H13 Clutch and G2 prices, B038 ChatGPT Business Hub claim, H10 pitches, next KR after CTT-O6.
+
+## Live 2027-01-01
+
+- https://citata.ai/guides/ai-visibility-tools-property-management (B064, H12-E3). Tao said "publish". `main` at f49e55a, smoke check passed (200, www 301). IndexNow: HTTP 200 for 3 URLs (3 changed pages, sent by hand: the Site CD log shows no ping).
