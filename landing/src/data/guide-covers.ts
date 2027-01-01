@@ -980,6 +980,22 @@ export const guideCovers: Record<string, { img: string; alt: string }> = {
     img: "guide-property-management-guarantees-v1",
     alt: "A pop engraving under a cyan sky: A Roman property manager in an orange toga tallies guarantee costs on a pocket calculator and returns a small stack of fee coins to a tenant beside a scuffed bronze door.",
   },
+  "property-management-not-showing-on-google-maps": {
+    img: "guide-property-management-not-showing-on-google-maps-v1",
+    alt: "A pop engraving under a lilac sky: an orange-toga property manager holds a dark-screen smartphone beside blue shutters as a traveler follows a crowd to a nearby rental.",
+  },
+  "property-management-seo-roi": {
+    img: "guide-property-management-seo-roi-v1",
+    alt: "A pop engraving under a coral sky: an orange-toga property manager greets owners at a mosaic threshold, with keys, stacks of coins, and a blank-screen calculator on a stone table.",
+  },
+  "property-management-services-page-template": {
+    img: "guide-property-management-services-page-template-v1",
+    alt: "A pop engraving under a yellow sky: a Roman property manager in an orange toga shows an owner two columns of service tokens and a separate leasing key, then gestures toward a terracotta-roofed rental home with a tape measure in hand.",
+  },
+  "property-management-software-contract-red-flags": {
+    img: "guide-property-management-software-contract-red-flags-v1",
+    alt: "A pop engraving under a cyan sky: a Roman landlord in an orange toga holds up a USB drive over unmarked scrolls, his signet ring still on the table beside an arched entryway.",
+  },
 };
 
 export const coverSrcset = (img: string) =>

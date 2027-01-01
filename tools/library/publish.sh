@@ -7,6 +7,8 @@ JOB=publish
 source "$(dirname "$0")/common.sh"
 lock
 sync_stage
+# Hold: stage holds work that the owner does not want on prod yet. This file gives the reason.
+[ ! -f tools/library/HOLD ] || { log "HOLD, nothing published: $(head -1 tools/library/HOLD)"; exit 1; }
 n=${CITATA_PUBLISH_COUNT:-$(python3 tools/library/library.py run-count)}
 [ "$n" -gt 0 ] || { log "nothing to publish in this slot"; exit 0; }
 out=$(cd landing && node scripts/publish-library.mjs "$n" --no-cover) || { log "cannot select drafts"; exit 1; }

@@ -114,13 +114,12 @@ export const Landing = Cloudflare.Website.StaticSite(
       assets: {
         htmlHandling: "auto-trailing-slash" as const,
         notFoundHandling: "404-page" as const,
-        // Prod: run Worker only on HTML/AI routes, /mechanism/* (?v= immutable cache), and CRO ingestion (/_t, /_r);
+        // Prod: run Worker only on HTML/AI routes, /mechanism/* (?v= immutable cache), and CRO ingestion
+        // (/_t, /_r: "/*" covers them; Cloudflare rejects a rule that another rule makes redundant);
         // static assets stay fast at the edge. Non-prod stages keep runWorkerFirst: true so every asset gets X-Robots-Tag: noindex.
         runWorkerFirst:
           stage === "prod"
             ? [
-                "/_t",
-                "/_r",
                 "/*",
                 "!/_astro/*",
                 "!/fonts/*",
