@@ -78,7 +78,7 @@ Yes, there are at least seven free AI visibility checks a property manager can u
 
 **Time to a result.** Upkeep Media says about 2 minutes. HubSpot says under 2 minutes. CiteVantage says 48 hours. Kihan Marketing says a person replies to you. We send our audit by email.
 
-**What the free report is for.** The four market checks come from companies that sell the fix, and so does ours. Expect a sales offer after the report. Keep the raw answers. They are useful with any vendor, or with none.
+**What the free report is for.** All four market checks, ours included, come from companies that sell the fix. Expect a sales offer after the report. Keep the raw answers. They are useful with any vendor, or with none.
 
 ## Which free check should a local company trust?
 
