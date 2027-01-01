@@ -59,14 +59,14 @@ status = "invalidated"
 id = "H03"
 objective = "CTT-O6"
 lever = "original-research"
-statement = "If we publish 'Which property managers does AI recommend?' (ChatGPT, Gemini, Claude asked 'best property management company in <city>' for 50 US cities, with the cited sources), then 10 sites link to it and it brings 100 visits in 30 days."
-because = "Original data is the most linked and most cited content type. No one publishes this data for property management. Our tools/ai-visibility runner already does the work."
+statement = "If we publish 'Which property managers does AI recommend?' (ChatGPT, Gemini, Claude asked 'best property management company in <city>' for 50 US cities, with the cited sources) and pitch 1-2 original data-PR angles per month (50-city AI index and state fees dataset) to trade media, podcasts and NARPM chapters, then 10 sites link to it and it brings 100 visits."
+because = "Original data is the most linked and most cited content type. No one publishes this data for property management. Our tools/ai-visibility runner already does the work. Prioritized 2027-01-01 (Tao approval) alongside H10 while library auto-publishing is paused at 0/day: links and editorial citations are the bottleneck at 1 referring domain."
 metric = "referring_domains"
 baseline = 0
 target = 10
-due = "2026-11-18"
+due = "2027-02-01"
 kill_if = "Fewer than 3 referring domains 21 days after publish and outreach to 30 sites."
-ice = { impact = 8, confidence = 4, ease = 6 }
+ice = { impact = 9, confidence = 6, ease = 6 }
 status = "running"
 
 [[hypothesis]]
@@ -155,15 +155,15 @@ status = "parked"
 id = "H10"
 objective = "CTT-O3"
 lever = "listicle"
-statement = "If citata.ai gets into 5 third-party 'best GEO agencies for property management / real estate' lists that AI cites (webtonic.io, llmpulse.ai, thestacc.com, concurate.com, almcorp.com and similar), then our mention share on pm-geo prompts goes from 0% to 15%."
-because = "For 'which agency' prompts, AI repeats lists from third-party pages. 85% of brand mentions in AI answers come from third-party sites, not the brand site (AirOps, via aeoengine.ai)."
+statement = "If citata.ai gets into 5 third-party 'best GEO agencies for property management / real estate' lists that AI cites (webtonic.io, thestacc.com, concurate.com, almcorp.com and similar) via 5-10 editorial pitches per month, then our mention share on pm-geo prompts goes from 0% to 15%."
+because = "For 'which agency' prompts, AI repeats lists from third-party pages. 85% of brand mentions in AI answers come from third-party sites, not the brand site (AirOps, via aeoengine.ai). Promoted to running 2027-01-01 (Tao approval) as top priority alongside H03. Compliance rule: pitch free editorial inclusion first; any paid placement must carry clear FTC disclosure (16 CFR Part 255) and rel='sponsored' or rel='nofollow' (still helps AEO without Google Link Spam risk). Skip web 2.0 farms."
 metric = "ai_mention_share"
 baseline = 0
 target = 15
-due = "2026-11-18"
+due = "2027-02-01"
 kill_if = "No list accepts us after 15 pitches."
-ice = { impact = 6, confidence = 4, ease = 5 }
-status = "proposed"
+ice = { impact = 8, confidence = 6, ease = 6 }
+status = "running"
 
 [[hypothesis]]
 id = "H11"
@@ -455,6 +455,16 @@ actions = ["B055 (2026-12-17): refresh of /guides/geo-agencies-for-property-mana
 urls = ["https://citata.ai/guides/geo-agencies-for-property-management"]
 result = 0
 learned = "Measure: AI sessions to this URL to 2026-12-30 (H12 window), pm-geo-cost and pm-geo-small mentions and cites in the 2026-12-21 and 2026-12-28 visibility runs. Measure 2026-12-21 (4 days after the refresh): 0 AI sessions to this URL; pm-geo group names us in 1 of 24 answers (ChatGPT pm-geo-small, rank 1) and cites us in 1 (was 2 named on 2026-12-14). Too early to judge; re-check 2026-12-28."
+status = "running"
+
+[[experiment]]
+id = "H12-E3"
+hypothesis = "H12"
+start = "2027-01-01"
+actions = ["B064 (2027-01-01): refresh of /guides/ai-visibility-tools-property-management. New first section: 7 free AI visibility checks (Ahrefs, Semrush, HubSpot, Upkeep Media, Kihan Marketing, CiteVantage, our own) with engines, sign-up and fit, plus how database checks differ from city checks. Our answer counts for prompt pm-ai-visibility-check, runs 2026-11-23 to 2026-12-21, ChatGPT and Claude, 20 answers: Ahrefs 12, Semrush 7+, HubSpot 6+, Citata.ai 2. All 6 paid tools read again, HubSpot AEO added, price per prompt recalculated. Competitors disclosed. Links from track-ai-traffic and the audit guide; llms.txt line."]
+urls = ["https://citata.ai/guides/ai-visibility-tools-property-management"]
+result = 0
+learned = "Shipped after the H12 due date (2026-12-30); the next measure run judges H12 on its window, not on this page. Measure: pm-ai-visibility-check mentions and cites, k of 4 per weekly run (baseline 0 of 4 on 2026-12-21), and AI sessions to this URL."
 status = "running"
 
 [[experiment]]

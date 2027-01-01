@@ -124,7 +124,7 @@ Ask AI the questions your landlords ask, and record the answers. Do this once a 
 
 Bing Webmaster Tools adds a free check for Microsoft. Its AI Performance report shows Total Citations and Average Cited Pages across Copilot and Bing AI summaries. It also shows grounding queries, the phrases AI used to find your pages. The report is in public preview since February 10, 2026 (Bing Webmaster Blog).
 
-Paid trackers, such as Profound, Peec AI and OtterlyAI, run prompts for you each day. For a 50 to 500 door company, a monthly manual check is often enough to start.
+Paid trackers, such as Profound, Peec AI and OtterlyAI, run prompts for you each day. See [free audits and paid trackers compared](/guides/ai-visibility-tools-property-management). For a 50 to 500 door company, a monthly manual check is often enough to start.
 
 ## Step 6: What does ChatGPT Business Hub show?
 

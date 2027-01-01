@@ -655,3 +655,11 @@ kind = "site"
 title = "Section 8 funding 2027 guide: December 2026 HAP status corrected, late HAP steps for owners (B065)"
 ref = "https://citata.ai/guides/section-8-rent-limits/section-8-funding-2027"
 result = "2 housing authorities with unpaid December HAP listed, owner rules from the HAP contract and 24 CFR, Chattanooga vote added to the tracker. H07-E15. On stage."
+
+[[entry]]
+date = "2027-01-01"
+side = "internal"
+kind = "site"
+title = "Guide: AI visibility tools, refreshed with 7 free audits and new prices (B064)"
+ref = "https://citata.ai/guides/ai-visibility-tools-property-management"
+result = "7 free checks and 7 paid trackers from vendor pages read 2027-01-01, our counts from 20 AI answers, competitors disclosed. H12-E3. On stage."

@@ -67,7 +67,7 @@ Prompts 4 and 5 are brand prompts. Most firms show up there. Prompts 1 to 3 are 
 
 ## Which free tools can check your AI visibility?
 
-Free tools give a quick second view. They do not replace your own owner prompts, because they ask their own questions, not the ones your owners ask. We asked ChatGPT, Claude and Gemini "How do I check if AI assistants mention my property management company? Is there a free AI visibility audit?" twice each on 2026-11-13. All 6 answers named Ahrefs. 2 named HubSpot's grader (our data, 2026-11-13). Here is what each tool does, from its own page, read on 2026-11-14.
+Free tools give a quick second view. We also keep a [table of free audits and paid trackers](/guides/ai-visibility-tools-property-management). They do not replace your own owner prompts, because they ask their own questions, not the ones your owners ask. We asked ChatGPT, Claude and Gemini "How do I check if AI assistants mention my property management company? Is there a free AI visibility audit?" twice each on 2026-11-13. All 6 answers named Ahrefs. 2 named HubSpot's grader (our data, 2026-11-13). Here is what each tool does, from its own page, read on 2026-11-14.
 
 | Tool | What it checks | Cost and limits |
 |---|---|---|
