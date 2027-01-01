@@ -1,0 +1,4 @@
+CRO Layer 1 is in stage and Tao said not to publish it to prod yet (2026-12-31). Do not merge stage into main.
+When Tao approves it, first fix runWorkerFirst in alchemy.run.ts (Cloudflare rejects "/_t": "/*" makes it redundant).
+Or take CRO Layer 1 out of stage. Then delete this file: publish.sh starts again.
+Still to send to prod: pennsylvania-rent-increase-and-notice-rules, perplexity-property-management.

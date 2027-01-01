@@ -40,6 +40,7 @@ Scripts do the daily work. An agent only checks the result once a night.
 - Logs: `~/Library/Logs/citata-library/{covers,publish}.log`.
 - Install: copy `tools/library/launchd/*.plist` to `~/Library/LaunchAgents/` and `launchctl load` them. Stop: `launchctl unload` the same files.
 - Manual commits on the Linux host: run `export MISE_DISABLE_TOOLS=node` first, as `tools/library/common.sh` does. Without it, the Git hook compiles Node from source and the commit stalls.
+- Hold: while `tools/library/HOLD` exists, `publish.sh` publishes nothing and nobody merges `stage` into `main`. The file gives the reason and the way out.
 - A script never resets the tree. A dirty tree or a failed run stops the next runs until the night check fixes it.
 - Google treats a flood of new pages as a risk ("scaled content abuse"). Do not go above 16 a day. Slow down if Search Console shows many "Crawled, not indexed" pages.
 

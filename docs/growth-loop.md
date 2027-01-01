@@ -40,7 +40,7 @@ Scheduled agents run this file. Each run is a fresh session with no memory. This
 
 Since 2026-10-19 Tao allows the growth runs to publish to prod as often as needed. After the stage check (step 6 of `tick` gives 200 and the page looks right), merge `stage` into `main` with `--no-ff`, push, and run the smoke check from AGENTS.md. CI deploys https://citata.ai and pings IndexNow for changed pages. Log the URLs as live in `publish-queue.md` and set the backlog item to `live`.
 
-Do not publish when: a check fails, a number has no source, the page names a client or a person in a new way, or the change touches prices, legal text or the email setup. Those go to "Asks for Tao".
+Do not publish when: `tools/library/HOLD` exists on `stage` (read it for the reason), a check fails, a number has no source, the page names a client or a person in a new way, or the change touches prices, legal text or the email setup. Those go to "Asks for Tao".
 
 ## measure: Monday numbers
 
