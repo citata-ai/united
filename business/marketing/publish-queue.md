@@ -239,3 +239,14 @@ Pages that went to stage and then to prod. Rule: `docs/growth-loop.md` "Publish 
 
 - Publish: say "publish" to correct the line on prod now (the library publisher also merges `stage` into `main` with its next batch).
 - Still open: B053 ChatGPT login in Ardia «Агенти», B012 Bing Webmaster key, H13 Clutch and G2 prices, B038 ChatGPT Business Hub claim, H10 pitches, next KR after CTT-O6.
+
+## Tick 2027-01-01 (B064 AI visibility tools and free audits)
+
+- https://stage.citata.ai/guides/ai-visibility-tools-property-management. H12 (H12-E3). 7 free AI visibility checks, our answer counts for the free audit question, 7 paid trackers with new prices. On stage. Not merged to `main` by this run (no "publish" from Tao). The library publisher is at 0 a day since 2027-01-01 and exits before its merge step, so it no longer carries `stage` to `main`.
+
+## Asks for Tao (tick 2027-01-01)
+
+- Publish: say "publish" for the page above. It names Upkeep Media, Kihan Marketing and CiteVantage in a free audit table, with a disclosure that the first two compete with us.
+- Decide who merges `stage` into `main` while the library publisher is paused. The task prompt for ticks asks for "publish"; the publish rule in `docs/growth-loop.md` lets ticks publish.
+- Infisical answers HTTP 403 from cosmobox, so this run could not read AI traffic. The Monday measure run needs it (2027-01-04).
+- Still open: B053 ChatGPT login in Ardia «Агенти», B012 Bing Webmaster key, H13 Clutch and G2 prices, B038 ChatGPT Business Hub claim, H10 pitches, next KR after CTT-O6.

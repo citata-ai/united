@@ -458,6 +458,16 @@ learned = "Measure: AI sessions to this URL to 2026-12-30 (H12 window), pm-geo-c
 status = "running"
 
 [[experiment]]
+id = "H12-E3"
+hypothesis = "H12"
+start = "2027-01-01"
+actions = ["B064 (2027-01-01): refresh of /guides/ai-visibility-tools-property-management. New first section: 7 free AI visibility checks (Ahrefs, Semrush, HubSpot, Upkeep Media, Kihan Marketing, CiteVantage, our own) with engines, sign-up and fit, plus how database checks differ from city checks. Our answer counts for prompt pm-ai-visibility-check, runs 2026-11-23 to 2026-12-21, ChatGPT and Claude, 20 answers: Ahrefs 12, Semrush 7+, HubSpot 6+, Citata.ai 2. All 6 paid tools read again, HubSpot AEO added, price per prompt recalculated. Competitors disclosed. Links from track-ai-traffic and the audit guide; llms.txt line."]
+urls = ["https://citata.ai/guides/ai-visibility-tools-property-management"]
+result = 0
+learned = "Shipped after the H12 due date (2026-12-30); the next measure run judges H12 on its window, not on this page. Measure: pm-ai-visibility-check mentions and cites, k of 4 per weekly run (baseline 0 of 4 on 2026-12-21), and AI sessions to this URL."
+status = "running"
+
+[[experiment]]
 id = "H13-E1"
 hypothesis = "H13"
 start = "2026-12-07"

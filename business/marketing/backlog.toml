@@ -632,8 +632,8 @@ kind = "refresh"
 title = "Refresh /library/ai-visibility-tools-property-management: re-check every price and free tier, add free AI citation checks that PM agencies now offer, and our own 2026-12-21 answer counts for 'Is there a free AI visibility audit?'"
 demand = "AI visibility 2026-12-21: pm-how group 0 of 16 answers name or cite us; one pm-how prompt asks for a free AI visibility audit. Page last updated 2026-11-07 (over the 14-day H07 rule). Kihan Marketing (adjacent) now sells a 'free AI citations check' page for property managers."
 score = 7
-status = "idea"
-note = "Scout 2026-12-24. Read each vendor's pricing page in the tick. We sell a free audit too: say so once, plainly, and list it with the same facts as the others. Scout 2026-12-31: score 6 to 7. Upkeep Media (direct) offers a free AI visibility report for property managers (vip.upkeepmedia.com/visibility: ChatGPT, Gemini, Claude, top 3 cities, score out of 100, by email). CiteVantage (real estate agents) offers a free audit page for property managers. Add both."
+status = "staged"
+note = "Scout 2026-12-24. Read each vendor's pricing page in the tick. We sell a free audit too: say so once, plainly, and list it with the same facts as the others. Scout 2026-12-31: score 6 to 7. Upkeep Media (direct) offers a free AI visibility report for property managers (vip.upkeepmedia.com/visibility: ChatGPT, Gemini, Claude, top 3 cities, score out of 100, by email). CiteVantage (real estate agents) offers a free audit page for property managers. Add both. Tick 2027-01-01: done as H12-E3. B053 (score 8) needs a ChatGPT login and B012 (score 7) a Bing key, so both were skipped. Vendor tools were not run, only their pages were read."
 
 [[item]]
 id = "B065"
@@ -674,3 +674,13 @@ demand = "BiggerPockets thread 1324153 (mid-December 2026, 17 replies, 1,185 vie
 score = 6
 status = "idea"
 note = "Scout 2026-12-31. First-party data that no competitor has. Label the statement as made up; no client data. Publish the file, the prompt and the raw counts. Link from the two statement pages. Use engines we already run in tools/ai-visibility."
+
+[[item]]
+id = "B069"
+hypothesis = "H12"
+kind = "refresh"
+title = "Update the OtterlyAI and Profound prices in /library/prompts-to-track-property-management and /library/diy-vs-agency-ai-search"
+demand = "Tick 2027-01-01: OtterlyAI now sells 16, 120 and 403 prompts with credits per engine (our pages say 15, 100 and 400, read 2026-10-19). Profound retired Starter and Growth in September 2026; diy-vs-agency still quotes $99 and $399 from Citant.ai."
+score = 5
+status = "idea"
+note = "Take the numbers from /library/ai-visibility-tools-property-management (read 2027-01-01) or read the pages again. Recalculate the staff plus tool example. Change note needed."
