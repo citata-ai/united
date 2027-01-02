@@ -94,6 +94,7 @@ Each weekly run also appends one `measure` entry to `business/journal/citata.tom
 | 2026-12-30 | Guide /guides/landlord-laws-2027 (B048, H07-E14): 7 to 17 rules; San Francisco, Colorado, Tennessee, Utah added, new California, Virginia and Washington rules; Illinois checked against the Public Acts; 3 new FAQ; change note; on stage | refresh |
 | 2026-12-31 | Guide /guides/section-8-rent-limits/section-8-funding-2027 (B065, H07-E15): wrong line "December payments went out" corrected; 2 housing authorities with unpaid December 2026 HAP; what an owner can and cannot do when HAP is late; 2 new FAQ; tracker: Chattanooga vote of 2026-12-29; llms.txt; change notes; on stage | refresh |
 | 2027-01-01 | Guide /guides/ai-visibility-tools-property-management (B064, H12-E3): 7 free AI visibility checks, answer counts for the free audit prompt (20 answers), 6 paid tools read again, HubSpot AEO added, price per prompt recalculated; 3 new FAQ; llms.txt; change note; live | refresh |
+| 2027-01-02 | Guide /guides/why-owner-leads-are-dropping (B067, H07-E16): Goodjuju AI share claim now about 19% (was about 11%), estimate of the GA4 gap (3.4% to about 6%), Harris Poll survey of 500 owners added, wrong "no survey" line removed; /guides/ai-lead-share-property-management updated; on stage | refresh |
 
 Technical score after the deploy: 58 → 72/100. Open items from the audit: page dates and author in markup, About page, WebSite schema, Wikidata / LinkedIn / Crunchbase in `sameAs`.
 

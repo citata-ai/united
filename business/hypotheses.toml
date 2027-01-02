@@ -438,6 +438,16 @@ learned = "Measure in the January 2027 weekly runs: GSC impressions for late HAP
 status = "running"
 
 [[experiment]]
+id = "H07-E16"
+hypothesis = "H07"
+start = "2027-01-02"
+actions = ["B067 (2027-01-02): refresh of /guides/why-owner-leads-are-dropping. Goodjuju's chatgpt-business-profile page said 'about 11%' of client owner leads from AI on 2026-12-19 and says 'about 19%' on 2027-01-02, with no sample, dates or method. New section 'Why does one agency say both 19% and 3.4%?' with our estimate: its GA4 gap (7 counted, at least 13 real) lifts 43 of 1,262 to about 80, 6.3%, not 19%. Accuracy fix: the page said no landlord survey exists; added Harris Poll, PM Trends 2026 (500 owners, 54% used AI, 75% plan to). 1 new FAQ. Same update in /guides/ai-lead-share-property-management."]
+urls = ["https://citata.ai/guides/why-owner-leads-are-dropping", "https://citata.ai/guides/ai-lead-share-property-management"]
+result = 0
+learned = "Baseline 2026-12-21: pm-leads group names us in 0 of 20 answers, guide cited in 3. Measure: names and cites in the same group in the weekly runs after the page is live on prod."
+status = "running"
+
+[[experiment]]
 id = "H12-E1"
 hypothesis = "H12"
 start = "2026-12-07"

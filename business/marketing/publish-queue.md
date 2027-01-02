@@ -254,3 +254,13 @@ Pages that went to stage and then to prod. Rule: `docs/growth-loop.md` "Publish 
 ## Live 2027-01-01
 
 - https://citata.ai/guides/ai-visibility-tools-property-management (B064, H12-E3). Tao said "publish". `main` at f49e55a, smoke check passed (200, www 301). IndexNow: HTTP 200 for 3 URLs (3 changed pages, sent by hand: the Site CD log shows no ping).
+
+## Tick 2027-01-02 (B067 AI share of owner leads)
+
+- https://stage.citata.ai/guides/why-owner-leads-are-dropping and https://stage.citata.ai/guides/ai-lead-share-property-management. H07 (H07-E16). Goodjuju's claim is now about 19% (was about 11%); new section on why it differs from its own 3.4%, with our estimate of the GA4 gap. Accuracy fix: prod says "We do not have a survey of landlords"; the Harris Poll survey of 500 owners is now in. On stage. Not merged to `main` by this run (no "publish" from Tao).
+
+## Asks for Tao (tick 2027-01-02)
+
+- Publish: say "publish" for the 2 pages above. They compare 2 public numbers from Goodjuju, a direct competitor, and say so.
+- B066: may one tick publish `/guides/form-1099-for-landlords` while the library is paused? Forms are due from 2027-01-31, so it is best live by 2027-01-15.
+- Still open: Infisical HTTP 403 from cosmobox (Monday measure 2027-01-04 needs it), B053 ChatGPT login in Ardia «Агенти», B012 Bing Webmaster key, H13 Clutch and G2 prices, B038 ChatGPT Business Hub claim, H10 pitches, who merges `stage` into `main` while the publisher is paused, next KR after CTT-O6.
