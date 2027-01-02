@@ -632,7 +632,7 @@ kind = "refresh"
 title = "Refresh /library/ai-visibility-tools-property-management: re-check every price and free tier, add free AI citation checks that PM agencies now offer, and our own 2026-12-21 answer counts for 'Is there a free AI visibility audit?'"
 demand = "AI visibility 2026-12-21: pm-how group 0 of 16 answers name or cite us; one pm-how prompt asks for a free AI visibility audit. Page last updated 2026-11-07 (over the 14-day H07 rule). Kihan Marketing (adjacent) now sells a 'free AI citations check' page for property managers."
 score = 7
-status = "staged"
+status = "live"
 note = "Scout 2026-12-24. Read each vendor's pricing page in the tick. We sell a free audit too: say so once, plainly, and list it with the same facts as the others. Scout 2026-12-31: score 6 to 7. Upkeep Media (direct) offers a free AI visibility report for property managers (vip.upkeepmedia.com/visibility: ChatGPT, Gemini, Claude, top 3 cities, score out of 100, by email). CiteVantage (real estate agents) offers a free audit page for property managers. Add both. Tick 2027-01-01: done as H12-E3. B053 (score 8) needs a ChatGPT login and B012 (score 7) a Bing key, so both were skipped. Vendor tools were not run, only their pages were read."
 
 [[item]]
@@ -652,8 +652,8 @@ kind = "refresh"
 title = "Publish the draft /library/form-1099-for-landlords with the $2,000 threshold: who files what in January 2027 (self-managing landlord, owner with a manager, manager), with a small decision table"
 demand = "Forms for 2026 payments are due from 2027-01-31, and the threshold moved from $600 to $2,000 for payments made after 2025-12-31. The live manager page (1099-forms-for-property-managers) has it; the landlord page is a hidden draft from 2026-10-19 with no amount. Search 2026-12-31 shows 8 vendor guides on this question."
 score = 7
-status = "idea"
-note = "Scout 2026-12-31. Read the IRS instructions for Forms 1099-MISC and 1099-NEC in the tick; vendor guides are leads only. Link both pages to each other. Ship by 2027-01-15 so owners can still act. Do not repeat the manager page: this one is for the owner."
+status = "parked"
+note = "Scout 2026-12-31. Read the IRS instructions for Forms 1099-MISC and 1099-NEC in the tick; vendor guides are leads only. Link both pages to each other. Ship by 2027-01-15 so owners can still act. Do not repeat the manager page: this one is for the owner. Tao, 2027-01-02: no exception, the library pause covers every draft. Do not make library drafts visible in a tick until Tao lifts the pause."
 
 [[item]]
 id = "B067"
@@ -662,8 +662,8 @@ kind = "refresh"
 title = "Update the AI share of owner leads table in /guides/why-owner-leads-are-dropping: Goodjuju now says about 19%, its own GA4 study says 3.4%, Upkeep Media says 1.6%"
 demand = "Our table (read 2026-12-19) stops at 'about 11%'. On 2026-12-31 gogoodjuju.com/property-management-leads/ says about 19% across clients and 3.4% (43 of 1,262 leads, 35 companies) on the same page. This guide is the page AI cites most from our site besides / and /about (3 answers, 2026-12-21)."
 score = 7
-status = "idea"
-note = "Scout 2026-12-31. Say why the numbers differ: the 19% has no sample, dates or method on the page, and earlier Goodjuju text counts Google's AI too. Do not call it a trend or a false claim. Real change plus change note (H07 rule)."
+status = "staged"
+note = "Scout 2026-12-31. Say why the numbers differ: the 19% has no sample, dates or method on the page, and earlier Goodjuju text counts Google's AI too. Do not call it a trend or a false claim. Real change plus change note (H07 rule). Tick 2027-01-02: done as H07-E16. B053 (score 8) needs a ChatGPT login and B012 (score 7) a Bing key. B066 (score 7) makes a library draft visible while Tao has the library paused (2027-01-01), so it needs his OK first."
 
 [[item]]
 id = "B068"

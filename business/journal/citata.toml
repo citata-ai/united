@@ -662,4 +662,12 @@ side = "internal"
 kind = "site"
 title = "Guide: AI visibility tools, refreshed with 7 free audits and new prices (B064)"
 ref = "https://citata.ai/guides/ai-visibility-tools-property-management"
-result = "7 free checks and 7 paid trackers from vendor pages read 2027-01-01, our counts from 20 AI answers, competitors disclosed. H12-E3. On stage."
+result = "7 free checks and 7 paid trackers from vendor pages read 2027-01-01, our counts from 20 AI answers, competitors disclosed. H12-E3. Live 2027-01-01."
+
+[[entry]]
+date = "2027-01-02"
+side = "internal"
+kind = "site"
+title = "Guide: why landlord leads are dropping, AI share of owner leads updated (B067)"
+ref = "https://citata.ai/guides/why-owner-leads-are-dropping"
+result = "19% claim next to 3.4%, our GA4 gap estimate (about 6%), Harris Poll survey of 500 owners added. H07-E16. On stage."
