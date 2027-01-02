@@ -662,7 +662,7 @@ kind = "refresh"
 title = "Update the AI share of owner leads table in /guides/why-owner-leads-are-dropping: Goodjuju now says about 19%, its own GA4 study says 3.4%, Upkeep Media says 1.6%"
 demand = "Our table (read 2026-12-19) stops at 'about 11%'. On 2026-12-31 gogoodjuju.com/property-management-leads/ says about 19% across clients and 3.4% (43 of 1,262 leads, 35 companies) on the same page. This guide is the page AI cites most from our site besides / and /about (3 answers, 2026-12-21)."
 score = 7
-status = "staged"
+status = "live"
 note = "Scout 2026-12-31. Say why the numbers differ: the 19% has no sample, dates or method on the page, and earlier Goodjuju text counts Google's AI too. Do not call it a trend or a false claim. Real change plus change note (H07 rule). Tick 2027-01-02: done as H07-E16. B053 (score 8) needs a ChatGPT login and B012 (score 7) a Bing key. B066 (score 7) makes a library draft visible while Tao has the library paused (2027-01-01), so it needs his OK first."
 
 [[item]]

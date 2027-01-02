@@ -264,3 +264,7 @@ Pages that went to stage and then to prod. Rule: `docs/growth-loop.md` "Publish 
 - Publish: say "publish" for the 2 pages above. They compare 2 public numbers from Goodjuju, a direct competitor, and say so.
 - B066: answered 2027-01-02. Tao said no: the library pause covers every draft. B066 is parked.
 - Still open: Infisical HTTP 403 from cosmobox (Monday measure 2027-01-04 needs it), B053 ChatGPT login in Ardia «Агенти», B012 Bing Webmaster key, H13 Clutch and G2 prices, B038 ChatGPT Business Hub claim, H10 pitches, who merges `stage` into `main` while the publisher is paused, next KR after CTT-O6.
+
+## Live 2027-01-02
+
+- https://citata.ai/guides/why-owner-leads-are-dropping and https://citata.ai/guides/ai-lead-share-property-management (B067, H07-E16). Tao said "publish". `main` at 27c3072, smoke check passed (200, www 301). IndexNow: HTTP 200 for 2 URLs.
