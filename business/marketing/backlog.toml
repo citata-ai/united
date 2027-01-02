@@ -652,8 +652,8 @@ kind = "refresh"
 title = "Publish the draft /library/form-1099-for-landlords with the $2,000 threshold: who files what in January 2027 (self-managing landlord, owner with a manager, manager), with a small decision table"
 demand = "Forms for 2026 payments are due from 2027-01-31, and the threshold moved from $600 to $2,000 for payments made after 2025-12-31. The live manager page (1099-forms-for-property-managers) has it; the landlord page is a hidden draft from 2026-10-19 with no amount. Search 2026-12-31 shows 8 vendor guides on this question."
 score = 7
-status = "idea"
-note = "Scout 2026-12-31. Read the IRS instructions for Forms 1099-MISC and 1099-NEC in the tick; vendor guides are leads only. Link both pages to each other. Ship by 2027-01-15 so owners can still act. Do not repeat the manager page: this one is for the owner."
+status = "parked"
+note = "Scout 2026-12-31. Read the IRS instructions for Forms 1099-MISC and 1099-NEC in the tick; vendor guides are leads only. Link both pages to each other. Ship by 2027-01-15 so owners can still act. Do not repeat the manager page: this one is for the owner. Tao, 2027-01-02: no exception, the library pause covers every draft. Do not make library drafts visible in a tick until Tao lifts the pause."
 
 [[item]]
 id = "B067"

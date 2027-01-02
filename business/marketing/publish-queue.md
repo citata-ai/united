@@ -262,5 +262,5 @@ Pages that went to stage and then to prod. Rule: `docs/growth-loop.md` "Publish 
 ## Asks for Tao (tick 2027-01-02)
 
 - Publish: say "publish" for the 2 pages above. They compare 2 public numbers from Goodjuju, a direct competitor, and say so.
-- B066: may one tick publish `/guides/form-1099-for-landlords` while the library is paused? Forms are due from 2027-01-31, so it is best live by 2027-01-15.
+- B066: answered 2027-01-02. Tao said no: the library pause covers every draft. B066 is parked.
 - Still open: Infisical HTTP 403 from cosmobox (Monday measure 2027-01-04 needs it), B053 ChatGPT login in Ardia «Агенти», B012 Bing Webmaster key, H13 Clutch and G2 prices, B038 ChatGPT Business Hub claim, H10 pitches, who merges `stage` into `main` while the publisher is paused, next KR after CTT-O6.
